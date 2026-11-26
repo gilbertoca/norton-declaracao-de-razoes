@@ -1,0 +1,22 @@
+= Declaração de Razões para Não Crer nas Doutrinas dos Trinitarianos
+Andrews Norton
+:doctype: book
+:lang: pt-BR
+:toc: left
+:toc-title: Conteúdo da Obra
+:toclevels: 3
+:numbered:
+:icons: font
+
+[preface]
+== Nota Editorial
+Tradução e estruturação modular em AsciiDoc da obra teológica de Andrews Norton.
+
+include::00-prefacio-e-noticia-biografica.adoc[]
+include::01-secao-1-e-2-proposito-e-trindade.adoc[]
+include::02-secao-3-falsidade-de-cristo-como-deus.adoc[]
+include::03-secao-4-e-5-origem-e-uniao-hipostatica.adoc[]
+include::04-secao-6-e-7-principios-hermeneutica.adoc[]
+include::05-secao-8-e-9-exame-de-passagens.adoc[]
+include::06-secao-10-doutrina-do-logos.adoc[]
+include::07-secao-11-conclusao.adoc[]
