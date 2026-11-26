@@ -1,3 +1,46 @@
-== Seções VI e VII: Princípios de Hermenêutica Bíblica
+== Princípios Fundamentais de Interpretação Bíblica
 
-Regras de interpretação de linguagem figurada, idiomas orientais e contexto histórico.
+=== Seção VI: Os Princípios Gerais de Interpretação das Escrituras
+
+Nesta seção, Andrews Norton estabelece as regras hermenêuticas indispensáveis para a compreensão correta dos textos sagrados, demonstrando que a teologia ortodoxa frequentemente falha por ignorar as leis fundamentais da linguagem humana.
+
+==== A Natureza da Linguagem Humana nas Escrituras
+
+A Bíblia foi escrita por seres humanos, para seres humanos, utilizando a linguagem viva de suas respectivas épocas. Como em qualquer outra obra antiga, o significado exato de uma frase não depende apenas da definição literal das palavras no dicionário, mas de um conjunto de fatores contextuais:
+
+* O propósito imediato e a intenção do autor.
+* As opiniões, preconceitos e hábitos de pensamento dos leitores originais a quem o texto se dirigia.
+* Os idiomatismos, metáforas e o estilo poético próprios da cultura oriental e hebraica.
+
+[quote, Andrews Norton]
+____
+Nada é mais enganoso do que interpretar a linguagem figurada, oriental e entusiasmada dos escritos sagrados com o literalismo frio e rigoroso da metafísica oculta moderna.
+____
+
+==== O Erro da Leitura Literalista de Expressões Figuradas
+
+Norton aponta que a interpretação literal irrestrita conduz ao absurdo. O próprio Jesus utilizou constantemente expressões altamente figuradas e hipérboles que jamais foram destinadas a ser tomadas ao pé da letra:
+
+* Quando Jesus diz para *"cortar a mão ou arrancar o olho"* que causa tropeço, ninguém defende a automutilação física.
+* Quando afirma *"se não comerdes a carne do Filho do Homem e não beberdes o seu sangue, não tereis vida em vós"*, refere-se à assimilação moral da sua doutrina, e não ao canibalismo ou à transubstanciação.
+
+Da mesma forma, quando se atribuem títulos elevados ou declarações de unidade a Jesus, é necessário examinar se o texto expressa uma união metafísica de substância ou uma **unidade de propósito, autoridade e missão moral**.
+
+---
+
+=== Seção VII: Aplicação dos Princípios de Interpretação às Passagens Bíblicas
+
+==== Como Surgem as Interpretações Trinitarianas
+
+Na Seção VII, Norton examina as razões pelas quais certas passagens do Novo Testamento são frequentemente mal interpretadas para apoiar o dogma da Trindade:
+
+. **Desconsideração do Contexto Imediato**: Isola-se um versículo da cadeia de raciocínio do autor para transformá-lo em um "texto de prova" autônomo.
+. **Leitura Anacrônica de Termos Teológicos**: Projeta-se sobre o texto do século I o significado que palavras como "Deus", "Senhor", "Espírito" ou "Filho" adquiriram nos concílios dos séculos IV e V.
+. **Ignorância do Uso Semítico de Títulos de Honra**: Na tradição bíblica hebraica, o termo "deus" (*Elohim* no hebraico, e ocasionalmente *Theos* no grego) era aplicado de forma figurada a juízes, reis, anjos e mensageiros divinos enquanto representantes da autoridade de Deus, sem que isso implicasse divindade suprema.
+
+==== A Regra da Harmonia Geral contra Passagens Obscuras
+
+Um princípio essencial defendido por Norton é que as passagens obscuras, figuradas ou de tradução incerta devem sempre ser interpretadas à luz da verdade clara, inequívoca e predominante em todo o Novo Testamento.
+
+Se o teor geral das Escrituras afirma repetidamente, em centenas de passagens diretas, que existe apenas um Deus (o Pai) e que Jesus é o Seu mensageiro dependente, seria uma violação de toda a lógica hermenêutica tentar anular essa estrutura fundamental com base em uma leitura literalista de um punhado de textos ambíguos.
+
