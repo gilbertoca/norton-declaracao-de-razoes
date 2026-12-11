@@ -8,17 +8,26 @@ Andrews Norton
 :numbered:
 :icons: font
 
-[preface]
-== Nota Editorial
-Tradução e estruturação modular em AsciiDoc da obra teológica de Andrews Norton.
+include::00a-nota-editorial.adoc[]
+
+include::00b-nota-sobre-a-traducao.adoc[]
 
 include::00-prefacio-e-noticia-biografica.adoc[]
+
 include::01-secao-1-e-2-proposito-e-trindade.adoc[]
+
 include::02-secao-3-falsidade-de-cristo-como-deus.adoc[]
+
 include::03-secao-4-e-5-origem-e-uniao-hipostatica.adoc[]
+
 include::04-secao-6-e-7-principios-hermeneutica.adoc[]
+
 include::05-secao-8-e-9-exame-de-passagens.adoc[]
+
 include::06-secao-10-doutrina-do-logos.adoc[]
+
 include::07-secao-11-conclusao.adoc[]
+
 include::08-apendice.adoc[]
+
 include::09-indices.adoc[]

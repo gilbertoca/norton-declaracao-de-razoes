@@ -1,15 +1,18 @@
+[discrete]
 == [Página 332 / Pág. 386 do PDF]
 
-=== Seção X: Ilustrações da Doutrina do Logos
+== Seção X: Ilustrações da Doutrina do Logos
 
 É nos escritos de Filo que encontramos primeiramente desenvolvida a doutrina do Logos; e suas concepções a esse respeito, bem como sobre outros temas ligados à teologia, merecem ser estudadas com atenção.
 
 Filo, como se recordará, era de Alexandria, contemporâneo de Cristo, um platônico judeu. Nenhum indivíduo, desde os tempos dos Apóstolos, com a possível exceção de Agostinho, exerceu influência tão considerável e duradoura sobre as opiniões de todo o mundo cristão como este judeu erudito e eloquente. Sua influência atuou por meio dos primeiros Padres cristãos, particularmente os de Alexandria. À distinção que assim alcançou, ele não tinha direito algum pela clareza ou coerência de suas especulações, nem por qualquer poder de argumentação. Em sua mente, a imaginação apoderara-se de todo o domínio da razão especulativa. Como intérprete, fundiu o sentido literal do Antigo Testamento e o refundiu em alegorias fantasiosas. Ao segui-lo em suas exposições, que constituem de longe a maior parte de suas obras, o leitor fica desnorteado por uma sucessão constante
 
+[discrete]
 == [Página 333 / Pág. 387 do PDF]
 
 de metamorfoses. Suas concepções insubstanciais sobre outros temas não retêm forma permanente. Mas às vezes ele derrama pensamentos nobres num fluxo de eloquência transbordante.footnote:[[Ver, por exemplo, uma passagem notável de Filo (*De Opificio Mundi*, c. 23. I. 15, 16), traduzida e ilustrada pelo Sr. Norton no *Christian Examiner* de setembro de 1827, Vol. IV, p. 377.\]] Sua moral é, em grande parte, correta; e, considerando sua época e as circunstâncias em que escreveu, maravilhosamente pura e elevada. Parece ter sido profundamente penetrado por sentimentos de verdadeira religião e, assim, separado, como os primeiros cristãos, do mundo ao seu redor. Embora tendesse ao ascetismo em sua moral e ao misticismo em seus sentimentos religiosos, deteve-se antes dos excessos de ambos. Suas concepções gerais da Divindade são as de um cristão esclarecido; e suas imaginações a respeito dos poderes e operações de Deus, se insustentáveis, raramente são ofensivas, mesmo para um leitor moderno. Suas especulações visionárias a respeito dele parecem ter sido repreendidas pelo gênio severo da religião judaica, e flutuar nos confins que separam a poesia e a retórica da filosofia. Em sua maior parte, fala de Deus não apenas como causa primeira, mas como agente imediato na produção dos seres e dos eventos, sem acrescentar nada a esse respeito às representações do Antigo Testamento. Há muitas passagens em que ele introduz o Logos, e outros poderes ou atributos de Deus, como agentes instrumentais da Divindade, que poderiam ser explicadas como linguagem de
 
+[discrete]
 == [Página 334 / Pág. 388 do PDF]
 
 ousada personificação, como a que se aplica à "Sabedoria" nos Provérbios e nos Apócrifos. Mas suas imaginações, ocasional ou permanentemente, passaram a opiniões; e há passagens em seus escritos que provam que ele às vezes, senão sempre, concebia o Logos e outros atributos de Deus como pessoas propriamente ditas. Daqueles relativos ao Logos já dei exemplos.
@@ -28,12 +31,14 @@ Depois das que foram mencionadas, segue-se no sistema uma série de emanações,
 
 Os Padres copiaram suas concepções, suas
 
+[discrete]
 == [Página 335 / Pág. 389 do PDF]
 
 distinções, sua linguagem e suas ilustrações. Nosso interesse é, consequentemente, despertado para conhecer tudo o que se possa saber de suas opiniões a esse respeito. A investigação nos mostrará quão imperfeita e mutável era sua noção de um Logos hipostasiado, e ao mesmo tempo nos abrirá um panorama de especulações a respeito da Natureza Divina, as mais estranhas aos nossos modos de pensar, mas que prevaleceram muito extensamente.
 
 Na seção anterior, apresentei aquela visão das opiniões de Filo a respeito de um Logos hipostasiado
 
+[discrete]
 == [Página 336 / Pág. 390 do PDF]
 
 que é a mais comumente apresentada. Mas há muito mais a saber. Consideremos primeiro como ele fala do Logos em relação à Sabedoria de Deus.
@@ -42,12 +47,14 @@ Com a Sabedoria de Deus, o Logos é expressamente identificado por Filo.footnote
 
 Mas, embora assim identifique a Sabedoria com o Logos ou Razão de Deus, ele, em outro lugar,
 
+[discrete]
 == [Página 337 / Pág. 391 do PDF]
 
 representa a Sabedoria como a mãe do Logos: "sendo seu Pai Deus, o Pai de Todos, e sua Mãe a Sabedoria, por quem todas as coisas são produzidas."footnote:[*De Profugis*, c. 20. I. 562.] Em outro lugar, sendo a figura tomada de uma passagem que ele está comentando, diz que "ao seu Logos Deus deu sua Sabedoria por país onde habite como natural do solo".footnote:[Ibid., c. 14. I. 557.]
 
 Repetidamente ele representa a Sabedoria como a Esposa de Deus e a Mãe de todas as coisas; do mesmo modo (para notar sua coincidência com os gnósticos) como, na teoria ptolomeu-valentiniana, o Silêncio, o Pensamento ou a Benevolência é atribuído como esposa ao Ser Divino. "Deus", diz ele, "podemos com razão chamar o Pai, e a Sabedoria a Mãe, deste universo"; e a linguagem que usa em referência a essa concepção é tão repugnante aos nossos sentimentos de decoro quanto a que Irineu atribui aos valentinianos.footnote:[*De Ebrietate*, c. 8. I. 361 (conf. Irineu, *cont. Hæreses*, Lib. I, c. 1). *Quod Det. Pot. insid. soleat*, c. 16. I. 201, 202. *De Cherubim*, c. 14. I. 148.] Em outro lugar, chama "a Virtude e a Sabedoria de Deus a mãe de todas as coisas"footnote:[*Legg. Allegorr.* Lib. II, c. 14. Opp. I. 75.]; e em outro lugar descreve a Sabedoria como a filha de Deus, "sempre deleitando-se, regozijando-se e exultando somente em Deus, seu Pai", onde, imediatamente depois, a identifica com o Logos.footnote:[Ibid., Lib. I, c. 19. Opp. I. 56.] Novamente, ele representa a Sabedoria, "a filha de Deus", como propriamente
 
+[discrete]
 == [Página 338 / Pág. 392 do PDF]
 
 chamada tanto masculina quanto feminina, tanto pai quanto mãe.footnote:[*De Profugis*, c. 9. I. 553.]
@@ -58,12 +65,14 @@ Deve-se ter em mente que o Logos hipostasiado é um atributo ou atributos hipost
 
 As seis cidades de refúgio, instituídas pela Lei judaica, são, segundo ele, símbolo de Poderes
 
+[discrete]
 == [Página 339 / Pág. 393 do PDF]
 
 de Deus, aos quais os homens podem fugir em busca de refúgio. A mais antiga, a mais forte, a melhor, a metrópole, da qual as outras são, por assim dizer, colônias, é o Logos Divino, a Mente, o Intelecto ou a Razão de Deus. As outras cinco são o Criativo, pelo qual ele fez o universo, que Moisés, segundo Filo, chamou Deus; o Régio, pelo qual ele o governa, e que leva o nome de Senhor; o Misericordioso; o Legislativo que ordena e recompensa; e o Legislativo que proíbe e pune. "Sobre todos esses últimos poderes está o Logos Divino, o mais antigo (ou venerável) das coisas inteligíveis, o mais próximo de Deus, nada intervindo entre ele e aquele Ser em quem repousa, Aquele que só verdadeiramente existe. Ele é o auriga dos Poderes de Deus, a quem Deus dá instruções para a reta condução do universo."footnote:[*De Profugis*, cc. 18, 19. I. 560, 561. A respeito dos Poderes Legislativos, cf. *De Sacrific. Abelis et Caini*, c. 39. I. 189.]
 
 Depois de ter dado diferentes explicações alegóricas dos dois Querubins que guardavam a porta do Paraíso, diz Filo: "Ouvi ainda uma doutrina mais elevada de minha alma, acostumada a ser divinamente inspirada e a proferir oráculos sobre coisas que ela própria ignora. Essa doutrina, se eu for capaz, darei de memória. Minha alma, então, disse-me que, com o único Deus que possui o verdadeiro ser, há dois Poderes supremos e principais, a Bondade e a Autoridade; que pela Bondade todas as coisas são feitas, e pela Autoridade a criação é governada; e que um terceiro, que liga ambos,
 
+[discrete]
 == [Página 340 / Pág. 394 do PDF]
 
 estando no meio entre eles, é a Razão (Logos), pois pela Razão (Logos) Deus tanto governa quanto é bom."footnote:[*De Cherubim*, c. 9. I. 143, 144.]
@@ -74,16 +83,19 @@ Quando esses Poderes são falados por Filo como sujeitos ao Logos, se ele consid
 
 Mas a ideia da conversão de um atributo ou
 
+[discrete]
 == [Página 341 / Pág. 395 do PDF]
 
 poder de Deus em pessoa não adquirira tal fixidez e forma permanente nas especulações de Filo como na doutrina católica do Logos, ou no sistema de Eões de Ptolomeu. Assim, os dois Poderes supremos de Deus, cujos nomes são "Deus" e "Senhor", podem muitas vezes parecer ser apenas dois aspectos ou caracteres sob os quais ele considerava o Ser Supremo. Depois de ter falado deles, pelos nomes de Criativo e Régio, como simbolizados pelos dois Querubins que cobriam o propiciatório, e de os ter intitulado, como de costume, "Deus" e "Senhor", ele defende sua explicação dizendo: "Pois Deus, sendo deveras único, é verdadeiramente um Criador, visto que trouxe à existência as coisas que não eram, e um Rei por natureza, pois ninguém pode com mais justiça governar o que foi feito do que aquele que o fez."footnote:[*De Mose*, Lib. I, c. 8. Opp. II. 150.] Em outro lugar, diz: "É costume usar duas apelações da Causa Primeira, a de 'Deus' e a de 'Senhor'."footnote:[*Quis Rerum div. Hæres*, c. 6. I. 476.] Contudo, não há passagem em seus escritos que pareça resolver mais claramente esses dois em meros atributos ou caracteres de Deus do que uma que é seguida por tal descrição de sua agência pessoal que necessariamente implica a concepção de serem pessoas distintas de Deus. É em seu livro sobre Abraão; onde ele alegoriza o aparecimento dos três anjos a Abraão na planície de Manre. Quando a alma, diz ele, está circundada pela luz divina, discerne três aparências de um único objeto, a aparência de Um como propriamente existente, e de dois outros como sombras irradiadas
 
+[discrete]
 == [Página 342 / Pág. 396 do PDF]
 
 dele, como às vezes, no mundo dos sentidos, vemos duas sombras de um objeto material. Dessas aparências, a do meio é o Pai de Todos, Aquele que É; as dos lados são seus dois Poderes mais veneráveis, os mais próximos de si, o Criativo, Deus, e o Régio, Senhor. Filo acrescenta então que Deus, assim acompanhado, apresenta às vezes uma e às vezes três imagens à visão mental: uma, quando a alma, inteiramente purificada, se eleva acima de toda ideia de pluralidade àquela forma não misturada de ser que não admite mistura, único e inteiramente independente; três, antes que ela seja ainda iniciada nos maiores mistérios, e não possa contemplar Aquele que É por si só, mas necessite do auxílio de algo além, e o veja por meio de suas obras, como criando ou governando.footnote:[*De Abrahamo*, c. 24. II. 18, 19. Cf. *De Sacrificiis Abelis et Caini*, c. 15. I. 173, 174. &#91;A última passagem é citada no *Christian Examiner* de maio de 1836, Vol. XX, pp. 231, 232.&#93;]
 
 Filo pareceria aqui pretender que a linguagem a respeito dos dois Poderes principais de Deus, quando se fala deles como pessoas distintas, é apenas um modo figurado de representar as operações do Ser Divino, acomodado à fraqueza daqueles que não o podem compreender como ele é. Mas, à medida que prossegue, no seu empenho em provar que o relato dos três anjos que apareceram a Abraão deve ser alegorizado como relativo a Deus e seus dois Poderes assistentes, ele apresenta uma visão oposta. Na narrativa da destruição de Sodoma, que se segue imediatamente, apenas
 
+[discrete]
 == [Página 343 / Pág. 397 do PDF]
 
 dois anjos são mencionados.footnote:[Gênesis xix. 1 e segs.] Isto, em sua opinião, confirma seu modo de interpretar o relato anterior. Aquele que se retirara era Deus; os dois que ficaram eram seus dois Poderes, pois Deus julgou conveniente conceder favores imediatamente de si mesmo, mas confiar ao ministério de seus Poderes a inflição do castigo. O Beneficente (outro nome, recorde-se, do Criativo) e o Disciplinar (ou Régio) estavam ambos presentes: o primeiro para preservar a cidade de Zoar, que foi salva, e o último para destruir as outras quatro cidades da planície.footnote:[Cf. Gênesis xiv. 2, 3.] A Deus, usando assim o ministério de seus Poderes, Filo compara os reis humanos que concedem favores em pessoa, mas punem pelo ministério de outros.footnote:[*De Abrahamo*, c. 28. II. 21, 22.]
@@ -92,12 +104,14 @@ Por esta e por outras representações semelhantes, Filo mostra que ele frequent
 
 Quando, porém, a luz de sua filosofia brilhou plenamente em torno dele, Filo discerniu não apenas aqueles Poderes hipostasiados de Deus que foram mencionados, mas muitos outros, que excedem em número
 
+[discrete]
 == [Página 344 / Pág. 398 do PDF]
 
 os Eões gnósticos. Para declarar um fato para o qual, por estranho que seja, o que precede pode oferecer alguma preparação, Filo, como platônico, hipostasiava, em geral, os Poderes de Deus. Ao comentar a história da torre de Babel, ele pergunta a quem Deus se dirigiu quando disse: "Vinde, desçamos e confundamos ali a sua linguagem." "Parece", diz ele, "que se dirige a alguns como colaboradores." Mas Deus é o único Autor, Pai e Senhor do Universo. Como, então, explicar as palavras? Deus, responde ele, sendo um, está cercado por inúmeros Poderes, todos empregados no serviço e benefício da criação. A esses Poderes os anjos são ministros assistentes, e todo o exército de cada um está sob a direção de Deus. "É próprio, então, que o Rei converse com seus Poderes e use seu ministério em atos que não é conveniente que Deus efetue sozinho." "Percebendo o que era adequado para si e para suas criaturas, deixou algumas coisas para serem realizadas por seus Poderes subordinados; não lhes concedendo, contudo, autoridade independente para completar qualquer coisa por sua própria habilidade, para que algum erro não fosse introduzido nas obras da criação."footnote:[*De Confusione Linguarum*, cc. 33, 34. I. 430–433.]
 
 Depois de uma expressão tão clara, da parte de Filo, de sua concepção dos Poderes de Deus como agentes pessoais distintos de Deus, é desnecessário prosseguir com a passagem que citei, na qual essa concepção é ainda mais desen-
 
+[discrete]
 == [Página 345 / Pág. 399 do PDF]
 
 volvida, ou produzir longamente outras do mesmo teor.footnote:[As seguintes passagens podem ser consultadas sobre este assunto. *De Mundi Opificio*, c. 24. I. 16, 17. *De Plantatione*, c. 12. I. 336, 337. *De Confusione Linguarum*, c. 27. I. 425. *De Migrat. Abrahami*, c. 32. I. 464. *De Profugis*, c. 13. I. 556. *De Legat. ad Caium*, c. 1. II. 546.]
@@ -106,6 +120,7 @@ Passamos a outras concepções de Filo, concepções que apresentam novas analog
 
 Depois de comparar o mundo arquetípico ao plano que um arquiteto forma de uma cidade que está para construir, e de representar seu assento como sendo o Logos (ou Intelecto) Divino, Filo apresenta a outra concepção aparentemente muito diferente que acabei de mencionar. "Para falar claramente", diz ele, "o mundo inteligível [o mundo das Ideias] não é outra coisa senão o Logos do Criador, assim como a cidade inteligível é apenas o processo de pensamento no arquiteto, considerando como formar uma cidade sensível por meio de uma inteligível. Esta não é a minha doutrina,
 
+[discrete]
 == [Página 346 / Pág. 400 do PDF]
 
 mas a de Moisés. Pois, ao descrever a produção do homem, ele declara expressamente que ele foi formado à Imagem de Deus [isto é, à imagem do Logos, que Filo considera como a Imagem de Deus]. Mas se uma parte é imagem dessa Imagem [o Logos], é claro que todas da mesma espécie, todo o mundo sensível, que é maior que o homem, é cópia da Imagem Divina. E é manifesto que o selo arquetípico, que dizemos ser o mundo inteligível, deve ser o exemplar arquetípico, a Ideia das Ideias, o Logos de Deus."footnote:[*De Mundi Opificio*, c. 6. I. 5.]
@@ -116,10 +131,12 @@ Assim, segundo uma concepção de Filo, o Logos era o Intelecto hipostasiado de 
 
 Ele diz que, quando Moisés desejou ver a
 
+[discrete]
 == [Página 347 / Pág. 401 do PDF]
 
 glória de Deus, isto é, os Poderes que circundam Deus, "Deus lhe respondeu: Os Poderes que desejas ver são inteiramente invisíveis e inteligíveis [isto é, objetos apenas do intelecto], sendo eu mesmo invisível e inteligível. Chamo-os inteligíveis, não como se já tivessem sido compreendidos pelo intelecto, mas porque, se for possível que sejam compreendidos, não pode ser pelos sentidos, mas pelo intelecto em seu mais alto estado de pureza. Mas, embora sua essência seja assim incompreensível, eles emitem à vista impressões e imagens de sua energia. Pois, assim como os selos usados pelos homens imprimem inúmeras marcas sobre a cera ou qualquer material semelhante, sem perder nada de sua substância, assim se deve entender que os Poderes ao meu redor dão qualidades às coisas sem qualidade, e formas às coisas sem forma, permanecendo sua natureza eterna inalterada e sem perda. Alguns entre os homens, não impropriamente, os chamam Ideias. Eles conferem a cada ser suas propriedades peculiares."footnote:[O original desta e da frase anterior não admite tradução literal. É como segue: "Ὀνομάζουσι δ' αὐτὰς οὐκ ἀπὸ σκοποῦ τινες τῶν παρ' ὑμῖν Ἰδέας, ἐπειδὴ ἕκαστον τῶν ὄντων ἰδιοτροποῦσι."] "Não era próprio", segundo Filo, "que Deus mesmo moldasse a massa ilimitada e caótica da matéria; mas, por meio de seus Poderes incorpóreos,
 
+[discrete]
 == [Página 348 / Pág. 402 do PDF]
 
 cujo nome próprio é Ideias, deu a cada espécie de coisa a forma que lhe era adequada."footnote:[*De Sacrificantibus*, c. 13. II. 261.]
@@ -130,6 +147,7 @@ As imaginações de Filo a respeito dos Poderes de Deus, como Ideias do mundo ar
 
 "Alguns dos platônicos e pitagóricos", diz Cudworth, "declarando a segunda hipóstase de sua Trindade [o Intelecto, Nous, correspondente ao Logos de Filo] ser o mundo arquetípico ou, como Filo o chama, o mundo composto e formado de Ideias, e que contém em si todas aquelas espécies de coisas inteligivelmente que estão neste mundo inferior sensivelmente; e concluindo ainda que todas essas várias Ideias deste mundo arquetípico são realmente tantas substâncias distintas, animais e deuses, fizeram, portanto, que aquela segunda hipóstase não fosse um só Deus, mas uma congérie e amontoado de deuses."footnote:[*Intellectual System*, p. 553. &#91;Cap. IV, § 36. Vol. I, p. 729, ed. Andover.&#93;] Essas Ideias eram concebidas como existentes em Deus, como Ideias de Deus. São, na linguagem de Filo, os Poderes de Deus, que fazem com que todas as coisas no universo criado sejam o que são.
 
+[discrete]
 == [Página 349 / Pág. 403 do PDF]
 
 São, como diz Cudworth, "animais e deuses", isto é, em outros termos, pessoas divinas. Para mais ilustração deste assunto, remeto ao capítulo que citei, o quarto do *Intellectual System*, sem, contudo, pretender implicar qualquer assentimento geral às observações e inferências de Cudworth.
@@ -152,24 +170,28 @@ ____
 
 A imaginação de Filo com que no momento mais nos ocupamos é aquela pela qual ele convertia os atributos de Deus em pessoas propriamente ditas. A mesma concepção, se concepção se pode chamar, o mesmo agregado informe de ideias antagônicas, é uma que fez sua aparição em vários sistemas. Aparece, como vimos, nas teorias dos últimos platônicos. Era, como estou agora para mostrar, a base da doutrina do Logos, tal como sustentada pelos Padres dos quatro primeiros séculos. É a chave do sistema gnóstico
 
+[discrete]
 == [Página 350 / Pág. 404 do PDF]
 
 de Eões, sendo os Eões derivados atributos e Ideias hipostasiados. É o princípio essencial das especulações dos cabalistas judeus a respeito da Divindade; e, por conexões que até agora não foram traçadas, apresenta-se amplamente desenvolvido na teologia dos brâmanes.
 
 Do obscuro sistema dos Eões gnósticos, seria fora de propósito entrar aqui em qualquer outra explicação além da que foi dada incidentalmente. Entre as especulações dos cabalistas e as de Filo e dos últimos platônicos há muita coincidência, particularmente no que diz respeito ao tópico diante de nós. "Os cabalistas", diz Basnage, "considerando Deus como uma essência infinita e incompreensível, entre a qual e as coisas criadas não pode haver comunicação imediata, imaginaram que ele se deu a conhecer, e operou, por suas perfeições, que dele emanaram." "É estilo deles", diz ele, "falar das perfeições de Deus como de pessoas diferentes de sua essência."footnote:[*Histoire des Juifs*, Liv. III, c. 14.] A primeira e maior das emanações dele denominam "Adam Kadmon". É nele que os Poderes de Deus se manifestam; ele é a fonte de toda existência subsequente. Corresponde ao Logos de Filo e dos Padres cristãos, e ao Nous ou Intelecto dos últimos platônicos e gnósticos. Era o protótipo do homem, como o Logos é representado por Filo. Por meio dele se desenvolveram dez atributos
 
+[discrete]
 == [Página 351 / Pág. 405 do PDF]
 
 da Divindade, denominados "Sephiroth" ou "Esplendores", cada um tendo seu nome apropriado. Essas emanações são os Poderes hipostasiados de Deus, por meio dos quais ele se manifesta.
 
 No capítulo do qual citei, Basnage está disposto a considerar todo o sistema dos cabalistas como alegoria, e sua linguagem a respeito do caráter pessoal dos Sephiroth como figurada. Mas diz ele: "Eles levam tão longe suas alegorias que é difícil segui-los; falam tão frequentemente dessas perfeições como de outras tantas pessoas diferentes, que é necessária a maior atenção para não ser enganado." Se, contudo, os cabalistas não tivessem concebido essas perfeições como pessoas propriamente ditas, não as teriam representado como emanando. Basnage, de fato, parece ter abandonado essa visão de seu sistema num volume posterior;footnote:[*Lit.* IV, c. 8.] no qual supõe que os cabalistas as consideravam "como condensações emanantes daquela luz divina que, segundo eles, era a substância de Deus, tendo uma espécie de existência separada dele, embora sempre próxima dele". No capítulo do qual citei por último, ele declara que eles acreditavam em quatro modos de criação, ou de produção do ser. O primeiro era a emanação da substância de Deus. Os Sephiroth foram por eles colocados no Mundo das Emanações, correspondente ao Pleroma dos gnósticos. Os cabalistas sustentavam que havia uma só substância no
 
+[discrete]
 == [Página 352 / Pág. 406 do PDF]
 
 universo, a de Deus — doutrina fundamental na teologia dos hindus. Daí eles atribuiriam personalidade real aos Sephiroth, igualmente como a outros seres compostos dessa única substância. É a certeza de que os Sephiroth eram atributos de Deus, e a impossibilidade real de um atributo ser pessoa, que levou às tentativas ineficazes de alegorizar seu sistema. Uma causa semelhante operou do mesmo modo em relação a outros sistemas de tipo assemelhado, especialmente o dos gnósticos. Mas a verdade é que, em todos esses sistemas, os atributos de Deus eram considerados tanto como atributos quanto como pessoas, ou, para expressar a imaginação por um único termo, como atributos hipostasiados.
 
 No que diz respeito à mitologia dos hindus, todo aquele que deu atenção ao assunto sabe que uma de suas características mais distintivas é a hipostasiação dos atributos e manifestações da Divindade. Um Ser Supremo é reconhecido, mas nenhum culto lhe é prestado. Ele se manifesta, supõe-se, sob três hipóstases, como o Criador, Brahma; o Preservador, Vishnu; e o Destruidor, ou Transformador de Formas, Siva; com suas Energias acompanhantes, igualmente hipostasiadas como femininas. Siva ou Vishnu, sozinhos, ou ambos em conexão, com exclusão de Brahma, são hoje adorados como Supremos. A todos os três, e às deusas que lhes estão associadas, são atribuídos caracteres pessoais e ações pessoais, e tais também que são os mais repugnantes às nossas concepções da Divindade.
 
+[discrete]
 == [Página 353 / Pág. 407 do PDF]
 
 Mas esses não são os únicos atributos divinos hipostasiados pelos hindus. "O Veda, tendo, em primeiro lugar, personificado todos os atributos e poderes da Divindade, e também os corpos celestes e os elementos naturais, trata deles, em conformidade com a ideia de personificação, nas passagens subsequentes, como se fossem seres reais, atribuindo-lhes nascimento, animação, sentidos e acidentes, bem como suscetibilidade de aniquilação."footnote:[Rammohun Roy, *Second Defence of the Monotheistical System of the Veds*, p. 17, nota.]
@@ -178,34 +200,40 @@ O autor de quem fiz o último extrato, um dos homens mais esclarecidos que a Ín
 
 Ao procurar apreender o processo de pensamento que assim levou à hipostasiação dos poderes e atributos da Divindade, talvez nos auxilie recordar a maneira pela qual a mente humana foi decomposta, e suas faculdades, afeições e relações personi-
 
+[discrete]
 == [Página 354 / Pág. 408 do PDF]
 
 ficadas. As qualidades, atos e mesmo sofrimentos de pessoas reais são familiarmente atribuídos a elas. Falamos de sermos governados pela Razão, e da Razão como desnorteada; a Esperança nos anima e nos conduz; a Imaginação nos pinta cenas mais belas do que a realidade apresenta; a voz do Dever deve ser obedecida sem hesitação; e a Consciência é a vice-gerente de Deus dentro de nós. Todas essas expressões reconhecemos imediatamente como meramente figuradas; porque conhecemos demasiado bem o assunto a que se referem para as entendermos de outro modo. Podemos considerar a razão como uma faculdade da mente e, ao mesmo tempo, imaginar a razão para nós mesmos como uma pessoa, sem dificuldade ou absurdo. Mas em relação a assuntos que apresentam considerável grau de obscuridade, como, por exemplo, a mente de Deus, nada é mais comum do que a linguagem figurada endurecer, se assim posso falar, em literal. Uma imaginação facilmente se transforma numa suposta apreensão. Há uma tendência em toda ideia que habita longamente a mente a assumir um caráter de realidade.footnote:[Ver antes, pp. 313, 334, 338. — "Embora a concepção vívida não seja, como se disse, crença, contudo passamos facilmente dela à opinião de que o que se apresenta à nossa apreensão em contornos tão bem definidos e cores permanentes deve ter uma existência real." (Artigo do Sr. Norton sobre a Autoria da Epístola aos Hebreus, no *Christian Examiner* de janeiro de 1828, Vol. V, p. 38.)] À admissão de metáforas como verdades literais deve ser atribuída grande parte dos erros e loucuras, e consequentemente dos vícios, dos homens. Esses erros, também, muitas vezes é difícil expulsar; pois quando a concepção imaginária que
 
+[discrete]
 == [Página 355 / Pág. 409 do PDF]
 
 se introduziu fora de lugar é dificilmente pressionada, pode assumir por um momento seu caráter próprio e recuar para sua própria esfera, pronta a retornar e reassumir seu reinado sempre que o conflito terminar.
 
 Chegamos agora ao propósito para o qual entrei nas explicações precedentes. Vimos quão extensamente prevaleceu a doutrina dos atributos hipostasiados de Deus. Essa doutrina é em si tão ininteligível, e tão estranha à filosofia do dia presente, que não é estranho que o fato de sua prevalência, e mesmo de sua existência, tenha sido apenas imperfeitamente apreendido; e que os investigadores modernos, quando perceberam que algum objeto de pensamento era considerado um atributo de Deus, tenham suposto que ele não poderia também ser considerado pessoa propriamente dita. Mas não há dúvida de que essas concepções, por mais incongruentes que fossem, foram reunidas. Foi nesse modo de apreender o Ser Divino
 
+[discrete]
 == [Página 356 / Pág. 410 do PDF]
 
 que a doutrina da Trindade teve sua origem. O Logos dos quatro primeiros séculos era, na visão dos Padres, tanto um atributo ou atributos de Deus quanto pessoa propriamente dita. Sua filosofia era, em geral, a dos últimos platônicos, e eles transferiram dela para o Cristianismo esse modo de concepção.
 
 Ao tratar desse fato, tão estranho, e que será tão novo para muitos leitores, citarei primeiro uma passagem de Orígenes, cuja coincidência com as concepções de Filo e dos últimos
 
+[discrete]
 == [Página 357 / Pág. 411 do PDF]
 
 platônicos é patente. Comentando a introdução do Evangelho de São João, ele faz, como já disse antes,footnote:[Ver antes, p. 335, nota.] uma distinção entre a Sabedoria e o Logos de Deus, e supõe que seu Logos esteja compreendido em sua Sabedoria. O Filho, ou Cristo, ele representa como sendo tanto o Logos quanto a Sabedoria de Deus. Da Sabedoria de Deus ele fala assim:footnote:[Opp. IV. 39, 40.] "Nem devemos omitir que Cristo [ou Jesus, pois Orígenes usa os nomes indiscriminadamente] é propriamente a Sabedoria de Deus; e é, portanto, assim denominado. Pois a Sabedoria do Deus e Pai de Todos não tem seu ser em meras concepções, análogas às concepções nas mentes humanas. Mas se alguém for capaz de formar uma ideia de um ser incorpóreo de diversas formas de pensamento que compreendem os logoi [as formas arquetípicas] de todas as coisas, um ser dotado de vida e tendo, por assim dizer, uma alma, saberá que a Sabedoria de Deus, que está acima de toda criatura, pronunciou corretamente a respeito de si mesma: 'O Senhor me criou, o princípio, seu caminho para suas obras.'"footnote:[Prov. viii. 22, segundo algum exemplar da Septuaginta, ou outra tradução grega, usada por Orígenes.]
 
 Nessa passagem, a Sabedoria própria de Deus é hipostasiada e descrita como o Logos de Filo, ou o Nous (Intelecto) dos últimos platônicos. Um pouco depois, há o seguinte relato do Logos e de outros Poderes de Deus como hipostasiados, correspondendo igualmente às concepções de Filo e dos platônicos. Tendo declarado que o Logos está compreendido na Sabedoria de Deus, ele passa
 
+[discrete]
 == [Página 358 / Pág. 412 do PDF]
 
 a ensinar que ele tem ainda "um ser próprio distinto, de modo a possuir vida em si mesmo". Para compreender isso, diz ele: "Devemos falar não apenas do Poder, mas dos Poderes de Deus. Assim, 'o Senhor dos Poderes'footnote:[Κύριος τῶν δυνάμεων, LXX. A tradução da Versão Comum é 'Senhor dos Exércitos'.] é uma expressão que ocorre frequentemente, na qual por 'Poderes' se entendem certos seres vivos, racionais e divinos, o mais alto e melhor dos quais é Cristo, que é chamado não apenas a Sabedoria, mas o Poder de Deus. Havendo, então, muitos Poderes de Deus, cada um dos quais tem seu ser distinto, e a todos os quais o Salvador excede, Cristo deve ser considerado o Logos [a Razão Suprema sobre todos os outros Poderes racionais], tendo sua existência pessoal no Princípio, isto é, na Sabedoria; diferindo daquela Razão que existe em nós e não tem ser distinto fora de nós."footnote:[Opp. IV. 47.]
 
 Por obscuras que essas passagens possam ser para quem não está familiarizado com as concepções e a linguagem da filosofia a que pertencem, são ainda suficientemente claras quanto ao ponto principal que foram trazidas para estabelecer. É um fato, contudo, que não foi, sob nenhum de seus aspectos, advertido pela grande maioria dos escritores que trataram da doutrina da Trindade. Das notícias relativas a ele, há uma de Clarke, em sua *Scripture Doctrine of the Trinity*,footnote:[Parte II, § 18, Notas, 3ª ed.] que pode valer a pena trazer à frente, antes de aduzir
 
+[discrete]
 == [Página 359 / Pág. 413 do PDF]
 
 mais citações dos Padres. Apresento-a de forma um tanto abreviada.
@@ -218,6 +246,7 @@ mais citações dos Padres. Apresento-a de forma um tanto abreviada.
 
 "Por volta do tempo do Concílio de Niceia, falavam com mais incerteza; às vezes argumentando que o Pai, considerado sem o Filho, estaria sem Razão e sem Sabedoria; o que é diretamente supor que o Filho não é nada mais que um atributo do Pai; e contudo, em outras ocasiões, sustentando expressamente que ele era verdadeira e perfeitamente um Filho. Mas a maior parte concordava nesta última noção, de que ele era uma pessoa real."
 
+[discrete]
 == [Página 360 / Pág. 414 do PDF]
 
 Nessa passagem há dois erros. O primeiro é a implicação de que a concepção do Logos como atributo era mais prevalecente por volta do tempo do Concílio de Niceia do que antes. Ao contrário, a ideia fundamental do Logos era a de um atributo de Deus. Atributo seu era concebido ser, igualmente como a razão é um atributo do homem. O outro erro está na suposição de que os Padres que falavam do Logos como pessoa não podiam também tê-lo imaginado como atributo. Os Padres dos quatro primeiros séculos, em geral, criam (se é que se pode usar a palavra crer) que o Logos era tanto um atributo quanto uma pessoa. Citarei alguns exemplos de sua linguagem.
@@ -226,54 +255,64 @@ Justino Mártir, falando de seu "segundo deus", que mencionei anteriormente,foot
 
 Sobre este assunto, Irineu caiu, se é possível, em maior confusão e contradições do que os outros escritores de sua época. Ele frequentemente fala do Logos ou Filho como de uma pessoa distinta de Deus, e o descreve como ministro da vontade de Deus. Ele mesmo diz que São João ensina sua geração "eficaz"footnote:[*Efficabilem*, isto é, *efficacem*. Lib. III, c. 11, § 8; cf. Lib. II, c. 17, § 2.], que, segundo seu uso dessa linguagem em outros lugares, deve significar sua produção da substância de Deus como em todos os aspectos uma pessoa propriamente dita. Mas em seu zelo contra
 
+[discrete]
 == [Página 361 / Pág. 415 do PDF]
 
 a doutrina gnóstica da emanação, ele não só usa linguagem que mostra que considerava o Logos um atributo, mas também linguagem que é inconsistente com a imaginação de ele ser outra coisa que não um atributo. Referindo-se à primeira das emanações gnósticas, o Intelecto ou Mente, e à segunda, o Logos, a Razão, diz ele: "O Pai de Todos não é um ser composto, algo além da Mente; mas a Mente é o Pai, e o Pai é a Mente." Tendo assim identificado a Mente ou Intelecto com o Pai, ele imediatamente passa a identificar o Intelecto com a Razão ou o Logos.footnote:[Lib. II, c. 17, § 7.] Em outra passagem, descreve Deus como sendo "todo Mente e todo Logos". "Seu pensamento", diz ele, "é seu Logos, e seu Logos é sua Mente, e a Mente que tudo abrange é o próprio Pai."footnote:[Lib. II, c. 28, § 5.] Falando um pouco antes do sistema gnóstico como consistindo em transferir a Deus concepções de diferentes afeições e faculdades da mente humana, ele considera irreverente considerar a Divindade assim afetada e dividida, "sendo Deus todo mente, toda razão (ratio, isto é, Logos), um só espírito operante, toda luz, sempre o mesmo sem mudança".footnote:[Lib. II, c. 28, § 4. Ver ainda sobre este assunto, Lib. II, c. 13.]
 
 De muitas passagens que se poderiam citar, é meu propósito produzir apenas algumas, para ilustrar claramente as concepções dos Padres sobre este assunto. Clemente de Alexandria diz: "O Logos do Pai de Todos é a sabedoria e a bondade de Deus tornadas clarissimamente manifestas, seu poder onipotente e verdadeiramente divino, seu soberano
 
+[discrete]
 == [Página 362 / Pág. 416 do PDF]
 
 vontade."footnote:[*Stromat.* V, § 1, pp. 646, 647.] Seu significado é que o Logos denota os atributos de Deus como manifestados na criação e no governo do universo; mas não há dúvida de que ele também considerava o Logos como pessoa. Por Tertuliano, Cristo é descrito como "o poder de Deus e o espírito de Deus, o discurso (sermo), e a sabedoria, e a razão, e o Filho de Deus".footnote:[*Apologet.* § 23.] Citei passagens de Orígenes em que ele representa tanto a Sabedoria de Deus quanto o Logos ou Razão de Deus como seres vivos. Na seguinte, o Logos desvanece-se numa tênue Ideia platônica. "Somos censurados por Celso", diz ele, "por evitarmos as más ações, e reverenciarmos e honrarmos a Virtude como produzida por Deus e sendo o Filho de Deus. Se falamos de um segundo deus, entenda-se que não queremos dizer outra coisa senão aquela Virtude que compreende todas as virtudes [isto é, a Ideia mais genérica da virtude] e aquela Razão (Logos) que compreende as razões de todas as coisas propriamente naturais e tendentes ao bem do universo."footnote:[*Contra Celsum*, Lib. V, § 39. Opp. I. 608.] O Filho, ele ensina expressamente em outro lugar, é a Sabedoria de Deus existente substancialmente.footnote:[Em seu *Comentário sobre João*, já citado, e em sua obra *De Principiis*, Lib. I, c. 2.]
 
 Petáviio, num dos capítulos de seus *Theologica Dogmata*,footnote:[*De Trinitate*, Lib. VI, c. 9.] discute a questão "se o Filho é a própria sabedoria pela qual o Pai é sábio" — *An ipsa sapientia qua Pater sapiens est*
 
+[discrete]
 == [Página 363 / Pág. 417 do PDF]
 
 *sit Filius*. Depois de mostrar que esta era a doutrina comum dos Padres (*plerique sic existimasse videntur*), ele produz em favor da opinião oposta, que ele mesmo sustenta, apenas a autoridade vacilante de Agostinho, que retratou a respeito deste assunto a opinião comum, que outrora afirmara. O grande argumento de Atanásio e seus seguidores para a eternidade do Logos era que Deus, sendo sempre racional, sempre teve a Razão (o Logos) dentro de si. "Não há outra sabedoria", segundo Atanásio, "no Pai, senão o Senhor (Cristo)."footnote:[*Epistola Encyclica contra Arianos*, § 14. Opp. I. 284, ed. Beneditina.] "O Filho", diz ele, "é a própria sabedoria, a própria razão, o próprio poder do Pai."footnote:[*Contra Gentes*, § 46. Opp. I. 46.] Ele era descrito por outros como o poder, a onipotência e a vontade do Pai. É desnecessário, a este respeito, citar as passagens por extenso,footnote:[Muitas passagens nesse sentido podem ser encontradas no primeiro volume da obra de Petáviio, Lib. V, c. 8. A respeito de todo este tópico, o leitor que deseje prosseguir a investigação pode consultar Petáviio, como já referido, e igualmente *De Trinitate*, Lib. I, cc. 3, 4, 5; e a *History of Early Opinions* de Priestley, Vol. II, pp. 44–144. Há erros consideráveis em Priestley, mas nenhum que afete essencialmente seu argumento, ou que seja provável, com uma exceção, embaraçar ou induzir muito em erro seu leitor. Um é que Filo considerava a personalidade do Logos como apenas ocasional, noção para a qual não há fundamento em suas obras. Mas o erro particular a que me referi é a implicação, em várias passagens, de que o Logos concebido como pessoa não era concebido como sendo ao mesmo tempo um atributo — que ele era apenas considerado como tendo sido primeiro um atributo e depois uma pessoa. Foi de fato, como foi mostrado por Priestley e outros, a doutrina expressa de vários dos Padres que o Logos, existindo primariamente em Deus, foi depois "gerado" e proferido como o Filho, pelo ato voluntário do Pai, para ser seu agente na criação do mundo. A doutrina é assim expressa, por exemplo, por Prudêncio: "Ex ore quamlibet Patris / Sis ortus, et Verbo editus, / Tamen paterno in pectore / Sophia callebas prius." &#91;*Cathemerin.* XI. 17.&#93; Os Padres que sustentavam esta doutrina são comumente supostos não ter atribuído personalidade ao Logos antes de sua geração e emanação. Mas eles em parte alguma, creio eu, afirmam expressamente que ele então não era pessoa; e ainda menos se deve pensar que, após sua geração, deixaram de considerá-lo um atributo.] ou aduzir
 
+[discrete]
 == [Página 364 / Pág. 418 do PDF]
 
 prova adicional do fato geral sustentado. Mencionarei apenas mais uma concepção, mais estranha que as já notadas. "Talvez", diz Orígenes, "se nos for permitido especular ainda mais, possamos conceber o Filho Unigênito como a alma de Deus. Pois assim como a alma colocada dentro do corpo move cada parte e excita todas as suas operações, assim o Filho Unigênito de Deus, que é sua razão (Verbum, isto é, Logos) e sabedoria, estando colocado dentro dele, estende-se a todos os poderes de Deus e os alcança."footnote:[*De Principiis*, Lib. II, c. 10, § 5. Opp. I. 96.] A extravagância dessa imaginação torna-se talvez mais impressionante quando a comparamos com a linguagem forte de Orígenes a respeito da inferioridade do Filho ao Pai.
 
 Em todos os sistemas antes mencionados, em que atributos de Deus foram hipostasiados, com a
 
+[discrete]
 == [Página 365 / Pág. 419 do PDF]
 
 exceção da forma posterior da ortodoxia trinitariana, esses atributos, quando concebidos como pessoas, foram considerados muito inferiores a Deus. A natureza, de fato, e as operações do atributo pertencem e devem ser referidas imediatamente a Deus. É indiferente dizer que o universo foi criado pelo poder ordenador do Ser Supremo, ou criado pelo Ser Supremo, se usarmos o primeiro termo apenas para denotar um atributo. Mas quando um caráter pessoal é sobreposto a esse atributo, então o novo ser torna-se, como pessoa, inferior ao Supremo. Ele não é Deus, mas apenas um deus. Contudo, no que diz respeito ao Logos cristão, sendo sua substância concebida como derivada da substância da Divindade, como gerada dela — uma prolação ou emanação dela, como um riacho de uma fonte, um ramo de uma árvore, ou raios de luz do sol —, ele era, sob este aspecto, bem como sob a relação de um atributo, até certo ponto identificado com Deus pelos primeiros Padres. Até certo ponto apenas, pois, em referência à totalidade de
 
+[discrete]
 == [Página 366 / Pág. 420 do PDF]
 
 cada um, era considerado por eles como um ser muito inferior a Deus.footnote:[[Assim se torna não raramente difícil determinar, em passagens em que o nome Θεός, ou Deus, é aplicado pelos primeiros Padres ao Logos, ou Filho, ou Cristo, se devemos considerá-lo como um apelativo, ou como devendo ser referido, por meio do Logos, ao Ser Supremo, com quem o Logos é considerado parcialmente identificado. Estou ciente de que a frase "parcialmente identificado" é um absurdo em termos; mas a imaginação de que falo era absurda, e só tal linguagem pode transmitir uma justa concepção dela. Por isso a tradução das passagens referidas se torna uma questão de investigação e juízo, e muitas vezes, pela significação indistinta e variável dos termos em questão, e pelo nosso diferente uso do nome "Deus", é quase impossível explicar seu sentido em inglês por mera tradução. &#91;Ver antes, p. 120, nota.&#93;\]] A mesma inferioridade era atribuída pelos gnósticos aos Eões derivados; pelos últimos platônicos, à segunda pessoa de sua Trindade, Nous, ou Intelecto, considerada em referência à primeira; pelos cabalistas, aos seus Sephiroth; e pelos hindus, a todos os seus atributos hipostasiados. No que diz respeito ao Logos, predominando a imaginação de uma pessoa sobre a de um atributo, e sendo essa pessoa considerada muito inferior a Deus, abriu-se o caminho para a doutrina ariana, que, abandonando a ideia de um atributo e rejeitando a crença de que o Logos era uma emanação da substância da Divindade, considerava-o apenas como pessoa e o reduzia à categoria dos seres criados. Mas isto produziu uma reação da parte de seus oponentes católicos, que, em consequência, elevaram o
 
+[discrete]
 == [Página 367 / Pág. 421 do PDF]
 
 Logos ou Filho ao que chamavam uma igualdade com Deus, ou o Pai, embora a considerassem uma igualdade derivada e subordinada.
 
 As ilustrações que dei estão longe de apresentar uma visão completa da confusão e incoerência de pensamento que prevaleceu entre os Padres católicos. Mas são, talvez, suficientes para estabelecer o fato de que o Logos era considerado pelos Padres tanto como um atributo de Deus quanto como uma pessoa distinta; correspondendo a um modo de concepção, ou antes uma imaginação, que se difundiu amplamente por diferentes sistemas de teologia; — uma imaginação tão incongruente que aqueles que trataram da história das opiniões parecem muitas vezes ter recuado de notá-la, ou hesitado em reconhecer sua existência. As palavras em que se exprime, não transmitindo de fato nenhum significado, tendem a passar pela mente de um leitor moderno sem deixar a impressão de que outrora se lhes atribuía um significado muito importante. O aspecto diferente que ela dá à doutrina teológica da Trindade, em comparação com o que essa doutrina assumiu nos tempos modernos, pode por si só talvez explicar suficientemente a ausência de qualquer menção a ela nos escritos da maioria dos que advertiram nas opiniões dos Padres cristãos a respeito do Logos. Que a concepção do mesmo ser como atributo e como pessoa fosse objeto do que se pode estritamente chamar crença, não se deve sustentar; pois não podemos, propriamente falando, crer numa mani-
 
+[discrete]
 == [Página 368 / Pág. 422 do PDF]
 
 festa contradição. Mas o caso era o mesmo com esta como com muitas outras doutrinas que foram zelosamente sustentadas. Uma parte dela era crida num momento, e outra noutro. Assentia-se a ela sucessivamente, não simultaneamente. Quando, das duas proposições contrárias abrangidas na concepção, uma subia na mente, a outra descia. Ao falar de tais doutrinas como sendo cridas, pretendemos, no máximo, o que se pode chamar uma crença alternante, sempre vibrando entre duas opiniões opostas, e apegando-se, conforme é repelida ou atraída, primeiro a uma e depois à outra.
 
 Passemos agora a outra concepção a respeito do Logos. Na criação do universo, Deus era concebido como tendo primeiro se manifestado. Mas foi por seu Poder Ordenador, seu Logos, que o universo foi criado. Pelo mesmo Poder, como seu vice-gerente, Deus era considerado como governando todas as coisas. Foi, então, nele e por seu Logos que Deus se manifestou. Daí o Logos, considerado como pessoa, o agente na criação e no governo do universo, veio a ser considerado como uma manifestação hipostasiada de Deus. Assim também os gnósticos concebiam seus Eões como manifestações hipostasiadas de Deus. Estou ciente de que uso um termo sem significado; mas não há outro que melhor transmita uma noção das imaginações informe que outrora prevaleceram sobre este assunto.footnote:[Ver a engenhosa e agradável obra de Souverain, *Le Platonisme dévoilé*, na qual, contudo, a visão do autor é demasiado limitada.]
 
+[discrete]
 == [Página 369 / Pág. 423 do PDF]
 
 "O Logos", diz Clemente de Alexandria, "é a face de Deus, pela qual ele é ilustrado e dado a conhecer."footnote:[*Pædagog.* Lib. I, c. 7, p. 132.] Os gnósticos, com o mesmo sentido, chamavam seu Eão "Intelecto", a face de Deus.footnote:[*Doctrina Orient.* § 10. &#91;Na edição de Potter de Clemente de Alexandria, p. 970.&#93;] À mesma concepção do Logos, como a manifestação de Deus, devem ser referidas aquelas numerosas passagens em que se fala dele como o "nome de Deus", a "imagem de Deus", a "irradiação" (ἀπαύγασμα) de Deus, a "visão" (ὄψις) de Deus, o "deus visível", em contraposição ao Invisível, e como "o Logos proferido", ou Discurso de Deus.
 
 Esta última concepção do "Logos proferido" aparece particularmente nos escritos dos Padres cristãos, e merece mais atenção. O termo "Logos", como se recordará, numa de suas significações primárias denota a razão, ou aquele poder pelo qual a mente dispõe suas ideias em suas relações próprias umas com as outras. Mas, assim dispostas, elas podem ser comunicadas em palavras; e às ideias assim proferidas aplicava-se também o termo "Logos", sendo neste sentido equivalente em significação a "discurso". No estado atual de nossa língua, não temos termo que corresponda a "Logos" nesse duplo sentido. Mas no uso antigo e agora obsoleto da palavra "discurso" encontramos a mesma singular união dos dois sentidos principais de Logos; tendo essa palavra
 
+[discrete]
 == [Página 370 / Pág. 424 do PDF]
 
 sido outrora empregada não apenas em sua significação atual, mas para denotar a faculdade da razão. "O ato da mente", diz Glanvill, "que liga proposições e delas deduz conclusões, as escolas chamam Discurso, e não o chamaremos mal se o nomearmos Razão."
@@ -282,12 +321,14 @@ Aos Padres católicos, o duplo sentido da palavra "Logos" oferecia uma ilustraç
 
 Os Padres latinos, não tendo em sua própria língua palavra que, como Logos no grego, abrangesse os dois significados de Razão e Discurso, ficaram embaraçados em sua tradução dele; e hesitaram entre *Ratio*, Razão; *Sermo*, Discurso; e *Verbum*, Palavra. O primeiro era o termo próprio;footnote:["Rationem Græci λόγον dicunt, quo vocabulo etiam sermonem appellamus. Ideoque jam in usu est nostrorum (isto é, dos latinos), per simplicitatem interpretationis, sermonem dicere in primordio apud Deum fuisse, cum magis rationem competat antiquiorem haberi." Tertuliano, *advers. Praxeam*, c. 5. &#91;Cf. Lactâncio: "Sed melius Græci λόγον dicunt quam nos verbum sive sermonem; λόγος enim et sermonem significat et rationem; quia ille est et vox et sapientia Dei." (*Institut.* Lib. IV, c. 9.)&#93;] mas o uso, por alguma causa que não podemos descobrir, fixou-se por fim no termo
 
+[discrete]
 == [Página 371 / Pág. 425 do PDF]
 
 "Palavra"; e este foi, em consequência, adotado, no dialeto teológico dos tempos modernos, como a tradução própria de "Logos", quando usado a respeito da Divindade. O termo, contudo, é inteiramente inapropriado e sem significado; e serviu para confundir ainda mais um assunto em si abundantemente perplexo.
 
 Esta recorrência ao duplo sentido da palavra "Logos", esta concepção do Logos hipostasiado, ou do Filho, como o discurso proferido ou a palavra do Pai, ou de Deus, é comum em todos os escritos dos Padres. Era uma imaginação deles próprios, não derivada de Filo, que, ao falar do Logos de Deus, tem referência apenas àquela significação do termo em que ele corresponde a "razão". Se, ao tratar deste assunto, houver em seus escritos quaisquer vestígios de referência à outra significação do termo, em que ele corresponde a "discurso", são, para dizer o mínimo, poucos e duvidosos. Creio que não há nenhum.footnote:[O fato foi observado por Le Clerc: "Adi Philonem ubicumque λόγον et Creationis Mundi meminit, videbisque de Sermone nusquam eum cogitasse, sed Rationis potestatem animo præsentem habuisse." *Nov. Test. Hammondi et Clerici*. Ed. 2da. Tom. I, p. 398, col. 2. Neander, na Introdução à sua *History of the Principal Gnostic Sects* (*Genetische Entwickelung der vornehmsten gnostischen Systeme*, p. 8), diz que "Filo, em comum com os teólogos orientais e os gnósticos, distingue entre um Deus oculto, incompreensível, recolhido em si mesmo, indescritível e inimaginável, e a Manifestação desta Divindade, como o começo da obra da criação e do desenvolvimento da vida; entre Jeová (ὁ ὤν, τὸ ὄν) e sua Manifestação, ou, em outras palavras, o agregado de todos os Poderes ocultos no ser de Deus." A última cláusula, presumo, é a exibição agregada de todos os Poderes antes ocultos no ser de Deus. Mas isto me parece não ser um relato exato das opiniões de Filo; e ainda menos posso assentir ao que se segue. "Filo tem sempre diante dos olhos a oposição entre εἶναι e λέγεσθαι, denotando o primeiro a existência de Deus como recolhido em si mesmo, e o último, o seu ser proferido, ou manifestado." — "Philo immer vor Augen hat den Gegensatz zwischen einem εἶναι, in sich selbst seyn, und λέγεσθαι, ausgesprochen, geoffenbart werden." Creio que se pode dizer com segurança que Filo em parte alguma aplica a palavra λέγεσθαι a Deus no sentido suposto, ou usa a respeito dele a imagem em questão.] A
 
+[discrete]
 == [Página 372 / Pág. 426 do PDF]
 
 junção incongruente da ideia de um discurso proferido ou de uma palavra, e a do atributo hipostasiado da razão, na concepção do Logos, só se encontra desenvolvida nos escritos dos Padres.
@@ -296,12 +337,14 @@ A confusão de ideias produzida por essa confusão dos sentidos da palavra "Logo
 
 "Quanto a Cristo receber mandamentos do Pai, embora isto se relacione com a execução de seu ofício mediador, e assim lhe diga respeito como Deus Encarnado, como pela dispensação do Evangelho ele é o ministro da vontade e do prazer de Deus, contudo concedo que mesmo como Deus ele recebe mandamentos de seu Pai, mas não de outro modo senão como recebe sua natureza dele: por natureza ele é a Palavra, a
 
+[discrete]
 == [Página 373 / Pág. 427 do PDF]
 
 Sabedoria, o Mandamento do Pai; sua Imagem reflexa, pela qual ele produz em ato todos os desígnios de sua própria sabedoria e conselho. Assim Santo Agostinho respondeu à objeção ariana de que Cristo era apenas o instrumento de Deus, e fez o mundo por mandado de Deus. "Considerem com que outras palavras o Pai ordenou ao seu único Verbo. Mas eles formam para si mesmos uma imaginação de dois [seres] próximos um do outro, mas separados por seus lugares distintos, um ordenando, outro obedecendo. Nem entendem que o próprio mandamento do Pai, de que todas as coisas fossem feitas, não é outro Verbo do Pai senão aquele pelo qual todas as coisas são feitas"; isto é, o Verbo substancial, e Sabedoria, e Mandamento do Pai, seu Filho unigênito."footnote:[*Cogitent quibus aliis verbis jusserit Pater unico verbo. Fingunt enim sibi in phantasmate cordis sui, quasi duos aliquos, etsi juxta invicem, in suis tamen locis constitutos, unum jubentem, alterum obtemperantem. Nec intelligunt ipsam jussionem Patris ut fierent omnia, non esse nisi verbum Patris, per quod facta sunt omnia.* — Agostinho, *contr. Serm. Arianorum*, Lib. III.]
 
 Foi dessas especulações informes, discordantes e ininteligíveis que foram descritas, *ex tarda colluvie rerum*, que a doutrina da Trindade tirou sua origem. Essas especulações é agora difícil apresentar sob um aspecto que permita a um leitor moderno apreender seu caráter. Mas a doutrina a que deram à luz ainda subsiste, como a fé professada da maior parte do mundo cristão. E quando olhamos para trás
 
+[discrete]
 == [Página 374 / Pág. 428 do PDF]
 
 através das longas eras de seu reinado, e consideramos todas as suas relações, e todos os seus efeitos diretos e indiretos, perceberemos que poucas doutrinas produziram maior mal sem mistura. Quanto a quaisquer benefícios resultantes de sua crença, seria em vão procurá-los, exceto benefícios daquele tipo que a providência de Deus extrai das loucuras e erros do homem.

@@ -1,25 +1,29 @@
+[discrete]
 == [Página 136 / Pág. 190 do PDF]
 
-=== Seção VI: Dificuldades que Podem Restar em Algumas Mentes a Respeito das Passagens da Escritura Alegadas pelos Trinitarianos
+== Seção VI: Dificuldades que Podem Restar em Algumas Mentes a Respeito das Passagens da Escritura Alegadas pelos Trinitarianos
 
 Como procurei expressar-me com a maior concisão possível, não recapitularei o que escrevi. Se alguém pensar que os argumentos apresentados merecem consideração, mas ainda não estiver plenamente convencido de sua correção, bastará o trabalho de uma ou duas horas para lê-los novamente. O tempo será bem empregado, se contribuir para libertar sua fé de um erro essencial, e para lhe dar concepções mais claras, mais corretas e, consequentemente, mais enobrecedoras e operantes do Cristianismo.
 
 Aqui, então, como já tive ocasião de dizer, eu poderia encerrar a discussão. Mas, ainda que a verdade pela qual estou contendendo esteja plenamente estabelecida, podem restar dificuldades em algumas mentes, que é desejável remover. Como grande parte da Escritura, as passagens aduzidas em apoio das doutrinas trinitarianas têm sido interpretadas sem princípios gerais, ou sem nenhum que se possa defender. Mas muitas pessoas foram ensinadas desde a infância a associar um falso sentido a palavras e textos da Bíblia. Este
 
+[discrete]
 == [Página 137 / Pág. 191 do PDF]
 
 sentido, tomado das escolas da teologia técnica, é o que imediatamente se lhes apresenta à mente quando aquelas palavras e textos ocorrem. Dificilmente podem evitar considerar as exposições que lhes são familiares como as únicas que poderiam ser óbvias a um leitor desprevenido. Aquele que quebrasse as associações que eles têm entre certas palavras e certo sentido, e substituísse o sentido verdadeiro por aquele a que estão acostumados, lhes pareceria estar fazendo violência à linguagem da Escritura.
 
 Ora, esses preconceitos, na medida em que são capazes de ser removidos, só podem ser removidos estabelecendo princípios corretos de interpretação, aplicando-os ao assunto em questão, e apontando o sentido verdadeiro ou provável das passagens mais importantes que foram mal compreendidas. Isto, portanto, procurarei fazer nas seções que seguem.
 
+[discrete]
 == [Página 138 / Pág. 192 do PDF]
 
-=== Seção VII: Sobre os Princípios da Interpretação da Linguagem
+== Seção VII: Sobre os Princípios da Interpretação da Linguagem
 
 Supondo que as doutrinas sustentadas pelos trinitarianos sejam capazes de prova, o estado da questão entre eles e seus oponentes seria este. Eles citam certos textos, e os explicam num sentido que, segundo crêem, apoia suas opiniões. Nós sustentamos que as palavras pretendiam expressar um sentido muito diferente. Como se há de decidir a questão? Não negamos que há certas expressões nesses textos que, consideradas nuamente, comportam um sentido trinitariano; como se há de averiguar, então, se este sentido ou algum outro foi pretendido pelo escritor?
 
 Para responder a esta questão, é necessário entrar em alguma explicação sobre a natureza da linguagem e os princípios de sua interpretação. A arte da interpretação deriva sua origem da ambiguidade intrínseca da linguagem. O que quero dizer com este termo é o fato de que uma grande parte das sentenças, consideradas em si mesmas, isto é, se se atentar meramente para as palavras de que são compostas, é capaz de expressar não um só sentido, mas dois ou mais sentidos diferentes; ou (para enunciar este fato em
 
+[discrete]
 == [Página 139 / Pág. 193 do PDF]
 
 outros termos) que, em muitíssimos casos, a mesma sentença, como a mesma palavra isolada, pode ser usada para expressar sentidos vários e muitas vezes muito diferentes. Ora, em grande parte do que encontramos escrito a respeito da interpretação da linguagem, e em grande porção dos espécimes de crítica que encontramos, especialmente sobre as Escrituras, esta verdade fundamental, este fato que jaz no próprio fundo da arte da interpretação, ou foi desconsiderado, ou não foi encarado em suas relações e consequências. Pode ser ilustrado por um único exemplo. São João assim se dirige aos cristãos a quem escrevia, em sua Primeira Epístola, ii. 20: —
@@ -34,6 +38,7 @@ Se considerarmos estas palavras meramente em si mesmas, perceberemos quão incer
 
 {empty}3. Ou: haveis sido dotados de poderes miraculosos; consagrados como profetas e mestres na comunidade cristã.
 
+[discrete]
 == [Página 140 / Pág. 194 do PDF]
 
 {empty}4. Ou: haveis sido bem instruídos nas verdades do Cristianismo.footnote:[Ver as notas de Wetstein sobre esta passagem, e sobre 1 Tim. iv. 7.]
@@ -46,32 +51,39 @@ O termo *Santo*, na relação em que se acha com as outras palavras da presente 
 
 Esta exposição pode dar alguma noção imperfeita dos vários sentidos que as palavras diante de nós podem ser usadas para expressar; e da incerteza que deve existir quanto ao seu sentido, quando são consideradas sem referência àquelas considerações pelas quais ele deve ser determinado. Digo imperfeita, porque realmente mantivemos em mente uma consideração muito importante: que elas foram escritas por um Apóstolo a uma comunidade cristã.
 
+[discrete]
 == [Página 141 / Pág. 195 do PDF]
 
 Deixando isto de lado, não seria fácil fixar o limite de seus sentidos possíveis. Deve-se lembrar que esta passagem foi aduzida meramente a título de ilustração; e que, se fosse necessário, um número indefinido de exemplos semelhantes poderia ser citado.
 
 Mencionarei, e apenas posso mencionar, algumas das principais causas da ambiguidade intrínseca da linguagem. 1. Quase toda palavra é usada numa variedade de sentidos; e algumas palavras numa grande variedade. Ora, à medida que atribuímos um ou outro destes sentidos a diferentes palavras de uma sentença, mudamos o sentido da sentença inteira. Se forem palavras importantes, e os diferentes sentidos que lhes atribuímos variarem muito entre si, mudamos seu sentido essencialmente. 2. Mas, além de suas significações comuns, as palavras podem ser usadas num número indefinido de sentidos figurados. Uma grande proporção de sentenças pode, portanto, ser entendida ou figuradamente ou literalmente. Consideradas em si mesmas, não apresentam nenhum caráter intrínseco que nos permita determinar se são literais ou figuradas. Podem muitas vezes ser entendidas em mais de um sentido literal e em mais de um sentido figurado; e uma escolha deve então ser feita entre todos esses diferentes sentidos. 3. Uma grande parte das sentenças que não são o que os retóricos chamam figuradas não deve, contudo, ser entendida estritamente, não ao pé da letra, mas com alguma limitação, e muitas vezes com uma limitação que contrai extremamente seu sentido literal. "Eu não", diz o Sr. Burke, dirigindo-se ao amigo a quem escreve, em suas
 
+[discrete]
 == [Página 142 / Pág. 196 do PDF]
 
 *Reflections on the French Revolution*, — "não concebo que sejais daquele espírito sofístico e capcioso, ou daquela obtusidade pouco franca, que exigisse, para toda observação ou sentimento geral, um relato explícito dos corretivos e exceções que a razão presume estarem incluídos em todas as proposições gerais que provêm de homens razoáveis." As sentenças que são gerais ou universais em seus termos devem muitas vezes ser consideradas meramente em relação ao assunto de que se trata, ou às pessoas a quem se dirigem; e seu sentido deve muitas vezes ser grandemente limitado pela atenção a uma ou outra destas considerações. 4. Na eloquência, na poesia, em todo tipo de escrita popular, e não menos nas Escrituras, grande parte da linguagem usada é a linguagem da emoção ou do sentimento. O sentido estrito e literal desta linguagem é, naturalmente, um sentido que as palavras podem ser usadas para expressar; mas este raramente é o sentido verdadeiro. A linguagem do sentimento é muito diferente da da precisão filosófica. A mente, quando fortemente excitada, deleita-se em proposições gerais e ilimitadas, em hipérboles, em figuras ousadas de toda espécie, em apresentações vigorosas do pensamento dirigidas indiretamente ao entendimento por meio da imaginação, e na enunciação daqueles juízos falsos temporários que são o resultado natural, e consequentemente entre as mais naturais expressões, da forte emoção. Diferentes sentidos em que tal linguagem pode ser entendida frequentemente se apresentam; e às vezes não é fácil determinar qual adotar.
 
+[discrete]
 == [Página 143 / Pág. 197 do PDF]
 
 Mas, além disso, a linguagem é convencional; e seu uso varia muito nas diferentes épocas e nações. Não existiu nenhum padrão uniforme pelo qual se medissem as expressões das concepções e sentimentos dos homens. Num estado da sociedade, a linguagem assume um caráter mais ousado, mais desprendido e mais remoto de seu sentido próprio; noutro, os modos de falar são mais frios e exatos. As expressões de cumprimento e respeito, por exemplo, na França ou na Itália, e as expressões dos orientais em geral, não são proporcionais às nossas. Uma sentença traduzida verbalmente de uma língua para outra muitas vezes transmitirá um sentido mais forte ou mais ilimitado do que pretendia aquele que a proferiu. "João", diz nosso Salvador, "não veio comendo nem bebendo."footnote:[Mateus xi. 18.] Estas palavras, tais como ele as proferiu, não tinham nada do caráter paradoxal que lhes pertenceria se fossem agora proferidas pela primeira vez em nossa própria língua. Significavam apenas que João, levando uma vida ascética, abstinha-se de tomar alimento segundo o costume comum, em refeições regulares. — "Operai a vossa salvação", diz São Paulo, "com temor e tremor."footnote:[Filipenses ii. 12.] O Apóstolo, que em outro lugar exorta os cristãos a "regozijar-se sempre", não pretendia aqui que sua vida fosse de temor ansioso; e podemos exprimir seu propósito dizendo: "com solicitude ardente". Ele diz aos coríntios que receberam Tito "com temor e tremor",footnote:[2 Cor. vii. 15.] palavras pelas quais, neste lugar, ele significa o que nós
 
+[discrete]
 == [Página 144 / Pág. 198 do PDF]
 
 poderíamos chamar de "respeito e deferência". — Cristo diz que aquele que quiser ser seu seguidor deve "odiar pai e mãe".footnote:[Lucas xiv. 26.] O gênio de nossa língua dificilmente admite figura tão ousada, pela qual, contudo, nada mais se significava senão que seus seguidores devem estar preparados para sacrificar suas afeições mais caras por sua causa. — Mas mesmo onde não há peculiar ousadia ou força de expressão no original, estamos sujeitos a ser enganados por falta de analogia com nossos modos de falar. Figuras e giros de expressão familiares numa língua são estranhos noutra; e uma expressão a que não estamos acostumados nos impressiona com mais força, e parece mais significativa, do que uma de uso comum, cujo sentido é de fato o mesmo. Estamos muito sujeitos a confundir o alcance de palavras que aparecem sob um aspecto desconhecido ou pouco frequente em nossa língua nativa. A declaração "Eu e meu Pai somos um",footnote:[João x. 30.] pode parecer-nos à primeira vista quase demasiado ousada para que um ser humano a use a respeito de Deus, meramente porque não estamos acostumados a esta expressão em discurso grave. Mas, em conversa familiar, ninguém me entenderia mal se, ao tratar de algum negócio como agente de um amigo, eu dissesse: "Eu e meu amigo somos um"; querendo dizer que estou plenamente autorizado a agir como seu representante. A passagem citada deve ser entendida de modo semelhante; e a propensão a confundir seu sentido provém apenas de não estarmos familiarizados com seu
 
+[discrete]
 == [Página 145 / Pág. 199 do PDF]
 
 uso em ocasiões solenes. — "O Filho do Homem veio dar sua vida em resgate de muitos."footnote:[Mateus xx. 28.] Não expressamos a figura pretendida nesta forma particular, sendo o substantivo "resgate" comumente empregado por nós apenas para denotar um preço pago àquele que tinha poder sobre o resgatado. A passagem foi, consequentemente, mal compreendida; mas a palavra "resgate" tem uma significação mais ampla, correspondente ao sentido de nosso Salvador; e, com uma mudança muito leve no modo de expressão, remove-se a ocasião de erro: "O Filho do Homem veio dar sua vida para resgatar muitos"; isto é, para libertá-los dos males da ignorância, do erro e do pecado. — "Tudo o que", disse nosso Salvador a São Pedro, "ligares na terra será ligado no céu, e tudo o que desligares na terra será desligado no céu."footnote:[Mateus xvi. 19.] Esta passagem e outra correspondente a ela, na qual a mesma autoridade é estendida aos Apóstolos em geral,footnote:[Mateus xviii. 18.] foram pervertidas para os piores fins. A figura em que nosso Salvador expressou seu sentido não se encontra nas línguas modernas, mas era familiar aos judeus. "Ligar", entre eles, significava "proibir", e "desligar" significava "permitir";footnote:[Ver a nota de Wetstein sobre Mateus xvi. 19.] e o sentido de Cristo era: "Eu vos designo para pregar minha religião, pela qual o que é proibido é proibido por Deus, e o que é permitido é permitido por Deus." Como seu ministro, falareis em seu nome e com sua autoridade, proibindo ou permitindo na
 
+[discrete]
 == [Página 146 / Pág. 200 do PDF]
 
 terra o que é proibido ou permitido no céu. — Deve-se observar ainda que, em alguns casos em que há essa falta de correspondência entre as línguas, a tradução verbal de uma passagem pode ser ininteligível e até ofensiva; como na exortação de São Paulo aos coríntios, assim traduzida na Versão Comum: "Não estais estreitados em nós, mas estais estreitados em vossas próprias entranhas."footnote:[2 Cor. vi. 12. — Para quem conhece a língua francesa, o caráter da tradução na Versão Comum pode ser ilustrado supondo-se uma tradução verbal do seguinte relato de uma atriz trágica: "Elle sait émouvoir et toucher ; jamais comédienne n'eut plus d'entrailles."] O sentido de São Paulo, que um leitor daquelas palavras dificilmente conjecturaria, é este: "Não sofreis por qualquer deficiência em nós, mas sois deficientes em vossas próprias afeições." — Às vezes uma tradução verbal dá um sentido inteiramente falso: "Rogo-vos, irmãos, que todos faleis a mesma coisa."footnote:[1 Cor. i. 10.] Assim São Paulo é representado dirigindo-se aos coríntios na Versão Comum. Mas "falar a mesma coisa" era uma frase usada em grego num sentido desconhecido em inglês, para denotar "concordar uns com os outros"; e a exortação era, de fato, que todos "concordassem juntos". — Estes exemplos, poucos como são, podem servir para ilustrar os erros a que estamos expostos pela falta de analogia entre as línguas; e para mostrar que o sentido verdadeiro de uma passagem pode ser muito diferente do sentido que, sem mais inda-
 
+[discrete]
 == [Página 147 / Pág. 201 do PDF]
 
 gação, receberíamos de uma tradução verbal dela para o inglês. Uma tradução verbal de um autor antigo deve ser muitas vezes falsa, ambígua ou ininteligível e, quando não exposta a acusações mais graves, comumente falhará em preservar a plena significação, o espírito e o caráter do original.
@@ -80,12 +92,14 @@ As que foram mencionadas são algumas das principais causas da ambiguidade da li
 
 É, então, à ambiguidade intrínseca da linguagem que a arte da interpretação deve sua origem. Se as palavras e sentenças fossem capazes de expressar um único sentido, nenhuma arte seria necessária em sua interpretação. Seria, como supõe um escritor recente,footnote:[Dr. Thomas Chalmers. Ver a conclusão do verbete *Christianity*, na *Edinburgh Encyclopaedia*.] totalmente ignorante do assunto, um trabalho a ser realizado meramente com o auxílio de um léxico e de uma gramática. O objetivo da arte da interpretação é capacitar-nos a resolver as dificuldades apresentadas pela ambiguidade intrínseca da linguagem. Ela primeiro nos ensina a perceber os diferentes sentidos que qualquer sentença pode ser usada para expressar, conforme as diferentes
 
+[discrete]
 == [Página 148 / Pág. 202 do PDF]
 
 palavras de que se compõe sejam tomadas respectivamente num sentido ou noutro; conforme seja entendida literal ou figuradamente; estrita e ao pé da letra, ou popularmente e num sentido modificado; conforme seja a linguagem da emoção, ou uma expressão calma e desapaixonada de pensamentos e sentimentos; conforme seja a linguagem de uma época ou nação, ou de outra; e então nos ensina (o que é seu propósito final) a distinguir, entre os sentidos possíveis, o sentido atual da sentença, ou aquele sentido que, no caso particular que estamos considerando, foi pretendido pelo autor. E de que maneira ela nos capacita a fazer isto? Aqui, novamente, uma resposta completa e particular a esta questão não deve caber no espaço de poucas páginas. A resposta geral é que ela nos capacita a fazer isto dirigindo nossa atenção a todas aquelas considerações que tornam provável que um sentido tenha sido pretendido pelo escritor em vez de outro.
 
 Algumas destas considerações são: o caráter do escritor, seus hábitos de pensar e sentir, seu estilo comum de expressão, e o de sua época ou nação, suas opiniões e crenças estabelecidas, a extensão de seu conhecimento, o estado geral das coisas durante o tempo em que viveu, as circunstâncias locais e temporárias particulares presentes à sua mente enquanto escrevia, o caráter e a condição daqueles para quem escrevia, as opiniões de outros a que fazia referência, a conexão da sentença, ou a corrente de pensamento pela qual é precedida e seguida, e, finalmente, a maneira pela
 
+[discrete]
 == [Página 149 / Pág. 203 do PDF]
 
 qual ele foi entendido por aqueles para quem escrevia, — consideração cuja importância varia com as circunstâncias. As considerações a que um intérprete deve atender estão aqui reduzidas a seus elementos. Não posso deter-me o tempo suficiente no assunto para indicar todas as diferentes formas e combinações em que podem aparecer. Mas, quando as palavras que compõem uma sentença são tais que a sentença pode ser usada para expressar mais de um sentido, seu sentido verdadeiro deve ser determinado unicamente por referência a considerações extrínsecas, como as que foram expostas. No caso suposto (caso de ocorrência muito frequente), tudo o que podemos aprender das meras palavras da sentença é os diferentes sentidos que a sentença é capaz de expressar. É óbvio que as palavras, consideradas em si mesmas, não podem oferecer nenhum auxílio para determinar qual desses diferentes sentidos foi o *pretendido pelo autor*. Este problema deve ser resolvido unicamente por um processo de raciocínio, fundado em considerações como as que foram expostas.
@@ -98,6 +112,7 @@ Sobre Milton, o Dr. Johnson diz que:
 
 "Mas ele não podia estar sempre em outros mundos; devia às vezes voltar à terra, e falar de coisas visíveis e conhecidas."footnote:[ [Ibid., p. 168.\]]
 
+[discrete]
 == [Página 150 / Pág. 204 do PDF]
 
 Addison nos diz que "ele conhecia todas as artes de comover a mente".footnote:[[*Spectator*, nº 333.\]]
@@ -114,6 +129,7 @@ Na idade subsequente à sua, "ele continuou", diz Aikin, "a estar só, uma forma
 
 Por que não entendemos toda esta linguagem estrita e literalmente? Por que, sem hesitar um momento, damos às expressões de todos estes diferentes autores um sentido tão remoto daquele que suas palavras são adaptadas a transmitir, quando vistas independentemente de qualquer consideração extrínseca pela qual possam ser explicadas? A resposta é: porque estamos convencidos (não importa como) de que todos estes escritores criam que Milton era um homem, e um homem não dotado de poderes sobrenaturais. Esta consideração decide-nos de uma vez a
 
+[discrete]
 == [Página 151 / Pág. 205 do PDF]
 
 considerar sua linguagem como figurada, ou como exigindo grande limitação de seu sentido verbal.
@@ -122,22 +138,26 @@ Atentemos para outro exemplo da aplicação dos princípios que foram estabeleci
 
 Darei mais um exemplo: "Se não comerdes a carne do Filho do Homem, e não beberdes seu sangue, não tendes vida em vós."footnote:[João vi. 53.] Quem se voltar para o contexto da passagem verá que esta declaração é repetida e insistida por nosso Salvador, numa variedade de frases e em diferentes relações. Os católicos romanos entendem esta passagem, vista em conexão com as palavras usadas na instituição da ceia de nosso Senhor, como um argumento decisivo para a doutrina da transubstanciação. Se qualquer das doutrinas fosse capaz de prova
 
+[discrete]
 == [Página 152 / Pág. 206 do PDF]
 
 eu certamente pensaria que não há passagem na Escritura que tanto prove a doutrina da Trindade como esta prova a doutrina da transubstanciação. Por que, então, não entendemos as palavras no sentido dos católicos romanos? Por que supomos uma figura tão ousada, e tão áspera aos nossos ouvidos, como somos compelidos a supor se não as entendemos literalmente? Unicamente porque temos tais noções do caráter e das doutrinas de nosso Salvador que estamos convencidos de que ele não ensinaria nada irracional ou absurdo; e que a declaração em questão seria muito irracional, se entendida literalmente sem referência à doutrina da transubstanciação, e inteiramente absurda, se suposta implicar a verdade desta doutrina. É pelo mesmo princípio que interpretamos uma muito grande proporção de toda a linguagem figurada que encontramos. Rejeitamos de pronto o sentido literal das palavras, e as entendemos como figuradas, porque, se não o fizéssemos, transmitiriam algum sentido que contradiz o senso comum; e seria inconsistente com nossas noções do escritor supor que ele pretendesse tal sentido. Mas este princípio, que é adotado inconscientemente na interpretação de todos os outros escritos, tem sido grosseiramente desconsiderado na interpretação da Escritura. Se alguém interpretasse quaisquer outros escritos (exceto os das ciências exatas) da mesma maneira pela qual as Escrituras têm sido explicadas, poderia encontrar tantos absurdos nos primeiros quantos são os pretensos mistérios nas últimas.
 
+[discrete]
 == [Página 153 / Pág. 207 do PDF]
 
 Pelo princípio que acaba de ser enunciado, podemos rejeitar o sentido literal de uma passagem, quando não podemos pronunciar com confiança qual é seu sentido verdadeiro. As palavras de nosso Salvador há pouco citadas são um exemplo a propósito. Alguém pode estar plenamente justificado em rejeitar seu sentido literal, embora seja totalmente incapaz de determinar seu sentido verdadeiro. Fazer isto certamente não é coisa fácil. Dificuldades semelhantes, isto é, passagens sobre cujo sentido verdadeiro não podemos sentir confiança, embora possamos confiantemente rejeitar algum sentido particular que as palavras comportam, encontram-se em todos os outros escritos antigos, bem como nas Escrituras.
 
 Se os fatos e princípios a respeito da interpretação que foram expostos são corretos, qualquer um que examine o que se tem escrito sobre este assunto poderá perceber quão pouco ele tem sido compreendido por uma grande proporção daqueles que empreenderam estabelecer regras de exposição, e quanto tem estado envolvido em obscuridade e erro. Há muitos escritores que parecem não ter tido nenhuma concepção distinta da verdade de que sentenças ocorrem continuamente que podem, cada uma, expressar sentidos muito diferentes quando atentamos apenas para as palavras de que são compostas, nem, por consequência, noções justas da maneira pela qual o sentido atual de tais sentenças deve ser determinado. Contudo, é a tais sentenças que a arte da interpretação deve ser aplicada; e seu propósito é ensinar-nos de que maneira sua ambiguidade pode ser resolvida.
 
+[discrete]
 == [Página 154 / Pág. 208 do PDF]
 
 Estamos agora, então, preparados para responder à questão anteriormente proposta. Certas passagens são aduzidas pelos trinitarianos em apoio de suas opiniões. Não negamos que há expressões em algumas destas passagens que, consideradas apenas as palavras, comportam um sentido trinitariano. Como se há de averiguar se este sentido, ou algum outro, foi pretendido pelo escritor?
 
 Ora, esta é uma questão que, como mostramos, deve ser determinada unicamente por considerações extrínsecas; e todas aquelas considerações que foram trazidas à vista na primeira parte desta discussão referem-se diretamente ao ponto em questão. Meu propósito foi provar que as doutrinas trinitarianas não foram ensinadas por Cristo e seus Apóstolos. Se isto foi provado, provou-se que não foram ensinadas por eles em nenhuma passagem particular. Todas as considerações apresentadas aplicam-se diretamente à interpretação de quaisquer palavras que possam ser aduzidas; e se estas considerações são decisivas, então é certo que a exposição trinitariana de toda passagem do Novo Testamento deve ser falsa. Sua força só pode ser evitada de um modo; não provando positivamente que certas palavras comportam um sentido trinitariano, — isto é concedido; mas provando negativamente que é impossível que estas palavras sejam usadas em qualquer outro sentido que não o trinitariano, — que admitem apenas um sentido, o qual, em todas as circunstâncias, se deve pretender que expressem. Mas nenhum homem de informação comum sustentará isto. Se, então, não houver algum erro grosseiro nos
 
+[discrete]
 == [Página 155 / Pág. 209 do PDF]
 
 raciocínios precedentes, a controvérsia a respeito da exposição trinitariana daquelas passagens está decidida. Qualquer que seja seu sentido verdadeiro, a exposição trinitariana deve ser falsa.
