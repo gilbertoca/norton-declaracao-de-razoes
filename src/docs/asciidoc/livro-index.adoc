@@ -8,26 +8,28 @@ Andrews Norton
 :numbered:
 :icons: font
 
-include::00a-nota-editorial.adoc[]
+include::00-frontispicio.adoc[]
 
-include::00b-nota-sobre-a-traducao.adoc[]
+include::01-nota-editorial.adoc[]
 
-include::00-prefacio-e-noticia-biografica.adoc[]
+include::02-nota-sobre-a-traducao.adoc[]
 
-include::01-secao-1-e-2-proposito-e-trindade.adoc[]
+include::03-prefacio-e-noticia-biografica.adoc[]
 
-include::02-secao-3-falsidade-de-cristo-como-deus.adoc[]
+include::04-secao-1-e-2-proposito-e-trindade.adoc[]
 
-include::03-secao-4-e-5-origem-e-uniao-hipostatica.adoc[]
+include::05-secao-3-falsidade-de-cristo-como-deus.adoc[]
 
-include::04-secao-6-e-7-principios-hermeneutica.adoc[]
+include::06-secao-4-e-5-origem-e-uniao-hipostatica.adoc[]
 
-include::05-secao-8-e-9-exame-de-passagens.adoc[]
+include::07-secao-6-e-7-principios-hermeneutica.adoc[]
 
-include::06-secao-10-doutrina-do-logos.adoc[]
+include::08-secao-8-e-9-exame-de-passagens.adoc[]
 
-include::07-secao-11-conclusao.adoc[]
+include::09-secao-10-doutrina-do-logos.adoc[]
 
-include::08-apendice.adoc[]
+include::10-secao-11-conclusao.adoc[]
 
-include::09-indices.adoc[]
+include::11-apendice.adoc[]
+
+include::12-indices.adoc[]
