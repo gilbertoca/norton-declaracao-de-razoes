@@ -7,29 +7,32 @@ Andrews Norton
 :toclevels: 3
 :numbered:
 :icons: font
+:imagesdir: images
+:pdf-themesdir: {docdir}/themes
+:pdf-theme: custom
 
-include::00-frontispicio.adoc[]
+include::chapters/00-frontispicio.adoc[]
 
-include::01-nota-editorial.adoc[]
+include::chapters/01-nota-editorial.adoc[]
 
-include::02-nota-sobre-a-traducao.adoc[]
+include::chapters/02-nota-sobre-a-traducao.adoc[]
 
-include::03-prefacio-e-noticia-biografica.adoc[]
+include::chapters/03-prefacio-e-noticia-biografica.adoc[]
 
-include::04-secao-1-e-2-proposito-e-trindade.adoc[]
+include::chapters/04-secao-1-e-2-proposito-e-trindade.adoc[]
 
-include::05-secao-3-falsidade-de-cristo-como-deus.adoc[]
+include::chapters/05-secao-3-falsidade-de-cristo-como-deus.adoc[]
 
-include::06-secao-4-e-5-origem-e-uniao-hipostatica.adoc[]
+include::chapters/06-secao-4-e-5-origem-e-uniao-hipostatica.adoc[]
 
-include::07-secao-6-e-7-principios-hermeneutica.adoc[]
+include::chapters/07-secao-6-e-7-principios-hermeneutica.adoc[]
 
-include::08-secao-8-e-9-exame-de-passagens.adoc[]
+include::chapters/08-secao-8-e-9-exame-de-passagens.adoc[]
 
-include::09-secao-10-doutrina-do-logos.adoc[]
+include::chapters/09-secao-10-doutrina-do-logos.adoc[]
 
-include::10-secao-11-conclusao.adoc[]
+include::chapters/10-secao-11-conclusao.adoc[]
 
-include::11-apendice.adoc[]
+include::chapters/11-apendice.adoc[]
 
-include::12-indices.adoc[]
+include::chapters/12-indices.adoc[]

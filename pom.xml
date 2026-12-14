@@ -33,6 +33,7 @@
                 </dependencies>
                 <configuration>
                     <sourceDirectory>src/docs/asciidoc</sourceDirectory>
+                    <sourceDocumentName>livro-index.adoc</sourceDocumentName>
                     <attributes>
                         <toc>left</toc>
                         <icons>font</icons>
