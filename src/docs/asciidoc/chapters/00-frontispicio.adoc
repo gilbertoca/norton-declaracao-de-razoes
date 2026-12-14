@@ -2,7 +2,7 @@
 == Folha de Rosto da Edição de 1877
 
 [discrete]
-== [Página sem número / Pág. 5 do PDF]
+===== [Página sem número / Pág. 5 do PDF]
 
 *UMA DECLARAÇÃO DE RAZÕES*
 
@@ -17,6 +17,6 @@ Décima edição, com acréscimos e uma notícia biográfica do autor.
 Boston: Associação Unitária Americana, 1877.
 
 [discrete]
-== [Página sem número / Pág. 6 do PDF]
+===== [Página sem número / Pág. 6 do PDF]
 
 Registrado conforme o Ato do Congresso, no ano de 1856, por Charles Eliot Norton, no Escritório do Escrivão do Tribunal Distrital do Distrito de Massachusetts.

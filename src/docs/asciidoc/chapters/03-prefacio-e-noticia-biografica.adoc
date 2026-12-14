@@ -1,7 +1,7 @@
 == Notícia Biográfica e Prefácio do Autor
 
 [discrete]
-== [Página IX / Pág. 13 do PDF]
+===== [Página IX / Pág. 13 do PDF]
 
 NOTÍCIA BIOGRÁFICA DE MR. NORTON, PELO REV. WILLIAM NEWELL, D. D., PASTOR DA PRIMEIRA IGREJA EM CAMBRIDGE, MASS.
 
@@ -10,7 +10,7 @@ O nome de Andrews Norton há muito é amplamente conhecido como o de um dos mais
 Quando tal homem parte, não podemos deixar de pausar junto ao seu túmulo e escutar as vozes que 
 
 [discrete]
-== [Página X / Pág. 14 do PDF]
+===== [Página X / Pág. 14 do PDF]
 
 sobem até nós do passado que se afasta, cada vez mais altas à medida que escutamos, falando de seus trabalhos e virtudes. 
 Tanto para a instrução dos vivos quanto em justiça e gratidão aos mortos, devemos passar os olhos, se não pudermos fazer mais, sobre as cenas pelas quais ele se moveu e a obra que realizou. Propomo-nos a oferecer um esboço sucinto, embora necessariamente imperfeito, da vida, do caráter e dos serviços deste fiel e talentoso servo de Cristo e de Deus, com uma plena apreciação, confiamos, de seus elevados méritos, mas naquele espírito de simples verdade que ele tanto amava, e que era uma das características marcantes de todo o homem.
@@ -18,31 +18,31 @@ Tanto para a instrução dos vivos quanto em justiça e gratidão aos mortos, de
 Mr. Norton era natural de Hingham, Massachusetts. Ele era descendente direto do Rev. John Norton, daquela cidade, que era sobrinho do celebrado John Norton, ministro de Ipswich e, posteriormente, de Boston. Seu pai, Samuel Norton, foi um cidadão bem conhecido e muito respeitado em Hingham, frequentemente empregado em suas funções públicas, de cujos agradáveis modos e conversa falam aqueles que dele se lembram. Ele fora educado nos dogmas do calvinismo, mas, à medida que envelheceu, as visões que este apresenta do caráter e do governo de Deus foram-lhe tão revoltantes que, por um tempo, esteve quase impelido à incredulidade total, até que, sob a luz de visões mais verdadeiras e radiantes, encontrou a fé e a paz. Era um homem de grande devotamento de mente, deleitando-se em ver e em falar da sabedoria e do amor do Criador em todas as Suas obras. Ele faleceu em 1832, na...
 
 [discrete]
-== [Página XI / Pág. 15 do PDF]
+===== [Página XI / Pág. 15 do PDF]
 
 ...idade avançada de oitenta e oito anos. Ele casou-se com a Srta. Jane Andrews, de Hingham, irmã do Rev. Dr. Andrews, por tantos anos ministro de Newburyport. Outro dos irmãos dela morreu em decorrência de um ferimento recebido na batalha de Brandywine. Ela viveu até a idade de oitenta e cinco anos, e faleceu em 1840.
 
 Andrews Norton, o filho caçula de seus pais, nasceu em 31 de dezembro de 1786. Desde a infância, foi notável pelo seu amor aos livros e pela sua proficiência em seus estudos. Tendo concluído seu curso preparatório na Derby Academy, em Hingham, em 1801 ingressou no segundo ano (*Sophomore class*) do Harvard College, e foi distinguido ao longo de sua carreira acadêmica pela sua elevada erudição e conduta correta. Graduou-se em 1804, o mais jovem de sua turma, à idade de dezoito anos. A seriedade natural e o tom religioso de sua mente determinaram-no imediatamente na escolha de sua profissão, e levaram-no, ao deixar o colégio, a iniciar sua preparação para o ministério. Tornou-se um Graduado Residente (*Resident Graduate*) em Cambridge, mas não estando com pressa de pregar, seguiu tranquilamente um curso de estudo literário e teológico, e lançou o fundamento daquela elevada cultura mental e grande erudição que posteriormente o distinguiram. Nesse recolhimento escolástico, porém não ocioso nem infrutífero, ele continuou por alguns anos, residindo parte em Cambridge, parte na casa de seu pai em Hingham, até que, em outubro de 1809, após pregar por algumas semanas em Augusta, Maine, aceitou o cargo de Tutor no Bowdoin College.
 
 [discrete]
-== [Página XII / Pág. 16 do PDF]
+===== [Página XII / Pág. 16 do PDF]
 
 Aqui ele permaneceu um ano, e algumas das amizades que então formou duraram por toda a vida. Depois disso, retornou a Cambridge, que daqui em diante se tornou sua residência fixa e escolhida. Em 1811, foi eleito Tutor de Matemática no Harvard College, mas renunciou ao seu cargo ao final do ano. Mr. Norton havia agora alcançado aquele ponto em sua carreira no qual os ricos frutos de gênio e erudição, que haviam estado por tanto tempo amadurecendo na sombra, deveriam ser trazidos perante o olho público e receber a sua devida apreciação. Será lembrado que o seu ingresso em seus estudos teológicos foi quase coincidente com o irrompimento da controvérsia entre as partes ortodoxa e liberal na teologia, ocasionada pela eleição, em 1805, do Rev. Dr. Ware, então ministro de Hingham, para a Cátedra Hollis de Teologia. Sem entrar na história daquela controvérsia, é suficiente dizer que foi no meio da excitação forte e constantemente crescente que ela produziu que a primeira idade adulta de Mr. Norton se passou. A atmosfera dos tempos e o caráter de seus associados contribuíram, sem dúvida, para fortalecer a inclinação decidida de sua mente em direção às questões teológicas e metafísicas que formavam os assuntos de discussão do dia. Na sociedade de homens como Buckminster, Thacher, Channing, Eliot, Frisbie, Farrar, Kirkland e outros de opiniões e espírito semelhantes, sua adesão aos princípios da escola liberal deve ter recebido impulso e força adicionais. Em 1812, assumiu a publicação de "The Gen-
 
 [discrete]
-== [Página XIII / Pág. 17 do PDF]
+===== [Página XIII / Pág. 17 do PDF]
 
 eral Repository and Review", uma obra "na qual", para usar suas próprias palavras, "o tom de oposição às doutrinas prevalecentes da Ortodoxia era mais explícito, decidido e fundamental do que fora comum entre nós". Sua coragem direta na expressão de opiniões que então pareciam novas e heréticas, embora fosse admirada e aprovada por alguns, sobressaltou outros, mesmo da parte liberal, que pensavam que o tempo para isso ainda não estava maduro. Foi conduzida com sinalizada habilidade, mas após o segundo ano foi descontinuada por falta de suporte. Era arrojada demais, e provavelmente um pouco erudita demais, para ganhar o favor geral. Mas fez o seu trabalho e deixou a sua marca. Em 1813 foi nomeado Bibliotecário do Colégio. Desempenhou os deveres de seu novo cargo com sua acostumada fidelidade e julgamento, e sob sua direção muito foi feito durante seus oito anos de serviço para melhorar a condição da biblioteca, então em muitos pontos, como em alguns agora, lamentavelmente deficiente. Renunciou ao encargo dela em 1821; mas sempre manteve um caloroso interesse em seu bem-estar, e foi um generoso contribuidor para ela por toda a vida. Em 1813, no mesmo ano em que se tornou Bibliotecário, foi também escolhido Leitor (*Lecturer*) de Crítica e Interpretação Bíblica, sob o legado do Hon. Samuel Dexter. Os reverenciados nomes de Buckminster e Channing estão associados ao dele, como seus predecessores eleitos neste cargo. Eminentes como eram, não é demais dizer que o seu sucessor não ficou abaixo nem mesmo da marca deles; que em uma aptidão peculiar...
 
 [discrete]
-== [Página XIV / Pág. 18 do PDF]
+===== [Página XIV / Pág. 18 do PDF]
 
 ...para o lugar, esteve em alguns respeitos à frente deles; e que ele levou a cabo o que eles haviam apenas começado, ou esperado começar. Mr. Norton pregava ocasionalmente nos púlpitos de Boston e das vizinhanças e, embora lhe faltassem os dons populares de um orador público, seus serviços eram mantidos em aceitação por aqueles que eram mais capazes de apreciar seus verdadeiros méritos. Em um determinado momento, durante a vacância na New South, antes da eleição de Mr. Thacher, muitos dos membros daquela Sociedade, segundo fomos informados, teriam ficado satisfeitos em convidar Mr. Norton para se tornar o seu pastor. Suas palestras em Cambridge sobre assuntos de Crítica Bíblica eram grandemente admiradas; e havia pessoas que iam de Boston para ouvi-las, sempre que eram proferidas.
 
 Em 1819, por ocasião da organização da Divinity School e do estabelecimento da Cátedra Dexter de Literatura Sagrada, Mr. Norton foi escolhido pela Corporação para preencher esse cargo. Ele foi inaugurado em 10 de agosto de 1819; e o discurso que proferiu naquela ocasião, republicado por ele em seu recente volume de "Tracts on Christianity", deveria estar nas mãos de todo estudante de teologia. Ele ocupou seu cargo até sua renúncia em 1830; "trazendo para ele" — para usar as palavras de um de seus associados na Divinity School, ainda vivo e honrado entre nós [Professor Willard] — "seus grandes e sempre crescentes estoques de conhecimento; transmitindo-o da maneira mais clara; jamais
 
 [discrete]
-== [Página XV / Pág. 19 do PDF]
+===== [Página XV / Pág. 19 do PDF]
 
 dogmatizando, no mau sentido da palavra; mas, pelo contrário, fortificando suas doutrinas, solene e deliberadamente estabelecidas em sua própria mente, com todos os argumentos e provas que seus estudos críticos e poder lógico podiam fornecer."
 
@@ -54,7 +54,7 @@ Nas discussões que tiveram lugar em 1824–25, respeitantes à condição e nec
 
 
 [discrete]
-== [Página XVI / Pág. 20 do PDF]
+===== [Página XVI / Pág. 20 do PDF]
 
 Supervisores em favor do memorial dos Instrutores Residentes, relativo ao "modo em que, segundo a carta da instituição, a Corporação da mesma deveria de direito ser constituída." Edward Everett, então Professor de Literatura Grega na Universidade, falou de manhã, e Mr. Norton à tarde e à noite, em apoio ao memorial. O discurso de Mr. Norton foi posteriormente publicado.
 
@@ -65,7 +65,7 @@ Na primavera de 1828, parcialmente pelo benefício de sua saúde, parcialmente p
 Após a renúncia à sua Cátedra, em 1830, continuou a dedicar-se a afazeres literários e teológicos. Por solicitação fervorosa de um amigo (Rev. William Ware, assim cremos), instando a republicação de seu artigo sobre as "Cartas de Stuart ao Dr. Channing", ele empreendeu revisá-lo e ampliá-lo; 
 
 [discrete]
-== [Página XVII / Pág. 21 do PDF]
+===== [Página XVII / Pág. 21 do PDF]
 
 e o resultado de seus trabalhos — uma nova obra de fato, a mais hábil, minuciosa e erudita refutação da doutrina trinitariana que até agora surgiu — foi dada à imprensa em 1833, sob o título de "A Statement of Reasons for not believing the Doctrines of Trinitarians concerning the Nature of God and the Person of Christ."
 
@@ -74,7 +74,7 @@ Em 1837, ele publicou o primeiro volume de sua elaborada obra sobre a "Genuinene
 Em 1839, a convite dos Alunos da Divinity School, ele proferiu o discurso anual perante eles, posteriormente publicado, "On the Latest Form of Infidelity". Aqueles que se lembram dele como apareceu naquela ocasião, falando a muitos deles pela última vez, não esquecerão tão cedo as impressões daquele dia, aprofundadas pela evidente fraqueza de sua saúde, pela sua pronúncia lenta e impressionante, e pelos tons "docemente solenes" daquela voz bem conhecida, expressando com fervor ligeiramente trêmulo as profundas convicções de um homem amante da verdade e amante de Cristo, como quem, com olho de águia, via o perigo à distância, onde outros viam apenas um anjo de luz, e com o fervor de um profeta soava o alarme. A publicação do discurso de Mr. Norton levou a uma controvérsia, na qual ele ilustrou e ...
 
 [discrete]
-== [Página XVIII / Pág. 22 do PDF]
+===== [Página XVIII / Pág. 22 do PDF]
 
 ... defendeu as visões que expressara a respeito da "Moderna Escola Alemã de Infidelidade."
 
@@ -83,48 +83,48 @@ Em 1844 surgiram o segundo e o terceiro volumes de sua obra sobre a "Genuineness
 A vida de Mr. Norton, certamente a porção mais proeminente dela, moveu-se sob a luz do sol. Nublada como foi por ocasionais perdas de entes queridos, a sorte comum, e pela saúde fraca de seus últimos dias, ela foi contudo, em outros aspectos, singularmente feliz. Ele esteve cercado de todas as bênçãos terrestres. Tinha ao seu alcance tudo o que pode alimentar o intelecto ou gratificar o gosto. Tinha lazer e oportunidade para a sua obra escolhida. E ao seu redor havia uma atmosfera de pureza e paz. Suas fortes e ternas afeições floresceram frescas e verdes até o fim, na luz ensolarada de um lar cristão. Ele amou e foi amado, onde amar e ser amado é a alegria e a coroa de um homem. Ele possuía tanto os meios quanto o coração para fazer o bem. E assim, em trabalho tranquilo, em calma reflexão, em grave discussão de elevados temas, ou no jogo de uma conversa alegre, em meio aos livros e aos amigos que amava, "se esvaíram os seus últimos anos em declínio." Sua força estivera por muito tempo
 
 [discrete]
-== [Página XIX / Pág. 23 do PDF]
+===== [Página XIX / Pág. 23 do PDF]
 
 muito gradualmente falhando, como pelo declínio de uma velhice prematura. No outono de 1849, ela foi subitamente prostrada por uma enfermidade severa, dos efeitos da qual ele jamais se recuperou inteiramente. Pelo conselho de seu médico, ele passou o verão seguinte em Newport, com tão grande e decidido benefício para sua saúde vindo da mudança de ar, que foi resolvido fazer dali no futuro sua residência de verão. Mas na primavera de 1853, era evidente que sua força estava declinando, e que a revigorante brisa marinha havia perdido seu poder de restaurá-la. Ele tornou-se cada vez mais fraco, até que, ao fechar do verão, estava incapaz de deixar o seu quarto; mas sua mente permaneceu forte e sem nuvens quase até o fim. Ele estava plenamente consciente de que o fim se aproximava. E ele encontrou a morte, como esperaríamos que ele acima da maioria dos homens a encontrasse, com toda a firmeza de um cristão, tranquilamente, confiantemente, com uma esperança cheia de imortalidade, repousando no seio do Pai. Sua paciência, serenidade, gentileza, sua calma fé em Deus, o caráter celestial de seu espírito, a doçura de seu sorriso, iluminaram e santificaram a casa da morte. Ele gradualmente esvaiu-se, até que na noite de domingo, 18 de setembro, a chama trêmula da vida apagou-se, e a luz resplandecente do interior ascendeu ao Pai das luzes.
 A vida de Mr. Norton foi a de um estudante e pensador diligente, fazendo o seu trabalho no ar tranquilo da biblioteca, e retirado da agitação e da correria do grande mundo, contudo não indiferente aos seus movimentos, nem despreocupado com o seu bem-estar. Ele pouco se misturava em assuntos políticos, embora neles, 
 
 [discrete]
-== [Página XX / Pág. 24 do PDF]
+===== [Página XX / Pág. 24 do PDF]
 
 como em tudo o mais, ele tinha seu próprio julgamento distinto e ação decidida, quando o tempo o exigia. Ele não tomou parte proeminente nas reformas morais do dia. Um amante de seu país, um amante de sua espécie, expressava seu patriotismo e sua filantropia em caminhos tranquilos e individuais. O que quer que fizesse pelos outros, não havia o soar de trombeta diante dele. Ele ia pouco à sociedade geral. Tinha o suficiente, como vimos, para ocupar seu tempo e seus pensamentos, sem sair de seu pequeno mundo para o maior. A delicadeza de sua saúde e a languidez de seus espíritos animais, somadas ao hábito de estudo e à sua reserva natural, tornavam-no de certo modo um recluso. Mas sua casa, com sua bondosa e sincera hospitalidade, estava sempre aberta, nem o seu coração era frio, nem a sua mão fechada.
 
 Ele jamais estava ocioso; mas escolhia trabalhar à sua própria maneira, à parte da multidão. Sabia que trabalharia mais feliz e mais utilmente assim. Mantinha-se afastado de excitações públicas. Não tinha gosto por reuniões públicas. Não possuía os dons vistosos e populares que preparam um homem para os discursos de plataforma; nem o temperamento social impulsivo que se lança na corrente fervilhante dos tempos. Era, tanto por natureza quanto por princípio, indisposto a entrar nos movimentos associados da guerra denominacional. Opôs-se ao nome Unitário. Não favoreceu a formação da Associação Unitária. Neste ponto, ele discordou decididamente, mas de forma tranquila e amigável, da maioria de seus irmãos. Nenhum
 
 [discrete]
-== [Página XXI / Pág. 25 do PDF]
+===== [Página XXI / Pág. 25 do PDF]
 
 homem estimava mais altamente as verdades do Cristianismo Liberal do que ele, ou as mantinha com uma empunhadura mais firme; mas ele acreditava que elas fariam o seu caminho mais seguramente e, no final, mais rapidamente, com menos atrito irritante contra os modos populares de fé, e com menos perigo, tanto de fora quanto de dentro, se deixadas aos canais tranquilos do discurso individual e do esforço individual. Ele, portanto, manteve-se estudiosamente afastado de qualquer organização distinta e formal, mesmo para a manutenção e difusão de doutrinas mais caras a ele do que a própria vida.
 
 E, contudo, este pensador reservado, independente e solitário, movendo-se em sua própria órbita, em direção ao seu objetivo escolhido, levava consigo, por um domínio que não buscara, e por uma gravitação que era apenas o resultado natural de sua grandeza intelectual, uma multidão de outras mentes que se rejubilavam em sua luz soberana. Pelo poder massivo de sua mente e pelo peso de sua erudição, pela força de seu caráter e pela autoridade impressionante de sua palavra, falada e escrita, ele exerceu por muitos anos uma influência no corpo ao qual pertencia, tal como poucos outros homens entre nós jamais possuíram. Esta influência, tão tranquila quanto poderosa, foi exercida em parte por meio de seus ensinamentos regulares na Divinity School em Cambridge, em parte por meio de seu convívio conversacional privado, em parte por meio dos artigos ocasionais e das obras mais elaboradas que vinham a lume, "poucas e bem espaçadas", de sua pena escrupulosa. O que ele foi e fez em seus diversos campos de serviço teológico é bem compreendido por muitos de nossos leitores; mas aqueles
 
 [discrete]
-== [Página XXII / Pág. 26 do PDF]
+===== [Página XXII / Pág. 26 do PDF]
 
 que pouco o conheciam ficarão contentes em conhecê-lo melhor, e aqueles que melhor o conheceram amarão reler as recordações do passado e deter-se na memória do que lhe devem.
 
 Mr. Norton trouxe para a Cátedra de Literatura Sagrada uma combinação de ricas qualificações, naturais e adquiridas, para o seu alto cargo, tal como raramente se encontra, tal como dificilmente podemos esperar ver de novo, aproximando-se do ideal do teólogo consumado descrito por ele em seu Discurso Inaugural; — um intelecto agudo e vigoroso, disciplinado em todas as suas faculdades por estudo laborioso, treinado em hábitos de raciocínio claro e exato, e notável igualmente por seus poderes de análise e discriminação, pela habilidade lógica com que lutava com as questões diante de si, pela concentração intensa e sustentada de sua força nos assuntos escolhidos, e pela sagacidade natural e bom senso com que encontrava o caminho para a verdade oculta; saber variado e extenso, tão acabado e preciso quanto completo; um gosto crítico puríssimo e delicado; uma imaginação fina, que se mantinha recuada em espera como serva de seu robusto entendimento; um domínio completo de seus recursos acumulados; uma devoção interiormente entusiástica aos estudos que abraçara, e a mais alta apreciação de sua nobreza e importância; uma familiaridade magistral com a ciência da interpretação escriturística e com todo o círculo da ciência teológica; um amor pela investigação original e independente, remontando à fonte
 
 [discrete]
-== [Página XXIII / Pág. 27 do PDF]
+===== [Página XXIII / Pág. 27 do PDF]
 
 principal, e nunca se satisfazendo com conjecturas ou tradições; uma assiduidade e paciência infatigáveis de exame e de busca nas pesquisas que formavam o negócio de sua vida; o mais escrupuloso cuidado na exposição dos fatos; uma simplicidade lúcida de expressão e uma clareza de pensamento como a luz do dia, mesmo nos temas mais abstrusos, como de alguém que acreditava que ideias inteligíveis podem ser transmitidas em palavras inteligíveis, e que nenhumas outras valem a pena ter; uma lentidão conscienciosa em formar suas conclusões, combinada com grande força, seriedade e decisão em manter as opiniões a que finalmente chegava; uma confiança que se justificava, aos olhos dos que o conheciam, nos resultados de suas investigações tão cautelosamente conduzidas, e uma autoridade consciente que imprimia suas convicções nos outros; e, com e acima de todos os outros dons, envolvendo-os num halo sagrado, a profunda religiosidade de sua natureza, vista e não exibida, a profundidade e a calma intensidade de sua fé no Cristianismo e em Cristo, a elevada seriedade de suas opiniões sobre a vida e o dever, e a pureza, delicadeza e retidão de todo o seu caráter.
 
 A influência de tal homem, tanto em suas instruções quanto em seu exemplo, sobre as mentes que com ele entravam em contato na Divinity School de Cambridge, dificilmente pode ser superestimada. Eles o consideravam com peculiar reverência e admiração. Escutavam com avidez e profundo interesse suas palavras decididas e luminosas, tão aptas a expressar seus pensamentos decididos e
 
 [discrete]
-== [Página XXIV / Pág. 28 do PDF]
+===== [Página XXIV / Pág. 28 do PDF]
 
 luminosos. Mesmo não estando preparados para aceitar suas conclusões, não admiravam menos a força e a plenitude com que eram expostas. Suas admiráveis elucidações da Escritura, suas críticas penetrantes das várias leituras ou teorias de interpretação, suas exposições convincentes da doutrina cristã, suas representações solenes e impressionantes do caráter e dos ensinamentos de Cristo, suas interessantes dissertações não escritas (e, no entanto, pareciam-nos tão completas e exatas, tanto no pensamento quanto na linguagem, como se tivessem sido escritas) sobre algum ponto de investigação teológica ou metafísica, seus sábios conselhos e advertências ao jovem pregador, proferidos daquela sua maneira peculiar que lhes dava dupla força, jamais serão esquecidos por aqueles que os ouviram. Mesmo os que em alguns pontos não comungam de suas ideias gostam de testemunhar seus altos méritos. O tributo voluntário que o Dr. Furness lhe prestou alguns anos atrás, em sua obra sobre "Jesus and his Biographers", é tão justo quanto sincero.
 
 "Considero um privilégio inestimável", diz ele, "ter sido introduzido ao estudo do Novo Testamento sob a clara e hábil orientação do Sr. Norton. Quão plenamente ele realizava o ideal de um verdadeiro instrutor, que não fica parado apontando-nos o caminho por uma senda batida, mas sobe a todas as alturas, desce a todas as profundezas, com toda a sua atenção e coração, levando consigo os corações de seus alunos. A lembrança daqueles dias, em que uma mente rica e poderosa,
 
 [discrete]
-== [Página XXV / Pág. 29 do PDF]
+===== [Página XXV / Pág. 29 do PDF]
 
 animada pelo espírito de verdade, se aproximava da minha própria mente, torna mais vivaz o meu senso do significado do grande Mestre dos mestres quando ele descreveu o aumento do poder da verdade, que era a vida do seu ser, sob a figura de uma vinda pessoal, e disse: 'Se alguém guardar os meus mandamentos, meu Pai o amará, e viremos a ele e faremos nele morada'. footnote:[Furness, *Jesus and his Biographers*, p. 212.]
 
@@ -133,21 +133,21 @@ animada pelo espírito de verdade, se aproximava da minha própria mente, torna 
 Foi dito que o temor reverencial que ele inconscientemente inspirava era às vezes desfavorável à livre ação e à livre expressão do pensamento naqueles que se sentavam sob sua instrução; e que a severidade de seu gosto, e sua conhecida aversão, manifestada aberta ou silenciosamente, a tudo o que tocasse o teatral no modo, o florido demais no estilo, ou o extravagante no sentimento, tendia a reprimir demasiado a exuberância da imaginação juvenil e o calor do sentimento juvenil. Certamente o perigo estava desse lado. Mas para
 
 [discrete]
-== [Página XXVI / Pág. 30 do PDF]
+===== [Página XXVI / Pág. 30 do PDF]
 
 um que talvez tenha sofrido por essa causa, muitos, estamos certos, lhe agradecerão por toda a vida pela influência restritiva, aperfeiçoadora e elevadora que ele exerceu sobre suas mentes e corações.
 
 Mas o campo dos trabalhos e da utilidade do Sr. Norton estendia-se muito além dos limites da instituição teológica com a qual por um tempo esteve ligado, e do corpo religioso ao qual pertencia. Tornou-se conhecido e amplamente respeitado pelos escritos, principalmente de caráter religioso, em parte literário, que por vários canais entregou à imprensa. Era demasiado cuidadoso com a verdade, e demasiado descuidado da fama presente — como seu grande vizinho artista, que pintava para a imortalidade e dava os últimos retoques à sua obra até que a morte o encontrou ainda esperando terminá-la —, demasiado profundamente impressionado com o senso da responsabilidade de um autor na publicação de suas opiniões sobre assuntos importantes, demasiado ansioso para que suas oferendas no altar da ciência cristã fossem sem mácula e sem mancha, para ser um escritor rápido ou volumoso. *Non multa sed multum.* Deixou o suficiente para nos impor uma dívida duradoura de gratidão. Sempre que ouvimos sugerir um contraste entre ele e outros a esse respeito, implicando alguma deficiência de sua parte, somos sempre lembrados da velha fábula do livro escolar, da Lebre e o Leão. "Vê o meu bando de pequeninos! E quantos tens tu?" "Um, mas um leão." Uma obra como a da "Genuineness of the Gospels" é mais honrosa para um homem
 
 [discrete]
-== [Página XXVII / Pág. 31 do PDF]
+===== [Página XXVII / Pág. 31 do PDF]
 
 do que uma vintena de produções preparadas imperfeitamente, terminadas às pressas, mal articuladas, logo destinadas a morrer e serem esquecidas. Além disso, cada um deve trabalhar à sua maneira, e não à de outro; e cada assunto deve ter seu próprio modo de tratamento. As investigações em que o Sr. Norton gastou suas forças exigem de um homem consciencioso todo o pensamento, trabalho, longa circunspecção e minúcia de pesquisa que ele possa lhes dar. Ele ocupou o seu lugar, fez a sua parte — alta e peculiar —, na confirmação e no avanço da verdade cristã. Que outros sejam tão fiéis à sua. Um exame, contudo, dos labores efetivos do Sr. Norton, tanto como teólogo quanto como homem de letras, mostrará que sua vida foi continuamente industriosa; — e mesmo no ponto a que nos referimos, a quantidade de seus escritos publicados, alguns deles aparecidos na literatura periódica de seu tempo, pode ter-lhe feito alguma injustiça, pois ficam de certo modo fora de vista.
 
 As primeiras contribuições do Sr. Norton à imprensa apareceram no *Literary Miscellany*, um periódico publicado em Cambridge ao estilo da época, em 1804-5. São uma notícia sobre Cowper, uma curta resenha de um sermão do Rev. Henry Ware, seu pastor, e uma ou duas breves traduções poéticas. Têm pouco interesse, exceto por indicarem a inclinação de sua mente aos dezoito ou dezenove anos, e por nos prefigurarem vagamente, em seus temas, a futura carreira do teólogo, do homem de letras e do poeta. Escreveu alguns anos depois
 
 [discrete]
-== [Página XXVIII / Pág. 32 do PDF]
+===== [Página XXVIII / Pág. 32 do PDF]
 
 disso para o *Monthly Anthology*. A alguns de seus volumes, cremos, suas contribuições foram frequentes.
 
@@ -156,12 +156,12 @@ Não foi, porém, até assumir a direção do *General Repository* que seu pleno
 Com a Nova Série do *Christian Disciple*, iniciada em 1819, o Sr. Norton retomou seus labores literários públicos, que parecem ter sido suspensos por algum tempo em consequência da descontinuação do *General Repository* e da falta de um órgão apropriado para a expressão de suas opiniões. Além de alguns artigos menores de caráter geral, contribuiu com várias dissertações críticas e doutrinais de grande valor e interesse, e cheias daquele poder marcante que o colocou à frente dos escritores teológicos e controversistas de seu tempo. Entre estas estão sua Resenha das
 
 [discrete]
-== [Página XXIX / Pág. 33 do PDF]
+===== [Página XXIX / Pág. 33 do PDF]
 
 Cartas de Stuart a Channing, de longe a mais hábil, completa e ao mesmo tempo condensada refutação da doutrina da Trindade que até hoje apareceu, — seus "Thoughts on True and False Religion" —, e seus "Views of Calvinism". Os primeiros volumes do *Christian Examiner* também foram enriquecidos por sua pena. Os artigos sobre a Poesia de Mrs. Hemans, e um sobre o *Course of Time* de Pollok, serão lembrados entre os de caráter puramente literário. Além destes e de vários ensaios religiosos no primeiro e segundo volumes do *Examiner*, sobre a "Future Life of the Good", as "Works of God", o "Punishment of Sin", o "Duty of Continual Improvement", etc., contribuiu com algumas dissertações críticas e resenhas. Seus artigos sobre a Epístola aos Hebreus, no quarto, quinto e sexto volumes, formam a mais valiosa e instrutiva discussão que apareceu em língua inglesa, ou talvez em qualquer língua, sobre esse assunto. Gostaríamos que fossem republicados como obra separada, para maior circulação. Sua última contribuição ao *Christian Examiner* apareceu em setembro de 1849, na forma de uma carta a seu amigo, o Sr. George Ticknor, sobre a "Origin and Progress of Liberal Christianity in New England, and on Mr. Buckminster's Relations to them". Escreveu também para a *North American Review*, embora não com frequência. Seus artigos mais notáveis nessa publicação são os sobre "Franklin", em janeiro de 1818, sobre "Byron", em outubro de 1825, sobre "Letters from Palmyra" do Rev. William Ware, em outubro de 1837, e uma "Memoir"
 
 [discrete]
-== [Página XXX / Pág. 34 do PDF]
+===== [Página XXX / Pág. 34 do PDF]
 
 de Mrs. Grant of Laggan, em janeiro de 1845. Suas severas censuras ao caráter de Lord Byron, e à tendência imoral de alguns de seus poemas, embora lhe concedesse todo o louvor justamente devido ao seu notável gênio, foram altamente desagradáveis aos adoradores idólatras daquele grande poeta. Mas eram oportunas e verdadeiras, e se recomendarão a toda mente de gosto puro e elevado princípio, que não esteja deslumbrada e cegada pelo esplendor intelectual que, como o véu de prata de Mokanna, pode ocultar de seus devotos a deformidade que há por baixo. Nisto, como em todas as críticas do Sr. Norton sobre a poesia e a literatura do tempo, a influência que ele exerceu foi da mais alta e salutar espécie, esforçando-se com toda a sua seriedade e força para trazer os juízos literários da comunidade em harmonia com a moral cristã e o gosto cristão, e opondo-se destemidamente à corrente popular, quando, fosse na teologia ou nas letras, ela corria, ou ameaçava correr, na direção errada.
 
@@ -170,69 +170,69 @@ O *Select Journal* contém também muita matéria original sua. Os artigos mais 
 O afastamento do Sr. Norton, nos últimos vinte anos, de um serviço muito ativo e proeminente pode ter criado, em algumas mentes, uma falsa impressão a respeito da quantidade de seus labores. Veremos, pelo exame que se deu de suas contribuições aos periódicos religiosos e de outro gênero de seu tempo, que sua vida — especialmente quando se leva
 
 [discrete]
-== [Página XXXI / Pág. 35 do PDF]
+===== [Página XXXI / Pág. 35 do PDF]
 
 em consideração as importantes ocupações de sua Cátedra, a natureza de seus estudos e os compromissos de vários tipos que recaem sobre um homem em sua posição — foi não apenas laboriosamente industriosa, mas abundantemente produtiva. Era tão pouco ambicioso de brilhar diante do mundo, e tão independente, tanto de mente quanto de circunstâncias, de qualquer pressão externa — era tão cuidadoso e conscienciosamente completo em tudo o que empreendia, além de estar sempre tão longe de ser robusto e, ultimamente, tanto um inválido — que deveríamos antes ser gratos por ele ter feito tanto, do que nos admirar de que não tenha feito mais. Não era homem para ser apressado pelas falsas expectativas dos outros. Ele trabalhava "como sob o olhar do seu grande Senhor", não para o deles. Sabia melhor quando sua obra estava terminada, e então, e não antes, ela vinha a lume.
 
 Os últimos anos da vida do Sr. Norton foram dedicados principalmente à preparação e à conclusão de obras importantes, há muito planejadas na esperança de prestar um serviço permanente à religião que ele amava com toda a sua mente, coração e força, como o mais precioso tesouro e esperança, seu e do mundo. Uma delas, sua grande obra sobre a "Genuineness of the Gospels", será um monumento duradouro de sua habilidade intelectual e de sua pesquisa paciente e conscienciosa, e uma das contribuições padrão para as evidências de nossa fé cristã, que descerá à posteridade em companhia das dos maiores nomes neste departamento do estudo cristão. É uma honra para o nosso país, da qual
 
 [discrete]
-== [Página XXXII / Pág. 36 do PDF]
+===== [Página XXXII / Pág. 36 do PDF]
 
 temos tanto motivo de nos orgulhar quanto de outras ilustres realizações por outras penas em campos do labor mental mais populares e mais bem apreciados. O historiador, o poeta, o orador erguem-se de imediato ao céu superior da admiração de uma nação, e seus nomes tornam-se conhecidos no mundo. O grande teólogo, o pensador profundo, o erudito retirado, elaborando em seu gabinete os mais nobres produtos do pensamento e estabelecendo verdades da mais vital importância para os mais altos interesses do homem, deve, como Kepler, esperar o seu tempo. Mais cedo ou mais tarde esse tempo virá, e o veredito tardio do mundo o coroará com sua coroa de louros.
 
 Os três volumes da obra há pouco mencionada contêm uma exposição elaborada — acabada com toda aquela exatidão minuciosa pela qual o Sr. Norton era tão notável, e com toda aquela agudeza e força lógica pelas quais era igualmente distinto — da evidência histórica da genuinidade dos Evangelhos. Era sua intenção, se sua vida e saúde tivessem continuado, acrescentar outro volume sobre as evidências internas de sua genuinidade; o qual, no entanto, ele desejava que aparecesse simultaneamente com uma nova tradução dos Evangelhos, acompanhada de notas explicativas, na qual havia muito estava ocupado. Não viveu para completar, como esperávamos ardentemente que pudesse, a primeira parte de seu plano; mas nos alegramos, e todos os que o conheceram se alegrarão conosco, ao saber que a tradução dos Evangelhos com notas críticas e explicativas, a obra que cremos lhe era mais cara, está inteiramente terminada, e em
 
 [discrete]
-== [Página XXXIII / Pág. 37 do PDF]
+===== [Página XXXIII / Pág. 37 do PDF]
 
 estado de preparação para a imprensa. Consagrada a nós, como está, por seu longo labor sobre ela, e trazendo-nos as últimas mensagens de sua pena, aguardaremos sua publicação com ávido interesse, crendo que ela oferecerá importante auxílio a toda classe de leitores na interpretação do Novo Testamento, fará sobressair com nova força as evidências de sua verdade, e apresentará em luz mais clara e plena a beleza e o poder do caráter de nosso Salvador, o sublime sentido de seus ensinamentos e a grandeza divina de sua vida. footnote:[Desde que o acima foi escrito, esta importante e instrutiva obra — o precioso legado do erudito cristão, laborando até o fim pela verdade tal como é em Jesus, o fruto amadurecido de longos anos de estudo paciente e consciencioso — saiu da imprensa (em maio de 1855), sob a direção de seu filho, o Sr. Charles Eliot Norton, e do Sr. Ezra Abbot, Jr., em dois volumes in-octavo, contendo o primeiro volume a Tradução, e o segundo, as Notas. Simultaneamente com isto, em conformidade com o plano que o Sr. Norton se propusera, publicaram outro volume de seus escritos, intitulado "Internal Evidences of the Genuineness of the Gospels", contendo "Remarks on Christianity and the Gospels, with particular reference to Strauss's 'Life of Jesus'", e "Portions of an Unfinished Work" sobre o assunto geral que forma o título do livro. A publicação desses volumes acrescentou largamente à dívida de gratidão e reverência que justamente lhe é devida, como um dos mais acabados intérpretes dos registros cristãos, e um dos mais hábeis, agudos e sinceros defensores da revelação cristã em nossa ou em qualquer época.] Esperamos também que uma dissertação, preparada por ele, segundo se entende, dentro de um período recente, sobre a teoria de Strauss e suas divagações afins, e que forma parte de seu volume projetado sobre as evidências internas dos Evangelhos, possa ser de algum modo dada ao mundo. Pode interessar também aos nossos leitores saber,
 
 [discrete]
-== [Página XXXIV / Pág. 38 do PDF]
+===== [Página XXXIV / Pág. 38 do PDF]
 
 que ele deixou atrás de si uma tradução completa da Epístola aos Romanos e da Primeira Epístola aos Coríntios, e traduções das porções obscuras de outras Epístolas, com um corpo de notas críticas e exegéticas, que devem ser de grande valor para o estudante das Escrituras. Não podemos deixar de expressar nosso ardente desejo de que estas também possam, se possível, ser publicadas em algum tempo futuro, em conexão, talvez, com os artigos dos quais já falamos, sobre a Epístola aos Hebreus. Mesmo os produtos fragmentários de uma mente tão clara e penetrante, consagrada por toda a vida ao estudo das Escrituras Sagradas e da revelação cristã, e cheia de um espírito tão devoto, serão recebidos com alegria.
 
 Os escritos do Sr. Norton estão todos marcados pelas mesmas qualidades fortemente acentuadas, trazendo a imagem do homem; o mesmo tom calmo, mas profundo, de sentimento religioso; a mesma elevada seriedade de visão, como a de um homem à vista de Deus e nas fronteiras da eternidade; o mesmo alto padrão moral; a mesma clareza transparente de exposição; a mesma coesão lógica de raciocínio; a mesma seriedade tranquila de convicção; a mesma confiança sustentada em suas conclusões, apoiadas como estavam, ou como ele pretendia que estivessem, em fundamentos sólidos e premissas plenamente examinadas; a mesma exatidão e acabamento minuciosos; a mesma estrita veracidade e sinceridade, nada dizendo por mero efeito. E o estilo está em harmonia com o pensamento — puro, castiço, lúcido, aptamente expressivo, sem afetação, sem envolvimento, inglês sem mácula, erudito,
 
 [discrete]
-== [Página XXXV / Pág. 39 do PDF]
+===== [Página XXXV / Pág. 39 do PDF]
 
 contudo nunca pedante, forte, contudo não duro nem seco; e, quando o assunto naturalmente o exigia, revestindo-se das ricas cores e das belas formas da fantasia poética, que iluminava, ao mesmo tempo que adornava, o seu pensamento.
 
 As obras deste eminente homem serão sempre valiosas, não somente pelos tesouros de saber que contêm, e pela luz que lançam sobre questões da mais profunda importância para todo homem pensante e todo teólogo cristão, mas pelo exemplo instrutivo que apresentam de virtudes raras, jamais mais necessárias do que nesta época de pressa e excitação. Elas fornecem lições ao erudito e ao estudante que ele fará bem em ponderar e aproveitar; — lições de paciência, de pesquisa perseverante, de escrupulosa exatidão, de investigação completa e independente, e de uma lentidão conscienciosa na publicação de fatos e opiniões que só podem ser devidamente estabelecidos por longa e diligente investigação. Ele não acreditava em nenhum conhecimento intuitivo — conhecimento colhido num dia e por olhares apressados na página escrita ou não escrita da verdade. Não acreditava que houvesse qualquer caminho real para o saber sólido e digno de confiança — qualquer caminho para ele exceto o antigo, tão antigo quanto o homem — a senda batida do estudo paciente, labutando dia após dia, ano após ano. Acreditava com Newton, ele mesmo exemplo do que dizia, que é pela concentração e fixidez do pensamento, pela devoção atenta ao seu assunto, mais do que pelo gênio nativo, que os melhores e maiores resultados devem ser produzidos.
 
 [discrete]
-== [Página XXXVI / Pág. 40 do PDF]
+===== [Página XXXVI / Pág. 40 do PDF]
 
 Pensava ser muito melhor fazer pouco, e fazê-lo bem e completamente, do que fazer muita coisa mal. Portanto, não tinha pressa em lançar ao mundo fervilhante uma multidão de livros. Não tinha ambição de brilhar como escritor e de se manter aos olhos do mundo. Aparentemente, era bastante indiferente ao tipo de fama a que tantos aspiram. Tinha objetivos mais nobres. Cultivava uma ambição mais sábia. Importava-se pouco com a popularidade presente; escrevia para efeito permanente e utilidade duradoura. E assim, ano após ano, passava no fiel esforço de dar maior completude à obra diante de si, ou de verificar suas afirmações, ou de suprir algum elo faltante no argumento, ou de corrigir alguma pequena mácula que pudesse ter se infiltrado, até que pudesse, em algum grau, satisfazer seu gosto severo, seu alto senso de responsabilidade e seu consciencioso amor pela verdade perfeita. É fácil o bastante fazer um livro; mas ele queria fazer um livro digno de ser feito e digno de ser guardado. E isto, para alguém de padrão tão alto, de gosto tão fastidioso, de amor tão exigente consigo mesmo pela exatidão e completude, e de propósito tão consciencioso, não era fácil. Mas a lenta maturação de suas colheitas mentais foi amplamente compensada pela riqueza final do produto. Seria bom, nesta época saciante de livros meio-feitos, que mais seguissem o exemplo.
 
 A posição do Sr. Norton como teólogo já foi indicada, no relato geral que demos de seus escritos e labores. Mas ela reclama uma notícia mais distinta e extensa. É
 
 [discrete]
-== [Página XXXVII / Pág. 41 do PDF]
+===== [Página XXXVII / Pág. 41 do PDF]
 
 uma posição extremamente interessante; e também uma para a qual, julgados pelos seus motivos, mesmo aqueles que se opunham a ele de um lado ou de outro devem render-lhe o seu respeito, como nós o nosso grato encômio. A verdadeira chave para essa posição encontra-se em sua forte fé, pulsando por todas as fibras de sua vida, na missão divina de Jesus Cristo, e em sua profunda convicção da importância suprema da revelação cristã para todas as melhores esperanças da humanidade. Que o chamem de outro nome os que quiserem: se alguma vez houve um crente em Cristo, foi ele. Era um crente com a cabeça e também com o coração. Estava tão plenamente persuadido da verdade do Cristianismo quanto de sua própria existência. O Evangelho — o Evangelho de Cristo, e não o Evangelho de Calvino —, o Evangelho, tal como veio fresco do céu em sua própria beleza e poder nativos, era a seus olhos o mais precioso dom do bom Pai. E sob esta convicção, sentia que era a obra de sua vida, a obra para a qual Deus o chamara, defender a revelação cristã e expor seu caráter celestial com todo o poder que seu Criador lhe dera, não somente contra os assaltos da incredulidade e do ceticismo de fora, mas contra a traição involuntária, porém perigosa, de dentro. Ele, com zeloso cuidado pela segurança do tesouro inestimável, mantinha-se de vigia para conservá-lo intacto, de qualquer lado que o inimigo se aproximasse; e por suas palavras de sabedoria, nem sempre atendidas como deveriam, lançava novos baluartes em torno da fé que amava com uma força de sentimento proporcional à força de sua mente.
 
 [discrete]
-== [Página XXXVIII / Pág. 42 do PDF]
+===== [Página XXXVIII / Pág. 42 do PDF]
 
 Com esta fé intensa, brilhando através de seu poderoso intelecto, ardendo em seu coração puro, e sempre impulsionando-o com um impulso calmo, mas poderoso, entrou em sua carreira e a seguiu consistentemente, através de todas as diferentes fases de sua vida, até o fim; quer, como mais lhe aprazia, labutasse tranquilamente sozinho na mina da verdade, buscando bom tesouro e pérolas para o seu Mestre, quer, ao chamado do Mestre, cingisse a armadura para a batalha e sitiasse destemidamente os erros entrincheirados do passado, quer com igual cavalheirismo saísse ao encontro dos novos erros, nascidos em casa ou de raça estrangeira, que via brotar entre nós sob as próprias muralhas do templo de Cristo. Era ao mesmo tempo um Reformador e um Conservador, como todo homem sábio e bom deve ser, que no espírito de Paulo resolve provar todas as coisas, mas reter o que é bom e verdadeiro. Em sua primeira aparição na arena teológica, foi um ousado, zeloso e intransigente assaltante da Ortodoxia do tempo. Tão destemidamente mantinha suas opiniões, quanto cuidadosa e conscienciosamente as abraçara. "*Nec temere nec timide*" era o lema que colocou sobre o artigo de abertura de sua primeira obra editorial, e que levou em seu estandarte por toda a vida. Estava pronto a declarar e defender o que cria; e provou-se tão capaz quanto pronto, unindo toda a coragem de Lutero a toda a erudição de Erasmo. Enquanto outros, por amor à paz, ou por medo de ofender, preferiam manter o que lhes parecia uma reserva justificável e prudente, ele declarava ousada
 
 [discrete]
-== [Página XXXIX / Pág. 43 do PDF]
+===== [Página XXXIX / Pág. 43 do PDF]
 
 e plenamente as conclusões a que deliberadamente chegara. Em suas opiniões doutrinais não era homem de meias medidas — nem de dupla mente; e em sua fraseologia havia um estudioso evitar daquela vaguidade nevoenta de linguagem, que às vezes é usada como véu reconciliador, e às vezes é o disfarce de ideias confusas e enevoadas. Sempre que tinha ocasião de expressar suas opiniões, expressava-as sem obscuridade e sem reserva.
 
 Como campeão do Cristianismo Liberal, o Sr. Norton ocupa, como escritor, inquestionavelmente o primeiro lugar no campo. Na importante controvérsia em que se travaram suas batalhas no início deste século, ele foi a mente condutora. Forneceu as fortes armas de argumento e erudição com que ela melhor manteve seu terreno. Outros que estavam ao seu lado tinham mais o dom da palavra popular: a sua era a palavra do conhecimento e da sabedoria. Ele foi o Moisés no Êxodo do reino ortodoxo; o Dr. Channing, o Aarão. Um era o retórico e advogado eloquente; o outro, o erudito profundo, pensador e seguro intérprete da palavra sagrada. Mas este zeloso Reformador, por amor de Cristo e do Evangelho, era não menos zeloso Conservador, por amor de Cristo e do Evangelho, quando o tempo o exigia. E não havia incoerência em seu curso, mais do que no do líder da antiguidade, quando, tendo sacudido o jugo de Faraó, resistiu às inovações de Corá. Num caso, lutava contra erros antigos; no outro, contra os novos. Em ambos, contendia, como cria,
 
 [discrete]
-== [Página XL / Pág. 44 do PDF]
+===== [Página XL / Pág. 44 do PDF]
 
 pela verdade eterna, a verdade tal como é em Jesus. Quando, num período mais recente, escreveu e publicou suas opiniões sobre o racionalismo e a incredulidade modernos, cujas sementes, importadas do Velho Mundo, haviam lançado raízes e brotavam no Novo — quando se esforçou por arrancar a raiz venenosa, escondida sob as flores perfumadas, e por pôr a Igreja e a comunidade em guarda contra ela —, estava animado pelo mesmo espírito que o movera desde o início. Não fez guerra de fanático contra a liberdade de pensamento e de expressão, mas tinha o direito, e sentia-se obrigado, de desmascarar e resistir àquelas doutrinas e especulações que, segundo pensava, conduziam à incredulidade. Assim como sua hostilidade ao calvinismo era um rebento colateral de seu amor a Cristo e de seu amor a Deus, assim também sua severidade contra o straussianismo e o spinozismo era apenas um dos renovos de sua reverência pelo Salvador e de sua fé no Evangelho. Era a severidade de uma convicção honesta, tão honestamente expressa, da tendência perniciosa das opiniões que ele opunha. Considerava-as não somente inteiramente falsas, mas, quer assim se pretendesse ou não, hostis ao Cristianismo, traindo-o, como Judas, com um beijo, e em suas tendências finalmente destrutivas de toda fé religiosa. Sem entrar de modo algum na questão da solidez ou insolididade das opiniões contra as quais o Sr. Norton proferiu seu sincero e solene aviso, pensamos que todos devem admitir a sagacidade previdente com que ele previu os resultados do tom de pensamento que então começava a se mostrar em
 
 [discrete]
-== [Página XLI / Pág. 45 do PDF]
+===== [Página XLI / Pág. 45 do PDF]
 
 várias formas — o conhecimento sabiamente profético com que anunciou a direção e os desdobramentos finais da nova escola de especulação alemã. Exatamente o que ele predisse aconteceu.
 
@@ -241,7 +241,7 @@ Mas em todos os seus labores e conflitos, em seu ataque à "Latest Form of Infid
 Mas o Sr. Norton não era apenas um teólogo consumado, um poderoso controversista, um crítico erudito e infatigável, um defensor habilíssimo e zeloso da revelação cristã, um expositor profundo e original tanto do sentido de seus registros quanto das evidências de sua verdade; era também um dos pioneiros do progresso literário neste país, um homem de letras, interessado no avanço de todo bom saber. Era um escritor forte e gracioso sobre outros assuntos além daqueles que formavam a ocupação principal de sua vida. Tinha também uma veia de fino talento poético, exercitado ocasionalmente em seus primeiros dias e em seus inter-
 
 [discrete]
-== [Página XLII / Pág. 46 do PDF]
+===== [Página XLII / Pág. 46 do PDF]
 
 valos de lazer, mas somente o bastante para abrir um vislumbre da riqueza interior. Os poucos exemplares que deixou atrás de si são gemas de raro lustre, acabadas em seu gênero. Além de sua beleza de pensamento e expressão, têm um valor mais alto derivado de uma fonte mais alta. As bem conhecidas "Lines written after a Summer Shower", que apareceram originalmente no primeiro volume do *Christian Disciple*, estão entre as mais belas da língua. O hino de resignação, que começa com as palavras,
 
@@ -264,7 +264,7 @@ ____
 Sempre que lemos as efusões dispersas de sua musa cristã, footnote:[Estes foram reunidos num pequeno volume em 1853, e alguns exemplares impressos para distribuição privada entre seus amigos.] somos tentados a lamentar que nos tenha deixado tão poucos desses diamantes polidos do pensamento, até nos lembrarmos de que ele estava em busca de outros e maiores tesouros, escondidos na mina. Tinha apenas uma vida com que trabalhar; e ela devia escolher seu prêmio, deixando o resto, por mais brilhante e cintilante que fosse, sem busca, ou com um agora e então um
 
 [discrete]
-== [Página XLIII / Pág. 47 do PDF]
+===== [Página XLIII / Pág. 47 do PDF]
 
 olhar e toque passageiros. E, no entanto, o pouco que fez desse modo mostra quanto bem mesmo um pouco bem feito pode fazer, quando é moldado em belas formas.
 
@@ -273,14 +273,14 @@ Mas passemos ao que é muito maior aos olhos de Deus do que qualquer obra de gê
 Dizer que ele não tinha nenhuma daquelas "enfermidades que", para usar suas próprias palavras, "se apegaram aos melhores e mais sábios", seria atribuir-lhe uma perfeição que pertenceu a apenas um que viveu na terra. Dizer que ele nunca errou em opinião ou em ação seria dizer o que nenhum homem pode aventurar-se a dizer de si mesmo ou de qualquer outro. Certamente aquele que era a própria verdade não reclamaria tal isenção da fraqueza humana. Mas elevando-se acima desses erros e enfermidades, quaisquer que fossem, que, por mais ampliados que fossem aos olhos que buscam faltas, desapareciam aos do amigo, havia virtudes que o mundo não deixará de bom grado morrer, e que o tornarão ainda uma bênção para ele na morte, como foi um benfeitor em vida. E o que pensamos que seria primeira e acima de tudo lembrado por aqueles que tiveram a felicidade de desfrutar de sua amizade e de ouvir seu discurso sábio, quer na sala de aula, quer em seu delicioso lar, era a peculiar devoção de seu espírito — o tom profundamente religioso
 
 [discrete]
-== [Página XLIV / Pág. 48 do PDF]
+===== [Página XLIV / Pág. 48 do PDF]
 
 do pensamento e do sentimento que parecia formar a atmosfera em que ele vivia — a piedade informal, sem ostentação, mas profunda, tão perfeitamente sincera e sem afetação, que fazia de sua presença como o ar de um templo — o senso sempre presente daquelas relações mais altas em que estamos com Deus e com a eternidade, brotando naturalmente daquela forte fé em Cristo e em sua verdade que havia lançado suas raízes em todo o seu ser.
 
 Nenhum homem podia ser de algum modo íntimo dele, ou entrar em comunicação próxima com ele, quer como amigo, quer como aluno, sem receber impressões religiosas tais como poucos homens que conhecemos têm o poder de transmitir. Havia algo mais poderoso do que qualquer eloquência comum, que entrava na alma do ouvinte e a conduzia, por uma força calma e espiritual, à presença de Deus e das coisas invisíveis e eternas. E esta elevada religiosidade de espírito — nascida de sua fé cristã vital — era vista em união com outras virtudes que são os frutos próprios daquela fé. Pureza de coração, singeleza de propósito, devoção ao dever, integridade de trato, perfeita abertura e honradez em todos os negócios da vida, marcaram toda a sua carreira. A verdade — verdade no pensamento, verdade na fala, verdade no modo, verdade na conduta — brilhou através de sua vida. Ele a honrava especialmente nos outros; ela constituía uma parte vital de seu próprio ser. Todas as imposturas e falsidades, todas as equívocas e manobras, todas as formas de jargão e hipocrisia, e todas as afetações de todo tipo, eram portanto peculiarmente ofensivas ao seu
 
 [discrete]
-== [Página XLV / Pág. 49 do PDF]
+===== [Página XLV / Pág. 49 do PDF]
 
 espírito sincero e reto. E em estreita união, como comumente ocorre, com sua perfeita veracidade, estava aquela coragem cristã que ousa sempre escolher seu próprio curso e cumpri-lo sem pedir licença, exceto à consciência. Ele mantinha opiniões decididas sobre todo assunto importante que se relaciona com a vida humana e o dever em todas as relações públicas e privadas de um homem, e agia de acordo com elas. Não temia diferir dos outros, ou andar separado dos outros; —
 
@@ -296,12 +296,12 @@ Sem qualquer falso orgulho de singularidade, ele cultivava uma independência de
 Mas sua independência não era uma independência egoísta ou de coração frio. Estava unida à mais verdadeira e calorosa bondade, quando essa bondade era requerida. Seus hábitos recolhidos, os hábitos de um estudante e erudito — a individualidade de seu caráter e de sua vida —, a lentidão e reserva de seu modo —, sua ocasional severidade de palavra —, os
 
 [discrete]
-== [Página XLVI / Pág. 50 do PDF]
+===== [Página XLVI / Pág. 50 do PDF]
 
 lampejos de uma pura e justa indignação contra algum ato de tolice, mesquinhez ou má conduta —, sua condenação decidida e severa de opiniões que considerava falsas e perigosas —, não estavam ligados a qualquer falta de ternura ou simpatia cristã. Era parte de seu credo, e uma das primeiras lições que seus alunos no ministério cristão dele aprenderam, que a repreensão oportuna é frequentemente a mais verdadeira amizade; que a exposição do erro, e a sua cura pelo necessário cautério da verdade aguda e francamente dita, pode ser a mais alta caridade. Mas aqueles que melhor o conheciam conheciam o real calor de seu coração e a real bondade — a bondade tanto de sentimento quanto de princípio — que às vezes ficavam escondidos dos olhos de um estranho pelas peculiaridades de seu modo. Ele não era um asceta, nem um declamador contra as festividades inocentes do mundo, nem um odiador rabugento ou desdenhador orgulhoso de suas agradáveis futilidades, nem um misantropo que evita a conversa com os homens. Se se misturava pouco nas cenas mais alegres da sociedade, era mais por seu enlevo nos estudos que ocupavam seus pensamentos, e pela falta de um fluxo rápido de espíritos animais, do que por qualquer sentimento antissocial. Como amigo, vizinho, cidadão, estava sempre pronto a fazer a sua parte. Sua mão estava sempre aberta a toda obra de caridade. Conhecia a bem-aventurança cristã de dar. Sua generosa consideração pelos outros, sua prontidão em ajudar sempre que sua ajuda era necessária, sua benevolência para com os pobres, sempre guiada por seu forte bom senso, sua bondade criteriosa e atenciosa em todas as variadas
 
 [discrete]
-== [Página XLVII / Pág. 51 do PDF]
+===== [Página XLVII / Pág. 51 do PDF]
 
 ocasiões da vida, suas caridades silenciosas e sem ostentação, serão lembradas por muitos que delas participaram. Eram muito mais conhecidas dele mesmo do que do mundo. Suas esmolas não eram feitas para serem vistas pelos homens.
 
@@ -310,19 +310,19 @@ Mas foi no círculo mais próximo ao seu redor, no lar cristão em que vivia, qu
 Sabemos quão difícil é traçar um retrato imparcial, em todos os pontos fiel à vida, de alguém em quem temos um interesse pessoal, ou cujo nome se identifica com a fé religiosa que é como pai e mãe para os nossos corações. Naquele que tentamos, desejamos ao menos evitar a exageração que, em tudo, o seu objeto tanto detestava. Mas parece-
 
 [discrete]
-== [Página XLVIII / Pág. 52 do PDF]
+===== [Página XLVIII / Pág. 52 do PDF]
 
 -nos, ao contemplá-lo novamente, que uma palavra mais pode ser necessária para colocá-lo em sua plena luz, e para dar às suas feições a sua verdadeira e melhor expressão. Cremos que, em certos pontos de caráter, existe uma falsa impressão na mente de alguns que não o conheceram intimamente. Ele estava, por algumas razões, em perigo de ser mal compreendido e mal julgado. Nisto, porém, compartilhou a sorte de muitos outros, a quem o mundo vê através de um vidro escuro. Toda virtude tem a sua sombra que a escarnece. O amigo próximo vê a virtude; o olho distante ou que busca faltas pode captar apenas a sombra distorcida. Homem de pensamentos fortes e sentimentos fortes, o Sr. Norton dizia fortemente a verdade que havia em seu coração. Quando desferia um golpe contra uma doutrina falsa ou um erro perigoso, não golpeava com a espada na bainha. Não a atacava com frases tortuosas ou com insinuações suaves. O que dizia, dizia em inglês simples, nunca grosseiro, na verdade, mas às vezes cáustico, sempre aberto e sincero. Era "um bom odiador"; não de pessoas, porém, mas das opiniões falsas com que aquelas pessoas se identificavam, e das quais eram, em sua mente, os expoentes vivos. Era um homem de convicções muito decididas, e não um homem dado a compromissos em assuntos importantes. O que pensava ser certo fazer ou dizer, avançava para fazer ou dizer; sozinho, se necessário. Não era de modo algum estudioso das artes da popularidade. Pelo curso e pelos hábitos de sua vida, estava isolado daquela livre comunicação pessoal com outros de opiniões opostas
 
 [discrete]
-== [Página XLIX / Pág. 53 do PDF]
+===== [Página XLIX / Pág. 53 do PDF]
 
 que é necessária a um perfeito entendimento de ambos os lados. Daí que aqueles que entravam em colisão com ele, e aqueles que o viam de longe naquelas situações em que os pontos fortes e agudos de seu caráter faziam sobressair, fossem provavelmente fazer-lhe injustiça. Um estranho ou um adversário poderia às vezes, de seu ponto de vista, imaginá-lo deficiente nas virtudes mais suaves e meigas. O amigo ao seu lado, vendo-o como ele era, sabia que nada podia estar mais longe da verdade. Sob a frieza e a reserva constitucionais de seu modo, e a gravidade e a ocasional severidade de sua fala, havia um profundo entusiasmo de caráter, um sincero calor de sentimento, a mais verdadeira e atenciosa ternura. Uma pessoa que vivesse com ele ou em íntima ligação com ele ficaria particularmente impressionada com sua gentileza, indulgência e rápidas simpatias humanas; veria nele tanto do João quanto outros haviam visto do Paulo. Se alguma vez foi severo para com alguém, foi pelo amor que tinha à religião e à verdade. Se errou, em palavra ou em ação, seus erros foram os erros de um homem de coração verdadeiro e de fala verdadeira.
 
 Um espírito puríssimo e talentoso partiu de nós para se juntar à multidão daqueles que "atravessaram o dilúvio". Ascendeu do estudo da palavra e das obras de Deus neste mundo inferior, onde, com todo o seu saber, só podia conhecer em parte, para o estudo da palavra e das obras de Deus naquela esfera mais gloriosa, onde, com Buckminster e Eliot, conhecerá como também é conhecido.
 
 [discrete]
-== [Página L / Pág. 54 do PDF]
+===== [Página L / Pág. 54 do PDF]
 
 O hino, footnote:[Sua primeira contribuição ao *Christian Examiner*, e o primeiro de seus artigos poéticos. Vol. I, p. 39.] pouco conhecido, segundo cremos, que ele compôs há muitos anos para o canto fúnebre do cristão, foi escrito inconscientemente para o seu próprio funeral. Ele agora canta para nós, enquanto estamos em espírito junto ao seu túmulo, o adeus de muitos corações que honram e bendizem a sua memória.
 
@@ -353,7 +353,7 @@ ____
 '''
 
 [discrete]
-== [Página 3 / Pág. 57 do PDF]
+===== [Página 3 / Pág. 57 do PDF]
 
 PREFÁCIO
 
@@ -362,106 +362,106 @@ No ano de 1819, publiquei um artigo numa obra periódica, footnote:[*The Christi
 Disse: "retomei a tarefa"; e a
 
 [discrete]
-== [Página 4 / Pág. 58 do PDF]
+===== [Página 4 / Pág. 58 do PDF]
 
 expressão é apropriada, pois a discussão é uma daquelas em que nenhum erudito ou homem intelectual pode, hoje em dia, engajar-se com alacridade. Para o grande corpo de indivíduos esclarecidos em todos os países, para a generalidade daqueles que, em todos os assuntos exceto a teologia, são os guias da opinião pública, seria tão incongruente dirigir um argumento contra a Trindade quanto um argumento contra a transubstanciação, ou a imputação do pecado de Adão, ou a supremacia do Papa, ou o direito divino dos reis. Essas doutrinas, outrora objeto de feroz contenda, estão todas, a seu ver, igualmente obsoletas. Refutar a Trindade parecerá, a muitos a quem falo, um labor tão ocioso e inútil quanto a confutação de qualquer outro daqueles erros antiquados; e engajar-se na tarefa pode parecer implicar a ignorância de um teólogo quanto às opiniões do mundo, e o zelo absurdo e intempestivo de um estudante recluso, que crê que os dogmas de seus livros ainda governam as mentes dos homens. Seria difícil encontrar o reconhecimento da existência dessa doutrina em qualquer obra do presente com reputação estabelecida, que não seja declaradamente teológica. Toda menção a ela é, por consenso comum, excluída dos departamentos da literatura amena, da ciência moral e da religião natural; e
 
 [discrete]
-== [Página 5 / Pág. 59 do PDF]
+===== [Página 5 / Pág. 59 do PDF]
 
 das discussões, escritas ou orais, não puramente sectárias, destinadas a afetar a crença ou a conduta dos homens. Se alguma alusão a ela ocorresse em qualquer dessas produções, seria considerada um traço de fanatismo, ou como revelando um mero respeito secular por alguma igreja particular. Mal se faz menção a ela, exceto em obras declaradamente teológicas; e a teologia, o mais nobre e importante ramo da filosofia, foi trazida ao descrédito, ao menos na medida em que trata das doutrinas da religião revelada, por uma multidão de escritores que se apoderaram desse ramo como sua província peculiar, e que têm sido tudo menos filósofos.
 
 Por que, então, argumentar contra uma doutrina que, entre os homens inteligentes, caiu no desprezo e na descrença? Respondo que o desprezo e a descrença dessa doutrina, e de outras doutrinas de igual caráter, estenderam-se ao próprio Cristianismo. É das profissões públicas de nações que se chamam cristãs, dos credos e liturgias estabelecidos das diferentes igrejas ou seitas, e dos escritos daqueles que foram reputados ortodoxos em sua época, que a maioria dos homens deriva suas noções do Cristianismo. Mas os tratados das nações europeias ainda começam com um apelo solene à
 
 [discrete]
-== [Página 6 / Pág. 60 do PDF]
+===== [Página 6 / Pág. 60 do PDF]
 
 "Santíssima Trindade"; a doutrina ainda é a fé professada de toda igreja estabelecida e, até onde sei, de toda seita que faz de um credo o seu vínculo de comunhão; e se alguém recorresse aos livros, encontrá-la-ia apresentada como uma distinção importantíssima do Cristianismo por de longe a maior porção dos teólogos. É, consequentemente, vista pela maioria dos homens, mais ou menos distintamente, como parte do Cristianismo. Em conexão com outras doutrinas, tão falsas e mais perniciosas, foi moldada em sistemas de crença religiosa, que foram pública e solenemente substituídos no lugar da verdadeira religião. Esses sistemas contrariaram toda a evidência da revelação divina. A prova do fato mais importante da história da humanidade, de que as verdades da religião não foram deixadas para serem discernidas de modo duvidoso e obscuro, mas foram dadas a conhecer a nós pelo próprio Deus, foi sobrepujada e tornada ineficaz pela natureza das doutrinas atribuídas a Deus. Daí que, em muitas partes da Europa, quase não resta um cristão inteligente e bem informado. Parecia tão ocioso inquirir das evidências daqueles sistemas que passavam sob o nome de Cristianismo, quanto da prova das encarnações de Vishnu, ou da missão
 
 [discrete]
-== [Página 7 / Pág. 61 do PDF]
+===== [Página 7 / Pág. 61 do PDF]
 
 divina de Maomé. Nada do verdadeiro caráter de nossa religião, nada que atestasse sua descendência do Céu, podia ser descoberto em meio às corrupções da fé prevalecente. Ao contrário, elas estavam tão marcadas pela falsidade e pela fraude, descobriam tão claramente a baixeza de sua origem terrena, que, quando impostas aos homens como doutrinas peculiares do Cristianismo, aqueles que as consideravam como tais ficavam justamente dispensados da necessidade de inquirir se tinham sido ensinadas por Deus. A evidência interna do Cristianismo foi aniquilada; e toda outra evidência é desperdiçada, quando aplicada para provar que tais doutrinas foram reveladas do Céu.
 
 É verdade que na Inglaterra, em algumas partes da Europa continental e em nosso próprio país, uma grande maioria ainda deseja o nome de cristãos, e tem certo interesse naquilo que estima ser o Cristianismo. Apesar de muita incredulidade e ceticismo, mais ou menos abertamente confessados, e apesar de que muitos, que se chamam cristãos, consideram o ensino de Cristo apenas como contendo, quando bem compreendido, um excelente sistema de doutrinas e deveres, sem lhe atribuir mais do que autoridade humana, ainda existe muita fé sincera e esclarecida, bem como muita fé
 
 [discrete]
-== [Página 8 / Pág. 62 do PDF]
+===== [Página 8 / Pág. 62 do PDF]
 
 tradicional, no Cristianismo, como revelação de Deus. Nos países protestantes a que me referi, houve grande liberdade de investigação sobre o seu caráter; homens sábios e bons trabalharam para vindicá-lo de deturpações; suas evidências foram vigorosamente expostas; as doutrinas mais obnoxias a ele ligadas nos credos populares não foram ultimamente, exceto neste país, zelosamente impostas à atenção; o caráter moral exigido por ele foi ao menos parcialmente compreendido e inculcado; e, embora imperfeita e erroneamente ensinada, nossa religião foi ainda um principal apoio da ordem pública e da moral privada. Muitos homens esclarecidos, portanto, que só tomaram uma visão geral do assunto, e nunca deram seu tempo ou pensamento para determinar o que o Cristianismo realmente é, consideram a forma prevalecente de religião com certo grau de respeito. Embora possam descrer de muitas de suas doutrinas, e nunca tenham separado em suas próprias mentes o que é verdadeiro do que é falso, pensam, apesar disso, ser dever de um homem prudente e benevolente deixar que tudo passe em silêncio. Ou não se referem ao Cristianismo de modo algum; ou, se o fazem, é em termos ambíguos, embora respeitosos,
 
 [discrete]
-== [Página 9 / Pág. 63 do PDF]
+===== [Página 9 / Pág. 63 do PDF]
 
 e abstêm-se de implicar quer a sua crença, quer a sua descrença naquilo que são representadas como suas doutrinas características. Há também outra classe de homens hábeis e intelectuais que, percebendo o valor da religião em geral, abraçam sinceramente a religião popular tal como a encontram no credo de sua igreja ou seita; presos a ela, talvez, por fortes sentimentos e associações de infância, e crendo que aquele que deixa este porto deve embarcar num mar de incertezas. Formam uma pequena exceção às observações com que comecei, a respeito da descrença prevalecente da doutrina da Trindade, e de outras doutrinas semelhantes, pelas classes mais inteligentes da sociedade; — exceção que não se estende aos defensores ignorantes, fanáticos ou mercenários de uma igreja ou seita.
 
 Mas, admitidos esses fatos, qual é, afinal, o estado prevalecente de opinião e sentimento a respeito do Cristianismo nos países protestantes? É indicado pela sua literatura. Com algumas exceções consideráveis, as produções da imprensa periódica inglesa podem dividir-se em duas grandes classes. Numa delas, raramente se encontra algo que implique uma crença sincera e um interesse no Cristianismo; encontra-se muito que um cristão inteligente não poderia ter
 
 [discrete]
-== [Página 10 / Pág. 64 do PDF]
+===== [Página 10 / Pág. 64 do PDF]
 
 escrito; e em algumas das publicações a serem alinhadas nesta classe, encontra-se muitas expressões, veladas de leve ou nuas, de escárnio e aversão por aquilo que passa sob o seu nome, e especialmente pela religião estabelecida e seus ministros. Na outra classe, observa-se um zelo partidário e político pela religião, a religião estabelecida por lei, "a religião de um cavalheiro", para tomar emprestada uma expressão de Carlos II, — um zelo pela igreja e suas dignidades e emolumentos, um zelo que se adapta facilmente a um sistema laxista de moral, e que raramente se manifesta tanto quanto em seu desprezo por aqueles que consideram a religião como algo a respeito do que nossa razão deve ser exercida. Mas, além dessas duas classes de publicações, há ainda outra, amplamente difundida, abaixo talvez da atenção dos que pertencem à aristocracia da literatura, mas que está minando os fundamentos da sociedade; uma classe de publicações dirigidas às classes inferiores, nas quais o Cristianismo é aberta e abertamente atacado, sendo responsabilizado por toda a maldade, fraude, opressão e crueldade que foram perpetradas em seu nome, e por todos os ultrajes contra a razão que apareceram na conduta de seus professantes, ou foram incorporados nos credos. Há outras provas igualmente impressionantes da muito
 
 [discrete]
-== [Página 11 / Pág. 65 do PDF]
+===== [Página 11 / Pág. 65 do PDF]
 
 geral indiferença que se sente realmente para com o Cristianismo; do pouco domínio que ele tem sobre os pensamentos e afetos mais íntimos dos homens. O mais popular poeta inglês do dia, que foi objeto de admiração tão apaixonada e mal julgada, apareceu, não apenas como homem, mas como escritor, sob todos os aspectos os mais adversos ao caráter cristão; contudo houve um tempo, quando sua maré de moda estava no auge, em que dificilmente se poderia observar sua imoralidade ou profanidade sem se expor à acusação de ser estreito de espírito ou hipócrita. Observei não há muito, num jornal notável, cujo editor se diz Professor de Filosofia Moral em Edimburgo, que ele era falado por um escritor, recém-saído da leitura de sua vida por Moore, como tendo sido, ao longo de todo o seu curso, "um ser nobre", "moral e intelectualmente", como todos, exceto "os vis e cegos", devem sentir. footnote:[A passagem pode ser encontrada na *Blackwood's Magazine* de fevereiro de 1830, p. 417.] O patriarca da literatura alemã acaba de deixar o mundo em meio a um coro geral de aplausos de seus compatriotas, ao qual uma voz discordante há algum tempo dificilmente tem sido tolerada entre eles. Sua popularidade pode ser comparada à que Voltaire desfrutou na França durante o último século.
 
 [discrete]
-== [Página 12 / Pág. 66 do PDF]
+===== [Página 12 / Pág. 66 do PDF]
 
 Pode haver opiniões diferentes a respeito de seu gênio. Ele não tem nada do brilho espirituoso de Voltaire, nem de sua agudeza de observação; e nada daquele zelo verdadeiramente honesto na causa da humanidade, que às vezes se descobre naquele escritor muito incoerente. Nenhum sentimento generoso jamais levou Goethe a colocar-se em imprudente oposição a qualquer abuso de poder. Os princípios que são o fundamento da virtude e da felicidade eram para ele como se não existissem. Suas simpatias mais fortes não estavam com os sentimentos mais elevados de nossa natureza. Em sua mente, o Cristianismo estava no nível da mitologia pagã, exceto por ser de caráter mais duro e sombrio, e possuir menos beleza poética. No Prólogo de seu *Fausto*, ele introduz, numa cena que se pretendia cômica, o Ser Supremo como uma de suas *dramatis personae*, com tão pouca reverência quanto Luciano mostra para com Júpiter. Não posso dizer o que possa haver em suas obras volumosas; mas nas mais notáveis nunca encontrei a expressão forte e sentida de uma alta verdade moral ou de um sentimento nobre. Ao ler algumas de suas produções mais populares, convém recordar as palavras de um incomparavelmente seu superior: *Cynicorum vera ratio tota est ejicienda; est enim inimica verecundiae, sine qua nihil rectum esse*
 
 [discrete]
-== [Página 13 / Pág. 67 do PDF]
+===== [Página 13 / Pág. 67 do PDF]
 
 *potest, nihil honestum*. footnote:["Todo o sistema dos cínicos deve ser rejeitado, pois é inimigo do pudor, sem o qual nada pode ser reto, nada honroso." Cícero. [De Officiis, Liv. I, cap. 41.]] Quanto às produções de tais escritores, tornou-se o jargão de certa classe de críticos pôr de lado a consideração de sua influência sobre os princípios e afetos dos homens, e considerá-las meramente como produções de gênio. Neste modo de estimação, esquece-se que não pode haver beleza essencial oposta à beleza moral, e que uma obra que ofende nossos melhores sentimentos não pode ter poder sobre as simpatias de uma mente bem ordenada.
 
 A mesma ausência de princípio e crença religiosa que caracteriza tanto da literatura popular do dia aparece também nas especulações de homens de alta ordem de intelecto. Há apenas alguns anos, o autor das "Academical Questions" footnote:[[Sir William Drummond.]] foi louvado como pensador profundo, no mais hábil e popular dos jornais modernos, com quase nenhuma observação sobre o fato de que suas especulações conduziam diretamente ao abismo sombrio do ceticismo absoluto. Essa obra teve o seu dia, e está esquecida. Acabei de folhear outra, "On the Origin and Prospects of Man", de um dos mais poderosos escritores de nossos
 
 [discrete]
-== [Página 14 / Pág. 68 do PDF]
+===== [Página 14 / Pág. 68 do PDF]
 
 tempos, o autor de "Anastasius". footnote:[[Thomas Hope.]] A mim parece apenas um sistema de ateísmo virtual. Exclui toda ideia de Deus, segundo as concepções que dele forma um cristão. O Pai do Universo igualmente desaparece dos sistemas posteriores dos mais célebres metafísicos alemães. O que afeta ser considerado a filosofia superior da época é tão inteligível neste ponto, embora em poucos outros, quanto o sistema de Espinosa. Embora tudo veja em suas névoas, não discerne o Deus que FEZ o mundo e todas as coisas nele, e cuja misericórdia está sobre todas as suas obras. Numa grande proporção de escritos que tocam os temas mais altos da filosofia, percebemos mais ou menos descrença ou desatenção para com o que um cristão deve considerar as grandes verdades da religião. Ninguém pode ler sem interesse a obra que, justamente quando terminava sua brilhante carreira, Sir Humphry Davy deixou como legado, contendo os últimos pensamentos de um filósofo. Contudo, nessa obra, escrita quando a vida rapidamente se retirava, em vez da doutrina cristã da imortalidade do indivíduo consciente, encontramos que sua imaginação repousava num sonho, tomado emprestado da filosofia pagã, da pré-existência e das glórias futuras do princípio
 
 [discrete]
-== [Página 15 / Pág. 69 do PDF]
+===== [Página 15 / Pág. 69 do PDF]
 
 pensante, assumindo novos modos de ser sem memória do passado. Não é simplesmente ao aparecimento de tais especulações que devemos olhar como característico da época, mas ao fato de que seu aparecimento excita tão pouca atenção, de que se misturam tão facilmente com o tom prevalecente de sua literatura. Não me surpreenderia se alguns leitores inteligentes da obra última mencionada tivessem até esquecido a passagem referida.
 
 Tal sendo o estado das coisas, somos levados a inquirir: Quem são os expositores e defensores da religião, e que influência exercem sobre o sentimento público? Na Inglaterra, a ciência da teologia, na medida em que se liga à religião revelada, caiu em geral no desprezo. Daqueles que tratam de seus assuntos, poucos merecem ser ouvidos, e os poucos que merecem não conseguem ser ouvidos. Algumas obras declaradamente eruditas apareceram ultimamente; mas, em sua maior parte, são meras compilações, feitas sem juízo ou exatidão, e conformadas ao credo da Igreja. Houve algumas republicações volumosas de velhos teólogos pouco adequadas às necessidades da época. A maioria das outras obras religiosas que aparecem destina-se evidentemente apenas ao "público religioso"; uma frase que se tornou familiar, e que marca em algum grau
 
 [discrete]
-== [Página 16 / Pág. 70 do PDF]
+===== [Página 16 / Pág. 70 do PDF]
 
 o caráter dos tempos. Se passassem além deste círculo estreito, não contribuiriam, temo, para tornar o Cristianismo mais respeitado. Requer-se uma classe muito diferente de escritores para afirmar para a religião o seu verdadeiro caráter e autoridade. Na Alemanha há um grande corpo de teólogos, dos quais os mais eminentes foram críticos hábeis e eruditos. Lançaram muita luz sobre a história, a linguagem e o conteúdo dos livros do Antigo e do Novo Testamento. Liberaram-se da escravidão dos erros tradicionais. Mas substituíram, em muitos casos, esses erros pelas mais extravagantes especulações próprias. Nem, com algumas exceções, o poder do Cristianismo se mostra em seus escritos. Ao contrário, muitos deles, infectados pelo espírito de incredulidade que prevalece no continente europeu, consideraram o Cristianismo, não como uma revelação divina, mas meramente como apresentando um sistema de doutrinas e preceitos, em sua maior parte prováveis e úteis, quando libertados da massa de erros que se acrescentaram ao que foi originalmente ensinado por seu fundador. O Cristianismo torna-se assim apenas um nome popular para certo conjunto de opiniões. Sua autoridade e valor desapareceram. Toda a prova
 
 [discrete]
-== [Página 17 / Pág. 71 do PDF]
+===== [Página 17 / Pág. 71 do PDF]
 
 das doutrinas da religião, como ensinadas por Cristo, consiste unicamente no fato de que ele era um mestre enviado por Deus. Ele não raciocinava; afirmava. Não apresentava outros argumentos além de seus milagres. Considerado como filósofo autodidata, nada fez para adiantar o conhecimento humano, pois não trouxe nova evidência para qualquer opinião. Mas, considerado como mestre enviado por Deus, forneceu a autoridade de Deus para o fundamento de nossa fé.
 
 Em nosso país, se não me engano por sentimentos de amizade privada, o Cristianismo verdadeiro encontrou alguns de seus melhores defensores. Mas as formas em que é apresentado por grande parte de nossa terra, e os sentimentos e o caráter de muitos que pretenderam ser seus discípulos exclusivos, são pouco adaptados para lhe obter o respeito dos homens inteligentes. Estão produzindo incredulidade, e preparando o caminho para sua ampla difusão. Estão dando a muitos um desgosto pelo próprio nome da religião, e levando-os a considerar toda aparência de caráter religioso com desconfiança ou aversão. Em nenhum outro país o fanatismo mais grosseiro e iliberal se exibe tão amplamente como entre nós. Em nenhum outro lugar, no presente, tantos partidários de uma baixa ordem de intelecto subiram à notoriedade, por meio de um
 
 [discrete]
-== [Página 18 / Pág. 72 do PDF]
+===== [Página 18 / Pág. 72 do PDF]
 
 zelo espúrio, não por doutrinas — pois estas são mudadas conforme a conveniência o possa exigir —, mas pelo triunfo de uma seita; e nenhuma outra região foi ultimamente devastada por tal pestilência moral como a que, sob o nome de religião, prevaleceu em algumas partes de nossa terra — um fanatismo insano, degradando igualmente os sentimentos e o intelecto dos que por ele são afetados. footnote:[Se alguém julgar estas expressões demasiado fortes, que se familiarize com as transações que, não há muito, ocorriam na parte ocidental do Estado de Nova York. Existem documentos autênticos a respeito; mas tais cenas não se limitaram àquela parte de nosso país. [Alguma informação sobre este assunto pode ser encontrada no *Christian Examiner* de maio e junho de 1827, Vol. IV, pp. 242-265; e de março de 1829, Vol. VI, pp. 101-130.]]
 
 Nos tempos passados, os falsos sistemas de religião que assumiram o nome de Cristianismo, e reinaram em seu lugar, tinham certa adaptação à ignorância, à barbárie, ao baixo estado da moral e à condição pervertida da sociedade existentes contemporaneamente a eles. Eram algum freio ao vício. Levavam o homem a pensar em si mesmo como algo mais do que um mero animal perecível. Misturados com veneno como estavam, serviam de antídoto a outros venenos mais perniciosos. Embora o Cristianismo estivesse obscurecido por espessas nuvens, uma porção de sua luz e calor chegava à terra. Mas o tempo daqueles sistemas
 
 [discrete]
-== [Página 19 / Pág. 73 do PDF]
+===== [Página 19 / Pág. 73 do PDF]
 
 passou inteiramente. Um esquema mais selvagem não poderia ser formado do que o de restabelecer a religião católica na França, ou convocar um novo Concílio de Dort para sancionar o calvinismo na Holanda, ou devolver ao luteranismo seu antigo poder sobre as mentes dos homens na Alemanha. Sua vitalidade se foi, exceto quando de vez em quando se manifesta numa luta convulsiva. Contudo, fanáticos ainda reclamam para eles a autoridade que pertence de direito à verdadeira religião; e à indagação sobre o que é o Cristianismo, a resposta pública, por assim dizer oficial, ainda é dada: que ele deve ser encontrado no credo tradicional de alguma igreja estabelecida, ou de alguma seita prevalecente; que deve ser identificado com a decrepitude sombria de alguma forma obsoleta de fé. Somos remetidos a algum daqueles sistemas que desonraram o seu nome, contrariaram a sua influência, perverteram as suas sanções, inculcaram concepções falsas e inadequadas do caráter religioso, e formaram ninhadas de hipócritas, fanáticos e perseguidores; que foram feitos para servir à cobiça do poder, às paixões malignas e à criminosa autoindulgência; e que se esforçaram, se assim posso falar, por retardar o melhoramento intelectual e moral dos homens, vendo nele a aproximação de sua própria destruição.
 
 [discrete]
-== [Página 20 / Pág. 74 do PDF]
+===== [Página 20 / Pág. 74 do PDF]
 
 Que se deve fazer, então, para dar novo poder aos grandes princípios da religião? Que se deve fazer para vindicar a sua verdadeira influência ao Cristianismo? Devemos vindicar o seu verdadeiro caráter. Ele deve ser apresentado aos homens tal como é. As falsas doutrinas a ele ligadas, em direta oposição às verdades que ele ensina, devem ser varridas. Não basta que sejam secretamente descridas; devem ser abertamente repudiadas. Deve ser publicamente reconhecido que são inteiramente estranhas ao Cristianismo. Não basta que os que as defendem sejam desprezados ou confutados. Devem ser confutados de modo a serem silenciados. Aqueles que desejam obter para o Cristianismo a sua devida supremacia nos corações dos homens devem sentir que seu primeiro objetivo é operar sobre as convicções e sentimentos dos homens, de modo que a sanção pública dada às grosseiras deturpações dele seja tão publicamente retirada. Ao promover a influência do Cristianismo, o principal dever de um cristão esclarecido no presente é trabalhar para que ele seja melhor compreendido. Até que isto se efetue, todos os outros esforços, pode-se temer, se não ineficazes, serão nocivos, por prolongarem a autoridade do erro, em vez de estabelecerem a verdade.
 
 [discrete]
-== [Página 21 / Pág. 75 do PDF]
+===== [Página 21 / Pág. 75 do PDF]
 
 Mas que interesse pode esperar-se que um filósofo ou um homem de intelecto tome nas brigas de teólogos controversistas? Que impressão se produzirá sobre a indiferença, a ignorância, a fé tradicional, o fanatismo e o interesse próprio, por aquele que nada tem com que conjurar senão a sua pobre razão? Por que se empenhar em curar os homens de uma tolice no assunto da religião, se é certo que ela será substituída por outra? A quem propusesse tais questões, eu poderia responder que não desespero assim da humanidade. Comparo o século dezenove com o quinze, e percebo que muitas vitórias difíceis foram ganhas, e muito foi permanentemente assegurado na causa do melhoramento humano. A verdade e a razão, embora trabalhem lentamente, trabalham com segurança. Um abuso ou um erro, depois de mil vezes confutado ou exposto, por fim vacila e cai, abandonado por seus defensores; e então
 
@@ -474,44 +474,44 @@ ____
 As disputas dos teólogos controversistas, por mais mesquinho que seja o intelecto, ou vil o temperamento, de muitos que nelas se engajaram, de fato dizem respeito às verdades mais importantes e aos erros mais perniciosos. Dadas estas respostas, eu
 
 [discrete]
-== [Página 22 / Pág. 76 do PDF]
+===== [Página 22 / Pág. 76 do PDF]
 
 poderia então perguntar em troca: Por que um cristão, com a profunda convicção da eficácia de sua religião para promover os melhores interesses da humanidade, haveria de desejar ardentemente que sua influência não seja suplantada e contrariada por qualquer daqueles falsos sistemas de doutrina que foram substituídos em seu lugar? Por que alguém, não desprovido de simpatia comum por seus semelhantes, se importaria com o fato de eles crerem nas verdades mais enobrecedoras, ou em algum credo pernicioso, a respeito de seu Deus e Pai, de sua natureza e relações como seres imortais, de seu dever, motivos, consolações e esperanças?
 
 Sabemos dos esforços que homens esclarecidos na Europa, particularmente na Inglaterra, estão fazendo para difundir a cultura intelectual entre as classes não educadas do Velho Mundo. Na medida em que o conhecimento assim comunicado é o que se pode chamar secular, é benéfico, por ampliar e exercitar a mente, proporcionar entretenimento inocente e, em alguns casos, fornecer os meios de progresso na vida. Mas para os pobres, como para toda outra classe, não é o conhecimento de maior valor. Sem a difusão igual da verdade religiosa, pode tornar-se um instrumento de mal em vez de bem. A mera cultura intelectual é tão provável de ser fonte de des-
 
 [discrete]
-== [Página 23 / Pág. 77 do PDF]
+===== [Página 23 / Pág. 77 do PDF]
 
 contentamento e inquietude quanto de felicidade. Um acréscimo de conhecimento pode pouco tender a reconciliar um homem com a sua situação. O novo poder que ele proporciona será usado segundo a disposição de quem o possui. Mas não se pode imprimir nenhuma verdade, nem remover nenhum erro, a respeito dos deveres e esperanças do homem como criatura imortal de Deus, não se pode imprimir nenhuma verdade, nem remover nenhum erro, concernentes à religião, sem certamente fazer avançar os homens na moral e na felicidade. Esta é a instrução mais necessária para todas as classes, mas especialmente para as menos informadas. Entre os altamente educados, e os acostumados aos refinamentos da vida, há certos substitutos parciais para o princípio religioso; — o sentimento de honra, o desejo de reputação, a delicadeza de gosto, a força da opinião pública e uma percepção mais ampla dos sentimentos de seus semelhantes, os quais, quando agem sobre a conduta dos outros, estão geralmente do lado da virtude. As leviandades ou os negócios da vida, uma rodada incessante de ocupação frívola ou séria, que os impele com pouco lazer para pensar ou sentir profundamente, podem tê-los impedido de conhecer as necessidades essenciais de nossa natureza. Mas ao pregar aos pobres,
 
 [discrete]
-== [Página 24 / Pág. 78 do PDF]
+===== [Página 24 / Pág. 78 do PDF]
 
 não as absurdidades sem coração, repugnantes e degradantes de algum credo estabelecido, mas as doutrinas de Jesus Cristo, podemos dar-lhes consolações e esperanças a serem mais intimamente sentidas, novas visões de sua natureza, novos motivos e princípios. É da difusão deste tipo de instrução entre todas as classes que agora dependem as perspectivas da sociedade. Mudanças vêm rapidamente sobre o mundo. Na luta violenta de interesses opostos, os preconceitos decadentes que uniam os homens nas antigas formas de sociedade vão se rompendo um após outro. Devemos olhar para uma sucessão sem esperança de males, em que partidos exasperados serão alternadamente vencedores e vítimas, até que todos afundem sob algum poder cujo interesse seja preservar um despotismo tranquilo? Quem pode esperar um resultado melhor, a menos que se aprenda a grande lição de que não pode haver melhoramento essencial na condição da sociedade sem o melhoramento dos homens como seres morais e religiosos; e que isto só pode ser efetuado pela verdade religiosa? Esperar este melhoramento de qualquer forma de religião falsa, porque se chama religião, é como se, ao administrar a um febril, tomássemos alguma droga das prateleiras de um boticário, satisfeitos por se chamar remédio.
 
 [discrete]
-== [Página 25 / Pág. 79 do PDF]
+===== [Página 25 / Pág. 79 do PDF]
 
 Para que um povo seja feliz na fruição da liberdade civil, certo grau de conhecimento e cultura deve ser difundido pela comunidade. Um sistema geral de educação deve ser estabelecido. A autolimitação deve suprir o lugar da coerção externa. O propósito legítimo do governo é guardar os direitos dos indivíduos e da comunidade contra a injúria; e a melhor forma de governo é a que efetua este propósito com o menor poder, e é, portanto, a menos provável de fornecer os meios de desgoverno e opressão. Mas o poder não concedido ao governo deve ser suprido pela força do princípio e do sentimento moral nos governados. Que educação, então, se requer; que conhecimento deve ser comunicado; que cultura é necessária? Respondo: não somente, nem principalmente, aquela educação que o mestre-escola pode dar; mas a cultura moral, o conhecimento de nossos verdadeiros interesses e relações. Pode haver muita cultura intelectual que não tenderá nem mesmo indiretamente a formar os homens para a pronta prática de seus deveres, nem a uni-los em mútua simpatia e tolerância, a menos que esteja unida a concepções justas de nossa natureza e dos objetos da ação. Formemos na fantasia uma nação de matemáticos como
 
 [discrete]
-== [Página 26 / Pág. 80 do PDF]
+===== [Página 26 / Pág. 80 do PDF]
 
 Laplace ou La Lande, ostentosos de seu ateísmo; naturalistas tão irreligiosos e impuros quanto Buffon; artistas tão acabados quanto David, o amigo de Robespierre; filósofos como Hobbes e Mandeville, Helvétius e Diderot; homens de gênio como Byron, Goethe e Voltaire; oradores tão poderosos e devassos quanto Mirabeau; e, colocando sobre eles um monarca tão hábil e sem princípios quanto o segundo Frederico da Prússia, consideremos qual seria a condição desta comunidade altamente intelectual, e quantas gerações poderiam passar antes que fosse devastada pela sensualidade grosseira e pelas paixões ferozes. Somente na medida em que os homens estão impressionados com o senso de suas relações uns com os outros, com Deus e com a eternidade, são capazes de liberdade e das bênçãos da ordem social. As grandes verdades que mais nos concernem são aquelas sobre as quais nossos caracteres devem ser formados. Mas a religião é a ciência que trata das relações do homem como ser responsável e imortal, criatura de Deus. Ao ensinar a verdade a respeito delas, a religião, propriamente dita, revela-nos os fins de nosso ser, preparando os homens, pela virtude e felicidade aqui, para o progresso eterno na virtude e felicidade além. Na medida em que o que leva o nome de religião ensina
 
 [discrete]
-== [Página 27 / Pág. 81 do PDF]
+===== [Página 27 / Pág. 81 do PDF]
 
 falsidades a respeito delas, torna-se aliado do mal, contrariando o melhoramento de nossa raça. A religião falsa tem sido o sinal comum, e frequentemente a causa mais eficiente, da corrupção e miséria das nações. Todas as grandes mudanças na constituição da sociedade, com o propósito de libertar os homens de abusos tradicionais, devem ser acompanhadas de um avanço correspondente no conhecimento religioso, ou serão feitas em vão. Onde os princípios do Cristianismo são operantes, só ali os homens podem ser libertados do forte controle de algum poder superior; o qual, por mais desregradamente exercido que seja, pode encontrar seu próprio interesse em preservar a quietude entre seus súditos. O Cristianismo verdadeiro exige o cumprimento dos deveres do homem para com o homem, pelos mais nobres e eficazes motivos; e numa comunidade onde sua influência fosse geralmente sentida, quão pouco haveria a temer da opressão pública ou do dano privado! Onde está o Espírito do Senhor, ali há liberdade. Aplico as palavras do Apóstolo num sentido diferente daquele em que ele as usou; mas num sentido cuja verdade ele teria reconhecido. Ao considerar a condição e as mudanças das sociedades e nações, somos propensos a olhar mais para as ocasiões imediatas dos acontecimentos
 
 [discrete]
-== [Página 28 / Pág. 82 do PDF]
+===== [Página 28 / Pág. 82 do PDF]
 
 do que para suas causas radicais e eficientes. Um mero político mundano, por exemplo, poderia julgar quase indigno de consideração que a igreja estabelecida imponha um credo em que a maioria de seu clero não crê; ou que juramentos, que não se pretende que sejam observados, mas impostos como cerimônia tradicional, e subscrições, a que a consciência dificilmente pode ser enganada a assentir, estejam no caminho do avanço na igreja e no Estado. A um filósofo pode parecer de muito maior momento. Outros tópicos, mais excitantes para a generalidade, ele poderia julgar de importância secundária. Este ele poderia ver como um mal profundamente enraizado, operando no cerne, cujo progresso natural deixaria apenas uma falsa e oca aparência de religião e moral. Quem há que negue a influência da verdadeira religião para promover a felicidade dos indivíduos e a boa ordem da sociedade? Quem há que negue os males da superstição, das noções falsas de Deus e de nosso dever, do fanatismo e do que se produz como sua contraparte, a irreligião e o ateísmo? Por que, então, muitos estão tão pouco empenhados em discriminar, neste assunto importantíssimo, a verdade do erro, que imaginam estar dando seu apoio à primeira, enquanto
 
 [discrete]
-== [Página 29 / Pág. 83 do PDF]
+===== [Página 29 / Pág. 83 do PDF]
 
 apoiam o segundo; e que, se ajudam a causa do que se chama religião, não param para inquirir se é a religião que exalta, ou a religião que degrada?
 
@@ -520,55 +520,55 @@ No presente estado de informação e sentimento público, será vão tentar dar 
 O tratado que se segue, a respeito de algumas
 
 [discrete]
-== [Página 30 / Pág. 84 do PDF]
+===== [Página 30 / Pág. 84 do PDF]
 
 daquelas falsas doutrinas que prevaleceram, embora não dê nova convicção ao grande corpo dos homens esclarecidos, talvez desperte a atenção de alguns para a grosseria daquelas corrupções que foram ligadas ao Cristianismo, e para a necessidade de apresentá-lo numa forma mais pura, se sua influência deve ser preservada. Pode tender um pouco a avolumar a corrente do sentimento público pela qual elas devem ser varridas. Pode talvez servir para convencer alguns que olharam com ofensa para as absurdidades ensinadas como doutrinas cristãs, e as tomaram por tais, de que se pode ser um crente muito fervoroso cujo respeito por tais doutrinas é tão pequeno quanto o deles. Mas, especialmente, pode servir para difundir o conhecimento da verdade entre aqueles que, por seus hábitos de vida, careceram de lazer para pensar e examinar por si mesmos assuntos desta natureza; e que são obrigados, como todos nós somos em maior ou menor grau, a tomar muitas opiniões por autoridade, até que vejam razão para desconfiar da autoridade em que se apoiaram. Ao dirigir-me a tais leitores, posso tomar para mim o crédito (mas é pequeno) de ter evitado uma falta comum nos escritos teológicos destinados ao uso popular. Não presumi sua ignorância do assunto; não
 
 [discrete]
-== [Página 31 / Pág. 85 do PDF]
+===== [Página 31 / Pág. 85 do PDF]
 
 fiz afirmações que, numa discussão mais erudita, me envergonharia de defender; não dei explicações que sabia serem insatisfatórias, porque pudessem parecer plausíveis; não fiz proposições em que não creia plenamente; não apresentei argumentos senão os que trouxeram convicção à minha própria mente; escrevi como quem, estando plenamente persuadido, e considerando seu assunto livre de toda dúvida e dificuldade, está satisfeito de que nada mais há a fazer do que explicar a outros, em linguagem inteligível, as opiniões que estão presentes em sua própria mente.
 
 Dei uma razão por que é pouco do meu gosto discutir esta doutrina da Trindade. Quem quer que trate do assunto está sujeito a ser confundido com uma classe de escritores com quem um cristão inteligente não gostaria de ser pensado ter algo em comum. Por muitos que olham com indiferença toda a discussão, aquele que contende pela verdade será colocado no mesmo nível dos que defendem o erro. Outros pensarão que ele está agitando questões que melhor seria deixar em repouso; e os que mantêm a crença tradicional o considerarão um perturbador da comunidade cristã. Pode, contudo, ser uma consolação para ele recordar que até Só-
 
 [discrete]
-== [Página 32 / Pág. 86 do PDF]
+===== [Página 32 / Pág. 86 do PDF]
 
 crates — o grande opositor dos sofistas e falsos mestres de seu tempo — foi chamado *kakós kai bíaios*, agitador e turbulento, footnote:[V. Plutarco, em *Catão*. [Cat. Maj. c. 23.]] e que os mesmíssimos epítetos, por uma singular coincidência, foram aplicados a Locke, footnote:[Por Wood, em seus "Athenae Oxonienses".] o teólogo mais esclarecido de sua época e nação. O sentimento, porém, que naturalmente surge das causas que mencionei, poderia impedir alguém de se engajar nesta controvérsia, não fosse o profundo senso que um cristão sincero deve ter do valor do Cristianismo verdadeiro, e da necessidade de resgatá-lo das imputações a que foi exposto. "O amor", diz um de nossos velhos poetas, "não estima nenhum ofício vil", e, com ainda mais espírito, "A afeição inteira desdenha mãos mais delicadas". footnote:[Estas citações de Spenser foram assim reunidas por Burke.]
 
 Mas há outras causas que tornam este um assunto desagradável. Ele apresenta a natureza humana sob o aspecto mais humilhante. As absurdidades que foram sustentadas são tão grosseiras, o zelo em sustentá-las foi tão feroz, há tal ausência de qualquer qualidade redentora no espetáculo apresentado, que ele lança uma sombra temporária sobre toda a nossa visão do caráter e do destino do
 
 [discrete]
-== [Página 33 / Pág. 87 do PDF]
+===== [Página 33 / Pág. 87 do PDF]
 
 homem. Parecemos nós mesmos descer na escala do ser, e é preciso um esforço para recordar os gloriosos poderes com que Deus dotou nossa raça. Ao inquirir a respeito das verdades da religião, parece que descemos a alguma região obscura onde a tolice e o preconceito são os únicos governantes. Podemos lembrar, com um sentimento de penosa opressão, a linguagem mortificante de Hume, em um daqueles tratados em que ele especula tão friamente sobre a natureza e as esperanças da humanidade como se fosse um ser de outra esfera, não ligado a nós por simpatias comuns. "Toda teologia popular, especialmente a escolástica, tem uma espécie de apetite pelo absurdo e pela contradição. Se essa teologia não fosse além da razão e do senso comum, suas doutrinas pareceriam demasiado fáceis e familiares. O assombro deve necessariamente ser despertado; o mistério afetado; a escuridão e a obscuridade buscadas; e um fundamento de mérito oferecido aos devotos votantes, que desejam uma oportunidade de subjugar sua razão rebelde pela crença nos sofismas mais ininteligíveis." "Opor ao torrente da religião escolástica máximas tão fracas como estas, que é impossível que a mesma coisa seja e não seja, que o todo é maior do que uma parte, que dois e três fazem cinco, é pretender
 
 [discrete]
-== [Página 34 / Pág. 88 do PDF]
+===== [Página 34 / Pág. 88 do PDF]
 
 deter o oceano com um canudo." footnote:[*Natural History of Religion*, Sect. XI.] E é tudo o que a humanidade tem a esperar? Deve esta perspectiva sombria estar para sempre diante de nós? É tudo o que a religião tem sido, e tudo o que há de ser? Confiamos que não. Ainda assim, na confutação de tais doutrinas como foram ensinadas, o triunfo, se assim se pode chamar, é humilhante. É um triunfo sobre a nossa natureza comum reduzida à imbecilidade. Não descobrimos quão forte é a razão humana, mas quão fraca. Que ela possa confutá-las não implica poder algum; que tenha sido escravizada a seu serviço faz-nos sentir, quase com apreensão, até que ponto ela pode ser degradada. Mas o domínio que as doutrinas da religião falsa tiveram sobre os corações dos homens nunca foi proporcional à extensão em que foram professadas. As verdades do Cristianismo mantiveram uma luta constante com os erros opostos que a elas foram ligados. No presente, há muitos que aquiescem a esses erros, e que até os consideram com respeito tradicional, em cujas mentes eles jazem inertes e inofensivos.
 
 Mas a circunstância última mencionada acrescenta ao caráter desagradável da discussão que se segue. Cada um, em seus es-
 
 [discrete]
-== [Página 35 / Pág. 89 do PDF]
+===== [Página 35 / Pág. 89 do PDF]
 
 critos, às vezes volta seus pensamentos para aqueles indivíduos cuja aprovação lhe daria maior prazer, e cuja boa opinião ele mais desejaria confirmar. Entre aqueles a quem meus pensamentos recorrem, há amigos de quem não posso esperar simpatia em minha presente tarefa. Uma diferença de opinião sobre este ou qualquer outro assunto não pode diminuir meu respeito ou amor por eles; e, caso a presente obra venha a cair em seu caminho, eu quase desejaria saber que este fosse o único parágrafo que lhes fixasse a atenção. Rogo-lhes que creiam que não sou fanático, nem partidário de uma seita, nem perturbador da convivência social por um espírito de proselitismo; e que, onde vejo os frutos da verdadeira religião, não tenho desejo de conformar a fé de que procedem ao padrão da minha. As mesmas opiniões, verdadeiras ou falsas, podem ser mantidas com um temperamento muito diferente, com associações muito diferentes e com efeitos muito diferentes sobre o caráter. As doutrinas mais perniciosas em seus resultados gerais podem ser inócuas em muitos casos particulares. O mesmo sistema de fé que estabeleceu seus autos de fé na Espanha, contando suas vítimas aos milhares, e afundando aquele país na mais baixa degradação,
 
 [discrete]
-== [Página 36 / Pág. 90 do PDF]
+===== [Página 36 / Pág. 90 do PDF]
 
 pode ter sido compatível em Fenelon com toda virtude sob o céu.
 
 Tenho apenas algumas palavras mais a dizer nesta conexão. O tratado que se segue diz respeito apenas a uma classe daquelas falsas doutrinas que foram representadas como doutrinas do Cristianismo. Há outras igualmente ou mais importantes. Restabelecer o Cristianismo verdadeiro deve ser obra de longo e paciente trabalho, a ser efetuada muito mais pela difusão geral do conhecimento religioso do que pela controvérsia direta. As opiniões e resultados a que alguns eruditos inteligentes possam ter chegado devem tornar-se propriedade comum da comunidade. Erros essenciais e inveterados apresentam-se em todo departamento da teologia cristã. A religião falsa lançou seu véu sobre o caráter e perverteu o sentido dos livros do Antigo e do Novo Testamento. Da imensa massa de volumes sobre a religião revelada, há apenas um escasso número em que algum sistema errôneo não forme a base do que se ensina. Em muitos dos ramos mais importantes da investigação, um cristão comum não pode encontrar guia confiável e suficiente. Da multidão de tópicos mais imediatamente ligados ao Cristianismo, dificilmente há um que não
 
 [discrete]
-== [Página 37 / Pág. 91 do PDF]
+===== [Página 37 / Pág. 91 do PDF]
 
 exija ser examinado de novo desde o seu fundamento, e discutido de uma maneira muito diferente do que tem sido. A religião deve ser tirada, não digo das mãos dos sacerdotes — essa raça está passando —, mas das mãos dos teólogos, tais como a generalidade dos teólogos tem sido; e a sua exposição e defesa devem tornar-se o estudo dos filósofos, por ser a mais alta filosofia. Algum grau de atenção ao fato é necessário para se dar conta da ignorância geral e grosseira que existe a respeito de quase todo assunto ligado à nossa fé. Mas aqueles que quiserem comunicar a instrução de que tanto se necessita devem esperar ser continuamente impedidos e resistidos pelo preconceito e pela incompreensão. Que eles, porém, compreendam sua tarefa e se qualifiquem para ela. No presente estado de opinião no mundo, é evidente que assume uma responsabilidade para a qual é inteiramente inapto aquele que se apresenta como mestre ou defensor do Cristianismo sem se ter preparado por pensamento sério e estudo paciente. O crente tradicional, se tomou sobre si esta responsabilidade, deve parar em seu curso, até que tenha averiguado se está fazendo o bem ou o mal. "Um conflito entre a
 
 [discrete]
-== [Página 38 / Pág. 92 do PDF]
+===== [Página 38 / Pág. 92 do PDF]
 
 religião e a irreligião começou, que pode não terminar tão cedo; e neste conflito, o Cristianismo deve buscar auxílio, não nos fanáticos, mas nos eruditos e filósofos. Nossa época não é uma em que possa haver uma doutrina esotérica para os inteligentes, e uma exotérica para os não informados. A profissão pública de sistemas de fé por nações e igrejas cristãs, que não são a fé das classes mais esclarecidas da sociedade, produziu um estado de coisas que, ao que parece, não pode durar muito. Podemos esperar que, nos países protestantes, o seu resultado não seja, como foi na França, a incredulidade geral. Podemos esperar que não termine numa mera luta entre o fanatismo e a irreligião, como parece ser a tendência das coisas em algumas partes de nosso próprio país. Mas esses resultados só podem ser prevenidos despertando as mentes dos homens para inquirir: O que é o Cristianismo? Até que ponto ele foi deturpado? Quais são as suas evidências? Qual é o seu valor? E o que se deve fazer para remover aqueles erros que agora o privam de seu poder?
 

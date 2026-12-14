@@ -7,6 +7,7 @@ Andrews Norton
 :toclevels: 3
 :numbered:
 :icons: font
+:docinfo: shared
 :imagesdir: images
 :pdf-themesdir: {docdir}/themes
 :pdf-theme: custom

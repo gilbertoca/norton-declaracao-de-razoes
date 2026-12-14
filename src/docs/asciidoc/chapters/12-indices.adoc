@@ -1,5 +1,5 @@
 [discrete]
-== [Página 483 / Pág. 537 do PDF]
+===== [Página 483 / Pág. 537 do PDF]
 
 == Índice de Passagens da Escritura Citadas ou Referidas
 
@@ -86,7 +86,7 @@ xxiv. 21 — 218, n.
 iv. 12 — 91
 
 [discrete]
-== [Página 484 / Pág. 538 do PDF]
+===== [Página 484 / Pág. 538 do PDF]
 
 *ISAÍAS.*
 vi. 3 — 182
@@ -202,7 +202,7 @@ xv. 19 — 447
 xvi. 19 — 456, n.
 
 [discrete]
-== [Página 485 / Pág. 539 do PDF]
+===== [Página 485 / Pág. 539 do PDF]
 
 *LUCAS.*
 i. 16, 17 — 254
@@ -322,7 +322,7 @@ xvii. 1 — 88
 xvii. 1–5 — 240
 
 [discrete]
-== [Página 486 / Pág. 540 do PDF]
+===== [Página 486 / Pág. 540 do PDF]
 
 *JOÃO (continuação).*
 xvii. 3 — 198
@@ -443,7 +443,7 @@ viii. 9 — 193
 xi. 31 — 213, 214
 
 [discrete]
-== [Página 487 / Pág. 541 do PDF]
+===== [Página 487 / Pág. 541 do PDF]
 
 *2 COR. (continuação).*
 xii. 8 — 224, 225
@@ -564,7 +564,7 @@ iii. 15 — 477
 iv. 7 — 401
 
 [discrete]
-== [Página 488 / Pág. 542 do PDF]
+===== [Página 488 / Pág. 542 do PDF]
 
 *2 PEDRO.*
 i. 1 — 201, n. 305, n.
@@ -609,7 +609,7 @@ xxii. 13 — 479, 480.footnote:[O índice impresso traz "xxii. 18"; as pp. 479-4
 xxii. 20 — 404
 
 [discrete]
-== [Página 489 / Pág. 543 do PDF]
+===== [Página 489 / Pág. 543 do PDF]
 
 == Índice Geral
 
@@ -656,7 +656,7 @@ Atenágoras, sobre o Logos, 358, 359, 369. +
 Atributos de Deus hipostatizados, ou concebidos como pessoas próprias, por Fílon, 314–316, 336–348; pelos
 
 [discrete]
-== [Página 490 / Pág. 544 do PDF]
+===== [Página 490 / Pág. 544 do PDF]
 
 gnósticos, 334–336, n. 350; pelos cabalistas, 350–352; pelos hindus, 352, 353; e pelos Padres cristãos, 355–367. Como pessoas, considerados muito inferiores a Deus, 365, 366. +
 Agostinho, 332, 363, 465. Citado, 97, 373. +
@@ -714,7 +714,7 @@ Colossenses, Epístola aos, 288. +
 Versão Comum inglesa do
 
 [discrete]
-== [Página 491 / Pág. 545 do PDF]
+===== [Página 491 / Pág. 545 do PDF]
 
 Novo Testamento, 437. Erros de tradução nele, 146, 191, etc., 203, n., e em outros lugares. +
 Comunicação de propriedades, doutrina da, 124. +
@@ -773,7 +773,7 @@ Eutiques, 128. +
 PADRES, os mais antigos, consideravam o Pai sozinho como o Deus Supremo, e o Filho e o Espírito como muito inferiores, 42, 43, 45, 208–213, 365, 366; comp. 93, n. 113, 116, 120, n. 204, 205, 232, 233. Misturaram sua filosofia ao Cristianismo, 94, 95, 119, 120, 355, 374. Tomaram emprestada de Fílon sua doutrina do Logos, 94, 316, 334, 338, 355. Opiniões dos Padres a respeito do Logos, 358–378; sobre a Encarnação, 108–
 
 [discrete]
-== [Página 492 / Pág. 546 do PDF]
+===== [Página 492 / Pág. 546 do PDF]
 
 123, 129. Estranhos argumentos de alguns deles em favor da Trindade, 91, 92. Uso de suas citações do Novo Testamento na crítica textual, 439, 440. Sua lição de João i. 18; 450–467. Data dos principais, 453–466. +
 Faustino, sobre João i. 18; 465. +
@@ -830,7 +830,7 @@ Hilel, Rabi, 250. +
 Hindus, os atributos divinos hipostatizados em sua teologia, 352, 353.
 
 [discrete]
-== [Página 493 / Pág. 547 do PDF]
+===== [Página 493 / Pág. 547 do PDF]
 
 HIPÓLITO, 93, n. 461, 467. Sobre Rom. ix. 5, 208–210. +
 Hofmann, J. C. K., sobre 1 João v. 20; 197, n. +
@@ -875,7 +875,7 @@ Jowett, Professor Benjamin, 441. Sobre Rom. ix. 5; 472. +
 Juízo dos homens por Cristo, 68,
 
 [discrete]
-== [Página 494 / Pág. 548 do PDF]
+===== [Página 494 / Pág. 548 do PDF]
 
 261, 262, 270, 271, 280–282, 284, 285. +
 Juliano de Eclano, 463, n. +
@@ -920,7 +920,7 @@ Maximino, o bispo ariano, 452, n. 465. +
 Mayer, Dr. Lewis, sobre Heb. i. 8, 9; 301, n.
 
 [discrete]
-== [Página 495 / Pág. 549 do PDF]
+===== [Página 495 / Pág. 549 do PDF]
 
 MESSIAS, o, expectativas e sentimentos judaicos a seu respeito, 243–245, 250, 251, 389–406. Ver Antigo Testamento. +
 Meyer, H. A. W., 184, n. 189, n. 197, n. 210, n. 302, n. 303, n. 306, n. 446, 448, n. 470, etc. Seu Comentário sobre o Novo Testamento, 442. +
@@ -975,7 +975,7 @@ Petávio, ou Petau, seus "Dogmata Theologica" referidos, 43, n. 125, 416. Citado
 Pedro, o Apóstolo, provavelmente não é o autor da Segunda Epístola a ele atribuída, 401.
 
 [discrete]
-== [Página 496 / Pág. 550 do PDF]
+===== [Página 496 / Pág. 550 do PDF]
 
 FEBÁDIO, ou Febédio, 450, 464, 465. +
 Filentolo, Daniel, versão árabe do Novo Testamento por, 186, n. +
@@ -1031,7 +1031,7 @@ Semisch, citado, 455, 456. +
 Semler, sobre Rom. ix. 5; 207, n. 210, n.
 
 [discrete]
-== [Página 497 / Pág. 551 do PDF]
+===== [Página 497 / Pág. 551 do PDF]
 
 Sefirotes dos cabalistas, 351, 352, 366. +
 *Sermo* como tradução de Logos, 370, 371. +
@@ -1090,7 +1090,7 @@ Tregelles, Dr. S. P., 184, n. 187, n. 188, n. 189, n. 434, n. 436, 439, 446, 473
 Trindade, doutrina da, contraditória em termos com a da unidade de Deus, 40, 41. Opiniões a
 
 [discrete]
-== [Página 498 / Pág. 552 do PDF]
+===== [Página 498 / Pág. 552 do PDF]
 
 seu respeito antes do Concílio de Niceia muito diferentes da doutrina moderna, 42, 43. (Ver Padres.) Várias modificações da, 44–57. Estabelecida em sua forma atual pelo quarto Concílio geral de Latrão (A. D. 1215), 105. Nenhuma pretensão de que seja expressamente ensinada nas Escrituras, 63, 90. Mudanças no modo de sua defesa, 91–93. Sua origem na filosofia platônica posterior, 94–106; nada semelhante a ela no próprio Platão, 96. (Ver Padres, Logos.) Prova da História Eclesiástica contra ela, 104. Não um mistério, mas um absurdo, 169, 170. Estado atual da opinião a seu respeito, 4–6. Um assunto desagradável de discutir, 31–35, 285, 286. Ver Jesus Cristo, Espírito Santo. +
 Verdade, religiosa, sua importância vital, 20–29, 378, 379. +
@@ -1132,7 +1132,7 @@ YATES, Rev. James, 208, n. +
 Young, Dr. Edward, 158, 159, 300.
 
 [discrete]
-== [Página 499 / Pág. 553 do PDF]
+===== [Página 499 / Pág. 553 do PDF]
 
 == Palavras e Frases Gregas
 
